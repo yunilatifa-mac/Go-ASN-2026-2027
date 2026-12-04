@@ -1,0 +1,4072 @@
+[
+ {
+  "code": "TWK-0001",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Kepentingan nasional",
+  "difficulty": "sedang",
+  "question_text": "Seorang ASN lulusan universitas luar negeri ditawari pekerjaan bergaji tinggi di perusahaan multinasional. Ia memilih kembali mengabdi di daerah asalnya yang tertinggal untuk membangun sistem layanan kesehatan berbasis desa. Sikap tersebut paling tepat mencerminkan ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Patriotisme, karena berjuang menghadapi ancaman dari luar negeri.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Nasionalisme, karena menempatkan kepentingan bangsa di atas kepentingan pribadi.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Chauvinisme, karena menganggap bangsanya lebih unggul daripada bangsa lain.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Primordialisme, karena lebih mengutamakan daerah asalnya.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Kosmopolitanisme, karena memanfaatkan ilmu dari luar negeri.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Mengutamakan pengabdian bagi bangsa di atas keuntungan pribadi adalah inti nasionalisme."
+ },
+ {
+  "code": "TWK-0002",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Cita-cita dan tujuan nasional",
+  "difficulty": "sedang",
+  "question_text": "Pemerintah menjalankan program wajib belajar 12 tahun, Kartu Indonesia Pintar, dan pembangunan sekolah di daerah perbatasan. Program tersebut merupakan upaya mewujudkan tujuan nasional dalam Pembukaan UUD 1945 alinea keempat, yaitu ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Memajukan kesejahteraan umum.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Mencerdaskan kehidupan bangsa.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Ikut melaksanakan ketertiban dunia.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Mewujudkan keadilan sosial bagi seluruh rakyat Indonesia.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Program pendidikan mewujudkan tujuan “mencerdaskan kehidupan bangsa”."
+ },
+ {
+  "code": "TWK-0003",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Identitas nasional",
+  "difficulty": "sedang",
+  "question_text": "Batik telah diakui UNESCO sebagai Warisan Budaya Takbenda pada 2 Oktober 2009. Meski demikian, klaim pihak asing atas motif batik masih kerap muncul. Sikap warga negara yang paling tepat untuk menjaga batik sebagai identitas nasional adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Memprotes keras negara lain yang mengklaim batik melalui media sosial.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Melarang warga negara asing mengenakan batik.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Menyerahkan sepenuhnya perlindungan batik kepada pemerintah.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Mengenakan, mempelajari, dan mempromosikan batik serta mendaftarkan motif daerah sebagai kekayaan intelektual komunal.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Menolak semua produk tekstil impor yang beredar di Indonesia.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Menjaga identitas dilakukan dengan memakai, melestarikan, dan melindungi batik secara hukum."
+ },
+ {
+  "code": "TWK-0004",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Kepentingan nasional",
+  "difficulty": "sulit",
+  "question_text": "Pemerintah melarang ekspor bijih nikel mentah dan mewajibkan pengolahan di dalam negeri, meskipun kebijakan itu digugat di WTO. Kebijakan tersebut paling tepat dilandasi oleh ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Kepentingan nasional untuk meningkatkan nilai tambah sumber daya alam bagi sebesar-besar kemakmuran rakyat sesuai Pasal 33 ayat (3) UUD 1945.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Keinginan untuk menutup diri dari perdagangan internasional.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Upaya melindungi investor asing yang telah membangun smelter.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Sikap chauvinistik terhadap negara-negara pengimpor nikel.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Kewajiban mematuhi seluruh putusan organisasi perdagangan dunia.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Hilirisasi menjalankan amanat Pasal 33 ayat (3): kekayaan alam untuk kemakmuran rakyat."
+ },
+ {
+  "code": "TWK-0005",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Cinta tanah air",
+  "difficulty": "sedang",
+  "question_text": "Perkembangan media digital membuka peluang sekaligus tantangan bagi semangat kebangsaan generasi muda. Wujud nasionalisme generasi muda di era digital yang paling tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menolak seluruh budaya dan produk asing yang masuk melalui internet.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Membandingkan bangsa lain secara merendahkan di kolom komentar.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Menyebarkan berita yang membela pemerintah tanpa memeriksa kebenarannya.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Hanya membeli produk bermerek luar negeri agar terlihat modern.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Membuat konten yang memperkenalkan produk UMKM dan budaya lokal ke pasar global.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Mempromosikan produk dan budaya lokal adalah nasionalisme yang terbuka dan produktif."
+ },
+ {
+  "code": "TWK-0006",
+  "subtest": "TWK",
+  "materi": "Nasionalisme",
+  "submateri": "Kesadaran berbangsa dan bernegara",
+  "difficulty": "mudah",
+  "question_text": "Ir. Soekarno dalam pidato 1 Juni 1945 mengutip pandangan Ernest Renan tentang syarat terbentuknya bangsa. Menurut Ernest Renan, bangsa terbentuk karena adanya ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Kesamaan bahasa yang digunakan sehari-hari.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Kesamaan ras dan keturunan.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Keinginan untuk hidup bersama (*le désir d’être ensemble*).",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Kesatuan wilayah secara geopolitik.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Kesamaan agama dan kepercayaan.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Renan menekankan keinginan untuk bersatu; Soekarno menambahkan unsur geopolitik."
+ },
+ {
+  "code": "TWK-0007",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Dasar hukum bela negara",
+  "difficulty": "sedang",
+  "question_text": "Bela negara bukan hanya tugas TNI dan Polri, melainkan hak dan kewajiban seluruh warga negara. Ketentuan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara tercantum dalam UUD 1945 ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pasal 30 ayat (1)",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Pasal 28E ayat (1)",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Pasal 31 ayat (1)",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Pasal 27 ayat (3)",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Pasal 26 ayat (1)",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pasal 27 ayat (3) mengatur hak dan kewajiban bela negara; Pasal 30 ayat (1) tentang pertahanan dan keamanan."
+ },
+ {
+  "code": "TWK-0008",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Nilai dasar bela negara",
+  "difficulty": "sedang",
+  "question_text": "Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara menetapkan nilai dasar bela negara. Berikut yang **bukan** termasuk nilai dasar bela negara adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Cinta tanah air.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Tunduk pada kepentingan kelompok mayoritas.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Setia kepada Pancasila sebagai ideologi negara.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Rela berkorban untuk bangsa dan negara.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Memiliki kemampuan awal bela negara.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Lima nilai dasar bela negara tidak memuat ketundukan pada kelompok mayoritas."
+ },
+ {
+  "code": "TWK-0009",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Menjaga keutuhan wilayah",
+  "difficulty": "sulit",
+  "question_text": "Seorang dosen menemukan akun media sosial yang menyebarkan peta Indonesia dengan sebagian wilayah perbatasan diklaim sebagai milik negara lain. Unggahan itu banyak dibagikan mahasiswa. Tindakan bela negara yang paling tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mengajak mahasiswa beramai-ramai menyerang akun tersebut dengan komentar kasar.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Membiarkannya karena urusan perbatasan menjadi wewenang TNI.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Membuat peta tandingan yang mengklaim wilayah negara tersebut.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Meretas akun tersebut agar unggahannya terhapus.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Melaporkan akun ke platform dan kementerian terkait, lalu mengedukasi mahasiswa tentang batas wilayah NKRI berdasarkan data resmi.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Bela negara nonfisik dilakukan lewat jalur resmi dan edukasi, bukan tindakan melanggar hukum."
+ },
+ {
+  "code": "TWK-0010",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Kemampuan awal bela negara",
+  "difficulty": "sedang",
+  "question_text": "Dalam sistem pertahanan semesta, warga negara yang secara sukarela mendaftar, dilatih, dan siap dimobilisasi untuk memperbesar serta memperkuat kekuatan komponen utama disebut ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Komponen utama",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Komponen pendukung",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Komponen cadangan",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Rakyat terlatih",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Perlindungan masyarakat (Linmas)",
+    "weight": 0
+   }
+  ],
+  "explanation": "Komponen cadangan disiapkan untuk memperbesar dan memperkuat komponen utama (TNI)."
+ },
+ {
+  "code": "TWK-0011",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Ancaman terhadap kedaulatan",
+  "difficulty": "sulit",
+  "question_text": "Pada Juni 2024 serangan *ransomware* terhadap Pusat Data Nasional Sementara melumpuhkan sejumlah layanan publik, termasuk layanan keimigrasian. Peristiwa tersebut termasuk jenis ancaman ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Militer, karena dilakukan secara terorganisasi.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Nirmiliter berdimensi teknologi dan informasi.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Militer berupa agresi oleh negara lain.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Nirmiliter berdimensi ideologi.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Nirmiliter berdimensi sosial budaya.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Serangan siber termasuk ancaman nirmiliter dimensi teknologi dan informasi."
+ },
+ {
+  "code": "TWK-0012",
+  "subtest": "TWK",
+  "materi": "Bela Negara",
+  "submateri": "Bela negara di lingkungan kerja",
+  "difficulty": "sedang",
+  "question_text": "Bela negara bagi ASN dapat diwujudkan dalam pekerjaan sehari-hari tanpa harus mengangkat senjata. Tindakan berikut yang paling mencerminkan bela negara di lingkungan kerja ASN adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menyelesaikan pekerjaan tepat waktu, menjaga kerahasiaan data negara, dan menolak gratifikasi.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Mengikuti upacara bendera setiap tanggal 17.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Memasang foto presiden dan wakil presiden di ruang kerja.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Mengikuti pelatihan dasar kemiliteran setiap tahun.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Menghafal teks Pancasila dan Pembukaan UUD 1945.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Bagi ASN, bela negara tampak dari kinerja, menjaga rahasia negara, dan antikorupsi."
+ },
+ {
+  "code": "TWK-0013",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Kejujuran",
+  "difficulty": "sedang",
+  "question_text": "Seorang pejabat pengadaan menerima parsel bernilai jutaan rupiah dari rekanan beberapa hari setelah proses tender selesai. Tindakan yang paling sesuai dengan ketentuan gratifikasi adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menerimanya karena tender sudah selesai sehingga tidak memengaruhi keputusan.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Membagikan isi parsel kepada seluruh staf agar tidak dinikmati sendiri.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Mengembalikan parsel secara diam-diam tanpa memberi tahu siapa pun.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Melaporkannya kepada KPK paling lambat 30 hari kerja sejak diterima.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Menyimpannya terlebih dahulu sampai ada pemeriksaan dari inspektorat.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Gratifikasi wajib dilaporkan kepada KPK paling lambat 30 hari kerja (Pasal 12C UU Tipikor)."
+ },
+ {
+  "code": "TWK-0014",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Konsistensi",
+  "difficulty": "sedang",
+  "question_text": "Andi selalu menegur rekan kerjanya yang datang terlambat. Namun, Andi sendiri sering meninggalkan kantor sebelum jam kerja berakhir tanpa izin. Nilai integritas yang tidak tampak pada diri Andi adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Konsistensi antara ucapan dan perbuatan.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Ketangguhan menghadapi tekanan.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Komitmen terhadap visi organisasi.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Keberanian menyampaikan kebenaran.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Kepedulian terhadap rekan kerja.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Andi tidak konsisten antara yang ia tuntut dari orang lain dan perilakunya."
+ },
+ {
+  "code": "TWK-0015",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Keteguhan moral",
+  "difficulty": "sedang",
+  "question_text": "Tim audit internal mendapat tekanan dari seorang pejabat agar temuan penyimpangan anggaran dihapus dari laporan, disertai ancaman mutasi. Sikap berintegritas yang paling tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menghapus temuan agar tim tidak dimutasi.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Melunakkan bahasa temuan sehingga tidak terlihat sebagai pelanggaran.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Tetap menyusun laporan sesuai fakta dan melaporkan tekanan tersebut melalui *whistleblowing system*.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Menunda penyusunan laporan sampai pejabat tersebut pindah tugas.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Mengundurkan diri dari tim audit agar tidak terlibat.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Integritas menuntut ketangguhan menghadapi tekanan dan pelaporan lewat saluran resmi."
+ },
+ {
+  "code": "TWK-0016",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Kejujuran",
+  "difficulty": "sedang",
+  "question_text": "Seorang pegawai menyadari ada kesalahan input data anggaran yang membuat unit kerjanya menerima kelebihan dana Rp50 juta. Belum ada pihak lain yang mengetahuinya. Tindakan yang mencerminkan kejujuran adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menggunakan kelebihan dana untuk kegiatan unit yang bermanfaat.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Menunggu sampai kesalahan ditemukan oleh auditor.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Memindahkan dana tersebut ke pos anggaran lain agar tidak terdeteksi.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Memberi tahu rekan dekat saja agar ada saksi.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Segera melaporkan kesalahan kepada atasan dan mengoreksi data sesuai prosedur.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Kejujuran berarti mengakui dan mengoreksi kesalahan meski tidak ada yang tahu."
+ },
+ {
+  "code": "TWK-0017",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Tanggung jawab",
+  "difficulty": "sedang",
+  "question_text": "Seorang anggota panitia seleksi pegawai mendapati adik kandungnya terdaftar sebagai peserta seleksi di instansinya. Tindakan yang paling sesuai dengan prinsip integritas adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Tetap menilai karena yakin dapat bersikap objektif.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Menyatakan adanya konflik kepentingan dan mundur dari penilaian peserta tersebut.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Meminta adiknya mengundurkan diri dari seleksi.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Merahasiakan hubungan keluarga agar tidak menimbulkan prasangka.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Memberikan nilai lebih rendah kepada adiknya agar terlihat adil.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Konflik kepentingan wajib dinyatakan dan pejabat terkait mundur dari keputusan."
+ },
+ {
+  "code": "TWK-0018",
+  "subtest": "TWK",
+  "materi": "Integritas",
+  "submateri": "Komitmen terhadap kepentingan negara",
+  "difficulty": "sedang",
+  "question_text": "Nilai dasar ASN “BerAKHLAK” memiliki panduan perilaku masing-masing. Panduan perilaku “melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi” termasuk nilai ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Berorientasi Pelayanan",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Kompeten",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Loyal",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Akuntabel",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Harmonis",
+    "weight": 0
+   }
+  ],
+  "explanation": "Panduan perilaku tersebut milik nilai Akuntabel."
+ },
+ {
+  "code": "TWK-0019",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "Pancasila",
+  "difficulty": "sedang",
+  "question_text": "Musyawarah desa memutuskan pembangunan jalan yang melintasi sebagian lahan warga dengan ganti rugi yang layak. Seorang warga semula keberatan, tetapi akhirnya menerima dan melaksanakan keputusan tersebut dengan lapang dada. Sikap warga itu mencerminkan pengamalan Pancasila sila ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pertama",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Kedua",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Ketiga",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Keempat",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Kelima",
+    "weight": 0
+   }
+  ],
+  "explanation": "Menerima hasil musyawarah dengan lapang dada adalah pengamalan sila keempat."
+ },
+ {
+  "code": "TWK-0020",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "Pancasila",
+  "difficulty": "sedang",
+  "question_text": "Kedudukan Pancasila sebagai sumber segala sumber hukum negara secara tegas dinyatakan dalam ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Ketetapan MPR Nomor II/MPR/1978 tentang P4.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Keputusan Presiden Nomor 24 Tahun 2016 tentang Hari Lahir Pancasila.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pasal 2 UU No. 12 Tahun 2011 menegaskan Pancasila sebagai sumber segala sumber hukum."
+ },
+ {
+  "code": "TWK-0021",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "UUD NRI Tahun 1945",
+  "difficulty": "mudah",
+  "question_text": "Tuntutan reformasi mendorong perubahan UUD 1945 agar penyelenggaraan negara lebih demokratis. Perubahan (amandemen) UUD 1945 dilakukan empat kali, yaitu pada tahun ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "1998, 1999, 2000, dan 2001",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "1999, 2001, 2002, dan 2003",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "2000, 2001, 2002, dan 2003",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "1998, 2000, 2001, dan 2002",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "1999, 2000, 2001, dan 2002",
+    "weight": 5
+   }
+  ],
+  "explanation": "Amandemen dilakukan pada Sidang MPR 1999, 2000, 2001, dan 2002."
+ },
+ {
+  "code": "TWK-0022",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "UUD NRI Tahun 1945",
+  "difficulty": "sulit",
+  "question_text": "Jenis dan hierarki peraturan perundang-undangan menurut Pasal 7 UU Nomor 12 Tahun 2011 dari yang tertinggi adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "UUD 1945 – UU/Perppu – Ketetapan MPR – PP – Perpres – Perda Provinsi – Perda Kabupaten/Kota",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "UUD 1945 – Ketetapan MPR – UU/Perppu – PP – Perpres – Perda Provinsi – Perda Kabupaten/Kota",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "UUD 1945 – Ketetapan MPR – PP – UU/Perppu – Perpres – Perda Provinsi – Perda Kabupaten/Kota",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Pancasila – UUD 1945 – UU/Perppu – Perpres – PP – Perda Provinsi – Perda Kabupaten/Kota",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "UUD 1945 – Ketetapan MPR – UU/Perppu – Perpres – PP – Perda Kabupaten/Kota – Perda Provinsi",
+    "weight": 0
+   }
+  ],
+  "explanation": "Urutan Pasal 7 ayat (1) UU No. 12 Tahun 2011: UUD, Tap MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota."
+ },
+ {
+  "code": "TWK-0023",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "NKRI",
+  "difficulty": "sedang",
+  "question_text": "Dalam perubahan UUD 1945, MPR menyepakati beberapa hal yang tidak diubah. Ketentuan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan tercantum dalam ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pasal 1 ayat (1)",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Pasal 18 ayat (1)",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Pasal 37 ayat (5)",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Pasal 25A",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Pasal 36A",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat diubah."
+ },
+ {
+  "code": "TWK-0024",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "Bhinneka Tunggal Ika",
+  "difficulty": "mudah",
+  "question_text": "Semboyan Bhinneka Tunggal Ika yang tertulis pada lambang negara Garuda Pancasila diambil dari kitab ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Negarakertagama karya Mpu Prapanca",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Sutasoma karya Mpu Tantular",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Arjunawiwaha karya Mpu Kanwa",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Pararaton karya pujangga Majapahit",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Bharatayuddha karya Mpu Sedah dan Mpu Panuluh",
+    "weight": 0
+   }
+  ],
+  "explanation": "Semboyan berasal dari kitab Sutasoma karya Mpu Tantular (Majapahit)."
+ },
+ {
+  "code": "TWK-0025",
+  "subtest": "TWK",
+  "materi": "Empat Konsensus Kebangsaan",
+  "submateri": "NKRI",
+  "difficulty": "sedang",
+  "question_text": "Sebelum 1957, wilayah laut Indonesia hanya diukur 3 mil dari garis pantai setiap pulau sehingga terdapat laut bebas di antara pulau-pulau. Deklarasi Djuanda 13 Desember 1957 sangat penting bagi keutuhan NKRI karena ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menetapkan batas wilayah udara Indonesia secara internasional.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Menyatakan Indonesia keluar dari perjanjian dengan Belanda.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Mengakhiri sengketa perbatasan darat dengan negara tetangga.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Menetapkan zona ekonomi eksklusif selebar 200 mil laut.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Menyatakan laut di antara dan di sekitar pulau-pulau sebagai bagian wilayah Indonesia sehingga menjadi satu kesatuan.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Deklarasi Djuanda melahirkan konsep negara kepulauan, kemudian diakui dalam UNCLOS 1982."
+ },
+ {
+  "code": "TWK-0026",
+  "subtest": "TWK",
+  "materi": "Bahasa Indonesia",
+  "submateri": "Kedudukan bahasa Indonesia",
+  "difficulty": "sedang",
+  "question_text": "Bahasa Indonesia memiliki dua kedudukan penting, yaitu sebagai bahasa negara dan bahasa persatuan. Dasar kedudukan tersebut secara berturut-turut adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Sumpah Pemuda 1928 dan Pasal 36 UUD 1945",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Pasal 32 UUD 1945 dan Kongres Bahasa Indonesia I 1938",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Pasal 36 UUD 1945 dan Sumpah Pemuda 1928",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "UU Nomor 24 Tahun 2009 dan Pasal 32 UUD 1945",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Proklamasi Kemerdekaan 1945 dan Sumpah Pemuda 1928",
+    "weight": 0
+   }
+  ],
+  "explanation": "Bahasa negara: Pasal 36 UUD 1945; bahasa persatuan: ikrar Sumpah Pemuda 1928."
+ },
+ {
+  "code": "TWK-0027",
+  "subtest": "TWK",
+  "materi": "Bahasa Indonesia",
+  "submateri": "Penggunaan bahasa Indonesia",
+  "difficulty": "sedang",
+  "question_text": "Sebuah pengembang menamai kompleks perumahan barunya “Green Valley Residence”. Berdasarkan UU Nomor 24 Tahun 2009, penamaan tersebut ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Diperbolehkan karena perumahan merupakan milik swasta.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Diperbolehkan asalkan ditulis lebih kecil daripada nama dalam bahasa daerah.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Diperbolehkan karena nama asing lebih menarik bagi pembeli.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Wajib menggunakan bahasa Indonesia; bahasa asing hanya boleh dipakai jika bernilai sejarah, budaya, adat istiadat, atau keagamaan.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Wajib menggunakan bahasa daerah setempat sebagai bentuk pelestarian budaya.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pasal 36 UU No. 24 Tahun 2009 mewajibkan bahasa Indonesia untuk nama kawasan permukiman."
+ },
+ {
+  "code": "TWK-0028",
+  "subtest": "TWK",
+  "materi": "Bahasa Indonesia",
+  "submateri": "Kalimat efektif",
+  "difficulty": "sedang",
+  "question_text": "Kalimat berikut yang paling efektif adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Para hadirin-hadirin dimohon untuk berdiri.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Berdasarkan hasil rapat memutuskan bahwa kegiatan ditunda.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Kepada seluruh peserta diharapkan hadir tepat waktu.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Agar supaya pelayanan lebih cepat, sistem antrean diperbarui.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Panitia menunda kegiatan berdasarkan hasil rapat.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Opsi lain mengandung pleonasme (A, D) atau tidak bersubjek (B, C)."
+ },
+ {
+  "code": "TWK-0029",
+  "subtest": "TWK",
+  "materi": "Bahasa Indonesia",
+  "submateri": "Ejaan",
+  "difficulty": "sedang",
+  "question_text": "Kalimat yang penulisannya sesuai dengan Ejaan Bahasa Indonesia yang Disempurnakan (EYD) adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Ia di tugaskan ke Kabupaten Sleman bulan depan.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Para pegawai mengikuti apel pagi di halaman kantor.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Kantor kami terletak disebelah balai kota.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Surat itu sudah di kirimkan kemarin sore.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Kami menunggu diluar gedung sejak pagi.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Imbuhan *di-* ditulis serangkai (ditugaskan, dikirimkan), preposisi *di* ditulis terpisah (di sebelah, di luar)."
+ },
+ {
+  "code": "TWK-0030",
+  "subtest": "TWK",
+  "materi": "Bahasa Indonesia",
+  "submateri": "Kata baku",
+  "difficulty": "mudah",
+  "question_text": "Kelompok kata berikut yang seluruhnya baku adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "analisis, kualitas, praktik, jadwal",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "analisa, kwalitas, praktek, jadual",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "analisis, kwalitas, praktik, jadual",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "analisa, kualitas, praktek, jadwal",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "analisis, kualitas, praktek, jadwal",
+    "weight": 0
+   }
+  ],
+  "explanation": "Bentuk baku: analisis, kualitas, praktik, jadwal."
+ },
+ {
+  "code": "TIU-0001",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Penalaran Induktif",
+  "difficulty": "sedang",
+  "question_text": "Data lima tahun terakhir di 40 kantor kecamatan menunjukkan bahwa setelah menerapkan antrean daring, rata-rata waktu tunggu warga turun 30–40%. Kantor Kecamatan Sukamaju yang karakteristiknya serupa akan menerapkan antrean daring bulan depan. Perkiraan yang paling mungkin benar adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Waktu tunggu di Kecamatan Sukamaju pasti turun tepat 40%.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Waktu tunggu di Kecamatan Sukamaju kemungkinan besar akan turun.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Waktu tunggu di Kecamatan Sukamaju akan naik karena warga belum terbiasa.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Antrean daring tidak berpengaruh terhadap waktu tunggu.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Semua kantor kecamatan di Indonesia sudah menerapkan antrean daring.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pola konsisten pada 40 kantor serupa mendukung perkiraan bahwa waktu tunggu kemungkinan turun; kepastian angka tepat (A) tidak dapat disimpulkan secara induktif."
+ },
+ {
+  "code": "TIU-0002",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Penalaran Induktif",
+  "difficulty": "sedang",
+  "question_text": "Survei di 25 puskesmas menunjukkan bahwa puskesmas yang membuka layanan sore hari mencatat kunjungan pasien usia kerja dua kali lebih banyak daripada puskesmas yang hanya buka pagi, sedangkan kunjungan pasien lansia relatif sama. Generalisasi yang paling tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Layanan sore hari meningkatkan kunjungan pasien lansia.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Pasien usia kerja tidak membutuhkan layanan kesehatan.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Semua puskesmas wajib buka 24 jam.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Layanan sore hari cenderung memperluas akses bagi pasien usia kerja.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Puskesmas yang buka pagi memiliki kualitas layanan lebih rendah.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Data hanya menunjukkan perbedaan pada pasien usia kerja, sehingga generalisasi yang didukung data adalah layanan sore memperluas akses kelompok tersebut."
+ },
+ {
+  "code": "TIU-0003",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Penalaran Induktif",
+  "difficulty": "mudah",
+  "question_text": "Selama lima tahun terakhir, penjualan payung dan jas hujan di sebuah toko selalu meningkat tajam setiap November–Februari dan menurun pada Juni–Agustus. Penjelasan yang paling mungkin atas pola tersebut adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pola penjualan mengikuti musim hujan dan musim kemarau.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Toko selalu memberikan diskon besar setiap November.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Harga payung lebih murah pada akhir tahun.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Pembeli lebih banyak menerima gaji pada akhir tahun.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Pemasok hanya mengirim barang pada November–Februari.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Periode kenaikan bertepatan dengan musim hujan dan penurunan dengan musim kemarau; penjelasan lain tidak didukung informasi."
+ },
+ {
+  "code": "TIU-0004",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Penalaran Induktif",
+  "difficulty": "sedang",
+  "question_text": "Persentase warga sebuah kabupaten yang mengurus administrasi kependudukan secara daring: 2021 = 20%, 2022 = 32%, 2023 = 45%, 2024 = 57%, 2025 = 70%. Jika tren tersebut berlanjut, perkiraan yang paling masuk akal untuk tahun 2026 adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Sekitar 60%",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Tetap 70%",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Sekitar 82%",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Tepat 100%",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Sekitar 95%",
+    "weight": 0
+   }
+  ],
+  "explanation": "Kenaikan rata-rata sekitar 12–13 poin per tahun, sehingga 70% + ±12 ≈ 82%."
+ },
+ {
+  "code": "TIU-0005",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Silogisme",
+  "difficulty": "mudah",
+  "question_text": "Semua pegawai yang lulus pelatihan mendapatkan sertifikat. Sebagian pegawai bagian keuangan lulus pelatihan. Kesimpulan yang tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Semua pegawai bagian keuangan mendapatkan sertifikat.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Sebagian pegawai bagian keuangan mendapatkan sertifikat.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Sebagian pegawai yang mendapatkan sertifikat tidak lulus pelatihan.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Semua yang mendapatkan sertifikat adalah pegawai bagian keuangan.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Tidak ada pegawai bagian keuangan yang mendapatkan sertifikat.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Semua lulus → sertifikat; sebagian keuangan lulus → sebagian keuangan bersertifikat."
+ },
+ {
+  "code": "TIU-0006",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Silogisme",
+  "difficulty": "mudah",
+  "question_text": "Jika hujan turun, jalan di depan kantor menjadi licin. Pagi ini jalan di depan kantor tidak licin. Kesimpulan yang tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pagi ini hujan turun.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Pagi ini hujan turun, tetapi jalan sudah kering.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Jalan licin bukan karena hujan.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Pagi ini hujan tidak turun.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Tidak dapat ditarik kesimpulan.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Modus tollens: p → q, \\~q, maka \\~p."
+ },
+ {
+  "code": "TIU-0007",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Silogisme",
+  "difficulty": "sedang",
+  "question_text": "Jika harga BBM naik, biaya transportasi naik. Jika biaya transportasi naik, harga barang naik. Bulan ini harga barang tidak naik. Kesimpulan yang tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Harga BBM naik, tetapi biaya transportasi tetap.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Biaya transportasi naik.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Harga BBM tidak naik.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Harga BBM naik.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Harga barang naik jika harga BBM tidak naik.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Silogisme menghasilkan BBM naik → harga barang naik; harga barang tidak naik, maka BBM tidak naik."
+ },
+ {
+  "code": "TIU-0008",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Silogisme",
+  "difficulty": "sedang",
+  "question_text": "Semua atlet rajin berlatih. Tidak ada orang yang rajin berlatih yang mudah menyerah. Kesimpulan yang tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Semua yang tidak mudah menyerah adalah atlet.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Sebagian atlet mudah menyerah.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Semua yang rajin berlatih adalah atlet.",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Sebagian yang mudah menyerah adalah atlet.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Tidak ada atlet yang mudah menyerah.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Atlet → rajin berlatih → tidak mudah menyerah."
+ },
+ {
+  "code": "TIU-0009",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Analitis",
+  "difficulty": "sedang",
+  "question_text": "Lima pegawai, yaitu P, Q, R, S, dan T, duduk berjajar dari kiri ke kanan dengan ketentuan berikut.\n\n1. R duduk tepat di tengah.\n2. P duduk tepat di sebelah kanan R.\n3. T tidak duduk di ujung.\n4. S duduk di sebelah kiri Q.\n\nPegawai yang duduk di ujung kanan adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "P",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Q",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "R",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "S",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "T",
+    "weight": 0
+   }
+  ],
+  "explanation": "Urutan: S, T, R, P, Q."
+ },
+ {
+  "code": "TIU-0010",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Analitis",
+  "difficulty": "mudah",
+  "question_text": "Ani lebih tinggi daripada Budi. Citra lebih pendek daripada Budi. Dewi lebih tinggi daripada Ani. Eko lebih tinggi daripada Citra, tetapi lebih pendek daripada Budi. Orang yang tubuhnya paling pendek kedua adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Ani",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Budi",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Citra",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Eko",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Dewi",
+    "weight": 0
+   }
+  ],
+  "explanation": "Urutan dari tertinggi: Dewi, Ani, Budi, Eko, Citra."
+ },
+ {
+  "code": "TIU-0011",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Analitis",
+  "difficulty": "sulit",
+  "question_text": "Sebuah kantor mengadakan pelatihan selama lima hari (Senin–Jumat) untuk lima materi, yaitu K, L, M, N, dan O. Setiap hari hanya satu materi dengan ketentuan berikut.\n\n1. Materi M dilaksanakan hari Rabu.\n2. Materi K dilaksanakan sebelum materi L.\n3. Materi N dilaksanakan sehari setelah materi M.\n4. Materi O tidak dilaksanakan hari Senin.\n\nMateri yang pasti dilaksanakan hari Senin adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "K",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "L",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "N",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "O",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Tidak dapat ditentukan",
+    "weight": 0
+   }
+  ],
+  "explanation": "M Rabu, N Kamis; O Selasa atau Jumat; K sebelum L sehingga K selalu Senin."
+ },
+ {
+  "code": "TIU-0012",
+  "subtest": "TIU",
+  "materi": "Kemampuan Verbal",
+  "submateri": "Analitis",
+  "difficulty": "sulit",
+  "question_text": "Enam pegawai, yaitu A, B, C, D, E, dan F, dibagi menjadi dua kelompok yang masing-masing beranggotakan tiga orang dengan ketentuan berikut.\n\n1. A dan B tidak boleh satu kelompok.\n2. C harus satu kelompok dengan D.\n3. E tidak boleh satu kelompok dengan C.\n\nJika A satu kelompok dengan E, anggota kelompok yang lain adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "B, C, dan F",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "B, D, dan F",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "C, D, dan F",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "B, E, dan F",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "B, C, dan D",
+    "weight": 5
+   }
+  ],
+  "explanation": "Kelompok A–E harus berisi F (B, C, D tidak bisa), jadi kelompok lain B, C, D."
+ },
+ {
+  "code": "TIU-0013",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Berhitung",
+  "difficulty": "mudah",
+  "question_text": "Hasil dari 25% × 480 + 0,75 × 160 − 3/8 × 64 adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "196",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "206",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "216",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "226",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "236",
+    "weight": 0
+   }
+  ],
+  "explanation": "120 + 120 − 24 = 216."
+ },
+ {
+  "code": "TIU-0014",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Berhitung",
+  "difficulty": "sedang",
+  "question_text": "Hasil dari √1.764 + 2,5² − 15 adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "31,25",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "32,25",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "32,75",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "33,25",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "34,25",
+    "weight": 0
+   }
+  ],
+  "explanation": "42 + 6,25 − 15 = 33,25."
+ },
+ {
+  "code": "TIU-0015",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Berhitung",
+  "difficulty": "sedang",
+  "question_text": "Jika x = 0,125 dan y = 1/5, nilai dari (x + y) : (x × y) adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "5",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "8",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "10",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "12",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "13",
+    "weight": 5
+   }
+  ],
+  "explanation": "0,325 : 0,025 = 13."
+ },
+ {
+  "code": "TIU-0016",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Berhitung",
+  "difficulty": "mudah",
+  "question_text": "Nilai 3/4 dari 2/5 dari 1.200 adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "360",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "380",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "400",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "420",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "450",
+    "weight": 0
+   }
+  ],
+  "explanation": "2/5 × 1.200 = 480; 3/4 × 480 = 360."
+ },
+ {
+  "code": "TIU-0017",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Soal Cerita",
+  "difficulty": "sulit",
+  "question_text": "Rina mengendarai motor dari kota A ke kota B yang berjarak 120 km dengan kecepatan 60 km/jam, berangkat pukul 07.30. Budi berangkat dari kota B ke kota A pukul 08.00 dengan kecepatan 40 km/jam melalui jalan yang sama. Mereka akan berpapasan pada pukul ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "08.36",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "08.45",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "08.54",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "09.00",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "09.12",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pukul 08.00 Rina sudah 30 km; sisa 90 km : 100 km/jam = 54 menit."
+ },
+ {
+  "code": "TIU-0018",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Soal Cerita",
+  "difficulty": "sulit",
+  "question_text": "Pegawai A dapat menyelesaikan pendataan arsip dalam 12 hari, sedangkan pegawai B dalam 18 hari. Mereka bekerja bersama selama 4 hari, lalu A dipindahtugaskan. Sisa pekerjaan diselesaikan B sendiri dalam waktu ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "5 hari",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "8 hari",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "9 hari",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "10 hari",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "12 hari",
+    "weight": 0
+   }
+  ],
+  "explanation": "4 hari bersama = 4 × 5/36 = 5/9; sisa 4/9 × 18 = 8 hari."
+ },
+ {
+  "code": "TIU-0019",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Soal Cerita",
+  "difficulty": "mudah",
+  "question_text": "Sebuah kemeja berharga Rp250.000 mendapat diskon 20%, kemudian diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Rp172.500",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Rp175.000",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Rp177.500",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Rp180.000",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Rp187.500",
+    "weight": 0
+   }
+  ],
+  "explanation": "250.000 × 0,8 × 0,9 = 180.000."
+ },
+ {
+  "code": "TIU-0020",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Soal Cerita",
+  "difficulty": "sedang",
+  "question_text": "Usia ayah sekarang tiga kali usia anaknya. Sepuluh tahun lagi, usia ayah menjadi dua kali usia anaknya. Jumlah usia ayah dan anak saat ini adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "40 tahun",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "44 tahun",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "48 tahun",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "50 tahun",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "52 tahun",
+    "weight": 0
+   }
+  ],
+  "explanation": "3x + 10 = 2(x + 10) → x = 10; usia 30 + 10 = 40."
+ },
+ {
+  "code": "TIU-0021",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Deret Angka",
+  "difficulty": "mudah",
+  "question_text": "3, 6, 11, 18, 27, ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "36",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "37",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "38",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "39",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "40",
+    "weight": 0
+   }
+  ],
+  "explanation": "Selisih 3, 5, 7, 9, 11 → 27 + 11 = 38."
+ },
+ {
+  "code": "TIU-0022",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Deret Angka",
+  "difficulty": "sedang",
+  "question_text": "4, 8, 6, 12, 10, 20, 18, ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "34",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "36",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "38",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "40",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "22",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pola ×2, −2 bergantian → 18 × 2 = 36."
+ },
+ {
+  "code": "TIU-0023",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Deret Angka",
+  "difficulty": "sedang",
+  "question_text": "1, 2, 4, 7, 11, 16, ……, ……",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "21, 27",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "22, 28",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "23, 30",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "21, 28",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "22, 29",
+    "weight": 5
+   }
+  ],
+  "explanation": "Selisih 1, 2, 3, 4, 5, 6, 7 → 22, 29."
+ },
+ {
+  "code": "TIU-0024",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Deret Angka",
+  "difficulty": "sulit",
+  "question_text": "2, 5, 14, 41, 122, ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "362",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "363",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "364",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "365",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "366",
+    "weight": 0
+   }
+  ],
+  "explanation": "Pola ×3 − 1 → 122 × 3 − 1 = 365."
+ },
+ {
+  "code": "TIU-0025",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Perbandingan Kuantitatif",
+  "difficulty": "sedang",
+  "question_text": "P = 3/8 dari 240\nQ = 45% dari 200\n\nHubungan yang tepat antara P dan Q adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "P = Q",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "P > Q",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "P < Q",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "P = 2Q",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Hubungan P dan Q tidak dapat ditentukan",
+    "weight": 0
+   }
+  ],
+  "explanation": "P = 3/8 × 240 = 90 dan Q = 0,45 × 200 = 90, sehingga P = Q."
+ },
+ {
+  "code": "TIU-0026",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Perbandingan Kuantitatif",
+  "difficulty": "sulit",
+  "question_text": "Diketahui x² = 49 dan y = 7.\n\nHubungan yang tepat antara x dan y adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "x > y",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "x < y",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "x = y",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "x = −y",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Hubungan x dan y tidak dapat ditentukan",
+    "weight": 5
+   }
+  ],
+  "explanation": "x² = 49 berarti x = 7 atau x = −7. Jika x = 7 maka x = y, jika x = −7 maka x < y. Karena tidak pasti, hubungannya tidak dapat ditentukan."
+ },
+ {
+  "code": "TIU-0027",
+  "subtest": "TIU",
+  "materi": "Kemampuan Numerik",
+  "submateri": "Perbandingan Kuantitatif",
+  "difficulty": "sedang",
+  "question_text": "Tiga toko menjual beras dengan kualitas sama:\n- Toko A: Rp36.000 untuk 3 kg\n- Toko B: Rp50.000 untuk 4 kg\n- Toko C: Rp58.500 untuk 5 kg\n\nKesimpulan yang tepat adalah ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Toko A paling murah per kilogram.",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Toko B paling murah per kilogram.",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Toko C paling murah dan Toko B paling mahal per kilogram.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Harga per kilogram ketiga toko sama.",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Toko A paling mahal per kilogram.",
+    "weight": 0
+   }
+  ],
+  "explanation": "Harga per kg: A = Rp12.000, B = Rp12.500, C = Rp11.700. Jadi C paling murah dan B paling mahal."
+ },
+ {
+  "code": "TIU-0028",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Analogi",
+  "difficulty": "sedang",
+  "question_text": "Gambar 1 berhubungan dengan gambar 2. Dengan pola yang sama, gambar 3 berhubungan dengan gambar ………",
+  "image_url": "/soal/q28.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Gambar diputar 90° searah jarum jam."
+ },
+ {
+  "code": "TIU-0029",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Analogi",
+  "difficulty": "sedang",
+  "question_text": "Gambar 1 berhubungan dengan gambar 2. Dengan pola yang sama, gambar 3 berhubungan dengan gambar ………",
+  "image_url": "/soal/q29.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Bangun luar dan bangun dalam bertukar posisi sekaligus bertukar warna."
+ },
+ {
+  "code": "TIU-0030",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Analogi",
+  "difficulty": "mudah",
+  "question_text": "Gambar 1 berhubungan dengan gambar 2. Dengan pola yang sama, gambar 3 berhubungan dengan gambar ………",
+  "image_url": "/soal/q30.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Jumlah sisi bertambah satu dan warna dibalik: segi lima hitam menjadi segi enam putih."
+ },
+ {
+  "code": "TIU-0031",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Penalaran Matriks",
+  "difficulty": "mudah",
+  "question_text": "Perhatikan matriks gambar berikut. Gambar yang tepat untuk mengisi kotak bertanda \"?\" adalah ………",
+  "image_url": "/soal/q31m.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Setiap baris berisi bangun yang sama dengan jumlah bertambah 1, 2, 3. Baris ketiga berisi segitiga, sehingga kotak kosong berisi tiga segitiga."
+ },
+ {
+  "code": "TIU-0032",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Penalaran Matriks",
+  "difficulty": "sedang",
+  "question_text": "Perhatikan matriks gambar berikut. Gambar yang tepat untuk mengisi kotak bertanda \"?\" adalah ………",
+  "image_url": "/soal/q32m.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Setiap baris memuat lingkaran, persegi, dan segitiga satu kali; warna ditentukan baris (putih, hitam, abu-abu). Baris ketiga belum memiliki persegi, jadi jawabannya persegi abu-abu."
+ },
+ {
+  "code": "TIU-0033",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Penalaran Matriks",
+  "difficulty": "sulit",
+  "question_text": "Perhatikan matriks gambar berikut. Gambar yang tepat untuk mengisi kotak bertanda \"?\" adalah ………",
+  "image_url": "/soal/q33m.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 5
+   }
+  ],
+  "explanation": "Kolom ketiga merupakan gabungan (tumpukan) gambar kolom pertama dan kedua. Lingkaran digabung garis tegak menghasilkan lingkaran dengan garis tegak."
+ },
+ {
+  "code": "TIU-0034",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Serial",
+  "difficulty": "sedang",
+  "question_text": "Lanjutan dari pola gambar berikut adalah ………",
+  "image_url": "/soal/q34.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 0
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Titik berpindah satu sudut searah jarum jam dan garis berputar 45°: titik di kiri atas, garis mendatar."
+ },
+ {
+  "code": "TIU-0035",
+  "subtest": "TIU",
+  "materi": "Kemampuan Figural",
+  "submateri": "Serial",
+  "difficulty": "sedang",
+  "question_text": "Lanjutan dari pola gambar berikut adalah ………",
+  "image_url": "/soal/q35.png",
+  "options": [
+   {
+    "label": "A",
+    "text": "Gambar A",
+    "weight": 0
+   },
+   {
+    "label": "B",
+    "text": "Gambar B",
+    "weight": 0
+   },
+   {
+    "label": "C",
+    "text": "Gambar C",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Gambar D",
+    "weight": 0
+   },
+   {
+    "label": "E",
+    "text": "Gambar E",
+    "weight": 0
+   }
+  ],
+  "explanation": "Panah berputar 45° searah jarum jam dengan warna hitam–putih bergantian: panah ke bawah berwarna hitam."
+ },
+ {
+  "code": "TKP-0001",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Orientasi pelayanan",
+  "difficulty": "sedang",
+  "question_text": "Anda petugas loket di kantor kependudukan. Sepuluh menit sebelum layanan tutup, datang seorang warga lansia dari desa yang jauh. Berkasnya kurang satu dokumen. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menolak berkasnya karena tidak lengkap dan layanan hampir tutup.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Memeriksa berkas, menjelaskan dokumen yang kurang, dan menawarkan alternatif pengiriman susulan secara daring bila aturan memungkinkan.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Meminta beliau datang lagi besok dengan berkas lengkap.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menerima berkasnya agar beliau tidak kecewa walaupun belum lengkap.",
+    "weight": 2
+   },
+   {
+    "label": "E",
+    "text": "Menjelaskan dokumen yang kurang dan memberikan daftar persyaratan tertulis.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 3, D = 2, E = 4. Indikator yang diukur: orientasi pelayanan (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0002",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Respons cepat dan ramah",
+  "difficulty": "sedang",
+  "question_text": "Seorang warga menulis komentar marah di akun media sosial instansi Anda karena layanan lambat. Sebagian tuduhannya tidak sesuai fakta. Sebagai admin media sosial, Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menghapus komentar tersebut agar tidak merusak citra instansi.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Membalas dengan menjelaskan bahwa tuduhannya salah.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Merespons dengan sopan, meminta maaf atas ketidaknyamanan, meminta data layanannya melalui pesan pribadi, lalu menindaklanjuti ke unit terkait.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Meneruskan keluhan tersebut kepada atasan untuk ditanggapi.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menyampaikan permohonan maaf dan menjelaskan prosedur layanan secara umum.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: respons cepat dan ramah (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0003",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Pelayanan tanpa pamrih",
+  "difficulty": "sedang",
+  "question_text": "Anda bertugas di bagian pendaftaran rumah sakit daerah. Saat antrean panjang, seseorang yang mengaku kerabat pejabat meminta didahulukan. Kondisinya tidak darurat. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mendahulukannya agar tidak bermasalah dengan pejabat tersebut.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Memintanya menyampaikan permintaan itu kepada atasan saya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Mengabaikan permintaannya dan melanjutkan pelayanan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menolak dan menyarankannya mengambil nomor antrean.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menjelaskan dengan sopan bahwa semua pasien dilayani sesuai antrean, kecuali kasus gawat darurat berdasarkan triase.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: pelayanan tanpa pamrih (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0004",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Perbaikan kualitas layanan",
+  "difficulty": "sedang",
+  "question_text": "Anda menemukan bahwa satu jenis layanan di unit Anda memerlukan lima tanda tangan sehingga prosesnya memakan waktu seminggu. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menyusun usulan penyederhanaan alur beserta data waktu layanan, lalu menyampaikannya kepada atasan.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Menjalankan prosedur seperti biasa karena sudah menjadi aturan.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Mengeluhkan prosedur tersebut kepada rekan kerja.",
+    "weight": 1
+   },
+   {
+    "label": "D",
+    "text": "Memberi tahu warga bahwa prosedurnya memang lama agar mereka maklum.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Membantu warga melengkapi berkas sejak awal agar proses tidak tertahan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 2, C = 1, D = 3, E = 4. Indikator yang diukur: perbaikan kualitas layanan (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0005",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Pelayanan inklusif",
+  "difficulty": "sedang",
+  "question_text": "Seorang penyandang disabilitas netra datang untuk mengurus layanan. Formulir di kantor Anda hanya tersedia dalam bentuk cetak biasa. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Memberikan formulir dan menunjukkan meja pengisian.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Memintanya datang kembali bersama pendamping.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Meminta rekan lain untuk membantunya.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Membacakan dan membantu mengisi formulir sesuai keterangannya, lalu mengusulkan formulir yang aksesibel kepada pimpinan.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Membantu mengisi formulir sesuai keterangannya.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: pelayanan inklusif (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0006",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Pelayanan tanpa pamrih",
+  "difficulty": "sedang",
+  "question_text": "Setelah urusannya selesai, seorang warga menyodorkan amplop berisi uang sebagai tanda terima kasih. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menerimanya karena urusan sudah selesai dan diberikan dengan ikhlas.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menolak dengan sopan sambil menjelaskan bahwa layanan tidak dipungut biaya dan ASN dilarang menerima gratifikasi.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Menolak dengan tegas tanpa memberi penjelasan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menerimanya lalu memasukkannya ke kas kantor.",
+    "weight": 2
+   },
+   {
+    "label": "E",
+    "text": "Menolak dan menyarankan warga mengisi survei kepuasan sebagai bentuk apresiasi.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 3, D = 2, E = 4. Indikator yang diukur: pelayanan tanpa pamrih (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0007",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Efektivitas pelayanan",
+  "difficulty": "sedang",
+  "question_text": "Unit Anda menargetkan 50 pemohon terlayani setiap hari. Banyak pemohon bertanya panjang lebar sehingga target sering tidak tercapai. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mengabaikan pertanyaan di luar urusan pemohon.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Meminta pemohon membaca papan informasi sendiri.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Membatasi waktu tanya jawab agar target tercapai.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menjawab semua pertanyaan walaupun target tidak tercapai.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menjawab pertanyaan secukupnya dan menyiapkan lembar informasi atau FAQ agar layanan efektif tanpa mengurangi kualitas.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: efektivitas pelayanan (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0008",
+  "subtest": "TKP",
+  "materi": "Pelayanan Publik",
+  "submateri": "Perbaikan kualitas layanan",
+  "difficulty": "sedang",
+  "question_text": "Seorang pemohon sudah dua kali datang karena salah memahami pengumuman persyaratan yang ternyata memang kurang jelas. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menjelaskan bahwa informasi sudah tersedia di papan pengumuman.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Meminta maaf dan memintanya kembali besok.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Meminta maaf, membantu menyelesaikan urusannya hari itu, dan mengusulkan perbaikan isi pengumuman.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Menjelaskan ulang persyaratan secara rinci.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Membantu menyelesaikan urusannya hari itu.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: perbaikan kualitas layanan (Pelayanan Publik)."
+ },
+ {
+  "code": "TKP-0009",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Adaptasi sosial",
+  "difficulty": "sedang",
+  "question_text": "Anda ditempatkan di daerah yang bahasa dan adat istiadatnya sangat berbeda dengan daerah asal Anda. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mempelajari bahasa dan adat setempat serta aktif dalam kegiatan masyarakat.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Bergaul hanya dengan pegawai yang berasal dari daerah yang sama.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Segera mengajukan permohonan mutasi.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Menyesuaikan diri seperlunya selama di kantor.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mempelajari bahasa setempat agar mudah berkomunikasi dalam pekerjaan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: adaptasi sosial (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0010",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Toleransi",
+  "difficulty": "sedang",
+  "question_text": "Rekan kerja yang berbeda agama mengundang Anda ke rumahnya saat merayakan hari raya. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Tidak datang dan tidak memberi kabar.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menolak karena berbeda keyakinan.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Mengirim ucapan selamat melalui pesan singkat.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Datang bersilaturahmi dengan tetap menjaga prinsip keyakinan saya.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Datang sebentar bersama rekan kerja lainnya.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: toleransi (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0011",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Menghargai keberagaman",
+  "difficulty": "sedang",
+  "question_text": "Dalam rapat, beberapa peserta menjadikan asal suku seorang rekan sebagai bahan candaan. Rekan tersebut tampak tidak nyaman. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Ikut tertawa agar suasana rapat tetap cair.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Diam saja karena bukan urusan saya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Mengingatkan dengan santun bahwa candaan tersebut dapat menyinggung, lalu mengajak kembali ke agenda rapat.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Menghibur rekan tersebut setelah rapat selesai.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengalihkan pembicaraan ke agenda rapat.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: menghargai keberagaman (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0012",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Hubungan sosial positif",
+  "difficulty": "sedang",
+  "question_text": "Masyarakat di tempat tugas Anda rutin bergotong royong setiap Minggu pagi, padahal hari Minggu adalah waktu istirahat Anda. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Tidak pernah ikut karena hari Minggu adalah hari libur.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Ikut jika diminta langsung oleh ketua RT.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Ikut sesekali jika sedang tidak lelah.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Ikut serta jika tidak ada keperluan keluarga yang mendesak.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Ikut serta secara rutin dan mengatur waktu istirahat di hari lain.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: hubungan sosial positif (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0013",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Adaptasi sosial",
+  "difficulty": "sedang",
+  "question_text": "Atasan baru Anda berasal dari daerah dengan gaya bicara yang sangat lugas. Beberapa rekan merasa tersinggung dengan caranya memberi arahan. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Ikut membicarakan atasan di belakangnya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Memahami perbedaan gaya komunikasi, fokus pada isi arahan, dan membantu menjembatani pemahaman rekan-rekan.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Menyampaikan keberatan rekan-rekan kepada atasan dalam rapat terbuka.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menghindari interaksi langsung dengan atasan.",
+    "weight": 2
+   },
+   {
+    "label": "E",
+    "text": "Fokus menjalankan arahan tanpa terpengaruh gaya bicaranya.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 3, D = 2, E = 4. Indikator yang diukur: adaptasi sosial (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0014",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Komunitas harmonis",
+  "difficulty": "sedang",
+  "question_text": "Rekan baru dari luar daerah sering salah paham dengan istilah lokal yang digunakan di kantor. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menjelaskan arti istilah tersebut dan mengajaknya mengenal budaya setempat.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Menertawakannya karena terdengar lucu.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Membiarkannya belajar sendiri.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Menggunakan bahasa Indonesia ketika berbicara dengannya.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menjelaskan arti istilah setiap kali ia bertanya.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: komunitas harmonis (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0015",
+  "subtest": "TKP",
+  "materi": "Sosial Budaya",
+  "submateri": "Menghargai keberagaman",
+  "difficulty": "sedang",
+  "question_text": "Program instansi Anda dinilai bertentangan dengan kebiasaan masyarakat adat setempat sehingga warga menolaknya. Sikap Anda sebagai pelaksana program ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Tetap menjalankan program apa pun reaksi warga.",
+    "weight": 2
+   },
+   {
+    "label": "B",
+    "text": "Menunda pelaksanaan tanpa berkoordinasi dengan atasan.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Menyosialisasikan program secara berulang kepada warga.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Berdialog dengan tokoh adat untuk mencari titik temu, lalu melaporkan masukan masyarakat kepada pimpinan.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Melibatkan tokoh adat dalam kegiatan sosialisasi program.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 2, B = 1, C = 3, D = 5, E = 4. Indikator yang diukur: menghargai keberagaman (Sosial Budaya)."
+ },
+ {
+  "code": "TKP-0016",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Kolaborasi eksternal",
+  "difficulty": "sedang",
+  "question_text": "Anda menjadi koordinator kegiatan lintas unit. Salah satu unit selalu terlambat menyerahkan data sehingga laporan tertunda. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menunggu sampai data diberikan.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menyusun laporan dengan data seadanya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Melaporkan unit tersebut kepada pimpinan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Mengirim surat resmi berisi pengingat tenggat.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menghubungi penanggung jawab unit, menjelaskan kebutuhan dan tenggat, serta menawarkan bantuan teknis.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: kolaborasi eksternal (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0017",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Kerja sama tim",
+  "difficulty": "sedang",
+  "question_text": "Seorang rekan satu tim tidak berkontribusi dalam penyusunan laporan bersama. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Membiarkannya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Mengajaknya berdiskusi untuk mengetahui kendalanya dan membagi ulang tugas sesuai kemampuannya.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Mengerjakan bagiannya agar laporan selesai.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Melaporkannya kepada atasan.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengingatkannya tentang tenggat laporan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: kerja sama tim (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0018",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Memelihara hubungan kerja",
+  "difficulty": "sedang",
+  "question_text": "Anda ditugaskan bekerja sama dengan instansi lain yang pernah berselisih dengan instansi Anda. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menolak karena pengalaman buruk sebelumnya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Bekerja sama seadanya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Bekerja sama secara profesional dan fokus pada tujuan bersama.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Meminta rekan lain yang menangani kerja sama tersebut.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Bekerja sama dengan membuat kesepakatan tertulis tentang pembagian peran.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: memelihara hubungan kerja (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0019",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Kerja sama tim",
+  "difficulty": "sedang",
+  "question_text": "Usulan Anda ditolak dalam rapat tim, dan tim memilih usulan rekan lain. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mendukung keputusan tim dan berkontribusi maksimal menjalankan usulan tersebut.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Tetap memaksakan usulan saya.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Menerima keputusan, tetapi tidak antusias.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Menerima keputusan tim.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menerima keputusan dan menjalankan bagian tugas saya.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: kerja sama tim (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0020",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Komunikasi efektif",
+  "difficulty": "sedang",
+  "question_text": "Anda menerima informasi penting dari unit lain yang juga dibutuhkan oleh unit ketiga untuk menyelesaikan pekerjaan bersama. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menyimpannya karena bukan tanggung jawab saya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Membagikannya kepada rekan dekat di unit ketiga secara informal.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Memberi tahu unit ketiga jika mereka bertanya.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Membagikan informasi tersebut kepada unit ketiga melalui jalur resmi agar pekerjaan bersama lancar.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Memberi tahu atasan agar informasi diteruskan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: komunikasi efektif (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0021",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Kolaborasi internal",
+  "difficulty": "sedang",
+  "question_text": "Seorang rekan senior menolak menggunakan sistem kerja baru yang sudah disepakati tim. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Membiarkannya karena ia lebih senior.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Mengerjakan bagiannya di sistem baru.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Melaporkannya kepada atasan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Mengingatkannya bahwa sistem baru merupakan kesepakatan tim.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menawarkan diri mendampinginya dan menjelaskan manfaat sistem baru dengan santun.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: kolaborasi internal (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0022",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Memelihara hubungan kerja",
+  "difficulty": "sedang",
+  "question_text": "Dua rekan kerja berkonflik sehingga kinerja tim terganggu. Anda bukan atasan mereka. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Memihak rekan yang menurut saya benar.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menjadi penengah dengan mengajak keduanya berbicara dan fokus pada kepentingan tim.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Menghindari keduanya agar tidak terlibat.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Melaporkan konflik tersebut kepada atasan.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengajak keduanya tetap fokus pada pekerjaan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: memelihara hubungan kerja (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0023",
+  "subtest": "TKP",
+  "materi": "Jejaring Kerja",
+  "submateri": "Mendorong peran aktif berbagai pihak",
+  "difficulty": "sedang",
+  "question_text": "Instansi Anda meluncurkan program literasi digital, tetapi partisipasi warga sangat rendah. Sikap Anda sebagai pelaksana ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menunggu warga datang dengan sendirinya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Melaporkan rendahnya partisipasi kepada atasan.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menggandeng karang taruna, PKK, dan tokoh masyarakat sebagai mitra penggerak program.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Menambah sosialisasi melalui spanduk.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengadakan kegiatan di balai desa dengan hadiah bagi peserta.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: mendorong peran aktif berbagai pihak (Jejaring Kerja)."
+ },
+ {
+  "code": "TKP-0024",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Penerimaan perubahan teknologi",
+  "difficulty": "sedang",
+  "question_text": "Kantor Anda mulai menerapkan aplikasi persuratan elektronik, sedangkan Anda belum menguasainya. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mempelajari panduan, mengikuti pelatihan, bertanya kepada admin, lalu segera menerapkannya.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Tetap menggunakan cara manual.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Meminta rekan mengerjakan persuratan saya.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Mempelajarinya jika ada waktu luang.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengikuti pelatihan yang diadakan kantor.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: penerimaan perubahan teknologi (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0025",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Etika dan keamanan TIK",
+  "difficulty": "sedang",
+  "question_text": "Anda menerima email yang tampak resmi berisi tautan dan permintaan login ulang akun kantor. Alamat pengirimnya mencurigakan. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mengklik tautan untuk memastikan.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Meneruskan email kepada rekan untuk ditanyakan.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menghapus email tersebut.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Tidak mengklik tautan, melaporkannya ke tim TI, dan mengingatkan rekan agar waspada.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Tidak mengklik tautan dan melaporkannya ke tim TI.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: etika dan keamanan tik (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0026",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Peningkatan efektivitas tugas",
+  "difficulty": "sedang",
+  "question_text": "Data pelayanan di unit Anda masih direkap manual di kertas dan beberapa kali hilang. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Membiarkannya karena sudah berjalan lama.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Membuat salinan fotokopi setiap rekap.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menyimpan berkas di lemari terkunci.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Memindai dokumen dan menyimpannya di folder komputer.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Mengusulkan dan membuat sistem rekap digital sederhana dengan pencadangan data berkala.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: peningkatan efektivitas tugas (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0027",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Etika dan keamanan TIK",
+  "difficulty": "sedang",
+  "question_text": "Seorang rekan meminta kata sandi akun sistem kepegawaian Anda karena akunnya terkunci. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Memberikan kata sandi karena ia rekan dekat.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menolak memberikan kata sandi dan membantunya menghubungi admin untuk membuka akunnya.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Memberikan kata sandi, lalu menggantinya setelah ia selesai.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Menolak memberikan kata sandi.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menyarankannya menghubungi admin sistem.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: etika dan keamanan tik (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0028",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Peningkatan efektivitas tugas",
+  "difficulty": "sedang",
+  "question_text": "Anda diminta menyusun laporan bulanan yang selama ini dikerjakan manual selama tiga hari. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Meminta tambahan staf.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Tetap mengerjakan secara manual karena sudah terbiasa.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Memanfaatkan rumus dan templat otomatis sehingga laporan lebih cepat dan akurat, lalu membagikannya kepada rekan.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Lembur agar laporan selesai tepat waktu.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mempelajari cara otomatisasi jika ada waktu luang.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: peningkatan efektivitas tugas (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0029",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Pemanfaatan TIK secara bijak",
+  "difficulty": "sedang",
+  "question_text": "Hoaks tentang kebijakan instansi Anda menyebar di grup WhatsApp warga tempat Anda tinggal. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mengklarifikasi dengan informasi resmi, membagikan tautan sumber resmi, dan berkoordinasi dengan bagian humas.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Membiarkannya.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Keluar dari grup tersebut.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Meminta penyebar menghapus pesan tersebut.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Membagikan siaran pers resmi instansi.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: pemanfaatan tik secara bijak (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0030",
+  "subtest": "TKP",
+  "materi": "Adaptasi Teknologi Informasi dan Komunikasi",
+  "submateri": "Peningkatan efektivitas tugas",
+  "difficulty": "sedang",
+  "question_text": "Rapat koordinasi rutin dengan kantor daerah lain memerlukan biaya perjalanan dinas yang besar. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Tidak menghadiri rapat.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Tetap melakukan perjalanan dinas seperti biasa.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Mengirim perwakilan saja.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Mengusulkan rapat daring melalui platform resmi instansi agar hemat biaya dan waktu.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Mengusulkan rapat hibrida bagi peserta yang lokasinya jauh.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: peningkatan efektivitas tugas (Adaptasi Teknologi Informasi dan Komunikasi)."
+ },
+ {
+  "code": "TKP-0031",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menerima perbedaan ideologi sesuai Pancasila",
+  "difficulty": "sedang",
+  "question_text": "Seorang teman mengajak Anda bergabung dengan kelompok kajian yang menganggap Pancasila bertentangan dengan agama dan ingin mengganti ideologi negara. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Bergabung karena ingin tahu isi kajiannya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menjauhi teman tersebut.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menolak tanpa memberi penjelasan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menolak dan menjelaskan bahwa Pancasila adalah kesepakatan bangsa.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menolak dengan tegas, mengingatkan teman tersebut, dan melapor kepada pihak berwenang bila ada indikasi kegiatan yang membahayakan.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: menerima perbedaan ideologi sesuai pancasila (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0032",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menolak kekerasan",
+  "difficulty": "sedang",
+  "question_text": "Seorang rekan membagikan konten ujaran kebencian terhadap kelompok agama tertentu di grup WhatsApp kantor. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Ikut menanggapi konten tersebut.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menegurnya secara pribadi, menjelaskan bahayanya, dan memintanya menghapus konten; jika berulang, melapor kepada atasan.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Diam saja.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Keluar dari grup.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Melapor kepada admin grup agar konten dihapus.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: menolak kekerasan (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0033",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menolak kekerasan",
+  "difficulty": "sedang",
+  "question_text": "Dalam kegiatan pembinaan remaja, seorang peserta bertanya apakah kekerasan dibenarkan untuk membela agama. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menjawab bahwa hal itu tergantung situasinya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menghindari pertanyaan tersebut.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menjelaskan bahwa kekerasan tidak dibenarkan, setiap agama mengajarkan perdamaian, dan perbedaan diselesaikan melalui dialog serta jalur hukum.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Menyarankannya bertanya kepada tokoh agama.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menjelaskan bahwa kekerasan melanggar hukum.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: menolak kekerasan (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0034",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Berpikir dan bertindak bijak",
+  "difficulty": "sedang",
+  "question_text": "Tetangga baru Anda sangat tertutup, sering menerima tamu pada malam hari, dan terlihat menyimpan banyak bahan kimia mencurigakan. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Melaporkannya kepada ketua RT atau aparat setempat agar ditindaklanjuti sesuai prosedur tanpa main hakim sendiri.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Mengajak warga menggerebek rumahnya.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Menyebarkan kecurigaan tersebut di grup warga.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Mengamati terlebih dahulu.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menanyakan kepada ketua RT apakah tetangga tersebut sudah melapor sebagai warga baru.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: berpikir dan bertindak bijak (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0035",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menolak kekerasan",
+  "difficulty": "sedang",
+  "question_text": "Anda menemukan akun media sosial yang merekrut anak muda untuk bergabung dengan kelompok bersenjata di luar negeri. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mengabaikannya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Berdebat dengan pemilik akun di kolom komentar.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Membagikan tangkapan layar disertai kecaman.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Melaporkan akun ke platform dan kanal aduan konten pemerintah, serta mengingatkan anak muda di lingkungan saya.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Melaporkan akun tersebut ke platform.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: menolak kekerasan (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0036",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menolak pemaksaan kehendak",
+  "difficulty": "sedang",
+  "question_text": "Panitia pengajian di kantor mengundang penceramah yang dikenal sering menyampaikan ceramah intoleran. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Memprotesnya di media sosial.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Ikut hadir seperti biasa.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Tidak menghadiri pengajian tersebut.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menyampaikan keberatan kepada panitia.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menyampaikan keberatan kepada panitia disertai alasan dan mengusulkan penceramah yang moderat dan menyejukkan.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: menolak pemaksaan kehendak (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0037",
+  "subtest": "TKP",
+  "materi": "Antiradikalisme",
+  "submateri": "Menolak pemaksaan kehendak",
+  "difficulty": "sedang",
+  "question_text": "Warga sekitar meminta Anda menandatangani petisi penolakan pendirian rumah ibadah agama lain yang telah memenuhi seluruh persyaratan izin. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menandatanganinya agar diterima oleh warga.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menolak menandatangani dan mengajak warga menghormati hak beribadah sesuai aturan.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Menandatangani, tetapi tidak ikut aksi penolakan.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Tidak menandatangani tanpa memberikan alasan.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menolak dan menjelaskan bahwa izin pendiriannya sudah sesuai aturan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: menolak pemaksaan kehendak (Antiradikalisme)."
+ },
+ {
+  "code": "TKP-0038",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Keahlian sesuai bidang",
+  "difficulty": "sedang",
+  "question_text": "Anda diberi tugas di luar bidang keahlian Anda dengan tenggat yang ketat. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menolak karena bukan bidang saya.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menerima, tetapi mengerjakannya seadanya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menerima, mempelajarinya dengan cepat, berkonsultasi dengan rekan yang ahli, dan menyelesaikannya tepat waktu.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Meminta perpanjangan waktu.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menerima dan meminta bimbingan atasan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: keahlian sesuai bidang (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0039",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Akuntabilitas",
+  "difficulty": "sedang",
+  "question_text": "Anda menyadari ada kesalahan data dalam laporan yang sudah dikirim kepada pimpinan. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Segera melaporkan kesalahan, menyampaikan perbaikannya, dan mengevaluasi proses kerja agar tidak terulang.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Diam dan berharap tidak ketahuan.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Menyalahkan sistem yang digunakan.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Memperbaikinya diam-diam pada laporan berikutnya.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Melaporkan kesalahan tersebut kepada atasan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: akuntabilitas (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0040",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Komitmen kerja",
+  "difficulty": "sedang",
+  "question_text": "Menjelang jam pulang, pekerjaan Anda masih menumpuk, sedangkan Anda memiliki acara keluarga. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Pulang dan meninggalkan seluruh pekerjaan.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Meminta rekan menyelesaikan pekerjaan saya.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Lembur sampai semua pekerjaan selesai dan membatalkan acara keluarga.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menyusun prioritas, menyelesaikan yang mendesak, dan mengatur sisa pekerjaan agar selesai sesuai tenggat.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Menyelesaikan pekerjaan yang mendesak, lalu pulang.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: komitmen kerja (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0041",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Integritas",
+  "difficulty": "sedang",
+  "question_text": "Atasan meminta Anda mempercepat pencairan anggaran kegiatan, padahal dokumen pertanggungjawabannya belum lengkap. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Langsung melaksanakan perintah atasan.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Melaksanakannya sambil meminta perintah tertulis.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Menolak tanpa memberikan penjelasan.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Menunda pencairan sampai dokumen lengkap.",
+    "weight": 4
+   },
+   {
+    "label": "E",
+    "text": "Menjelaskan aturan yang berlaku dengan santun dan menawarkan solusi percepatan sesuai prosedur.",
+    "weight": 5
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi E (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 4, E = 5. Indikator yang diukur: integritas (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0042",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Pengembangan kompetensi",
+  "difficulty": "sedang",
+  "question_text": "Anda ditawari pelatihan peningkatan kompetensi pada akhir pekan tanpa uang saku. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menolak karena tidak ada uang saku.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Mengikutinya karena pelatihan tersebut meningkatkan kompetensi dan kinerja saya.",
+    "weight": 5
+   },
+   {
+    "label": "C",
+    "text": "Mengikutinya jika diwajibkan.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Mengikuti sebagian sesi saja.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Mengikutinya jika tidak ada agenda keluarga.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi B (skor 5). Urutan skor: A = 1, B = 5, C = 2, D = 3, E = 4. Indikator yang diukur: pengembangan kompetensi (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0043",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Integritas",
+  "difficulty": "sedang",
+  "question_text": "Seorang rekan mengklaim hasil kerja Anda sebagai hasil kerjanya di depan atasan. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Mempermalukannya di depan atasan.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Diam, tetapi tidak mau bekerja sama dengannya lagi.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Membicarakannya secara pribadi dengan rekan tersebut, lalu bila perlu menyampaikan fakta kepada atasan disertai bukti.",
+    "weight": 5
+   },
+   {
+    "label": "D",
+    "text": "Membiarkannya karena yang penting pekerjaan selesai.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Langsung menyampaikan kepada atasan bahwa itu hasil kerja saya disertai bukti.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi C (skor 5). Urutan skor: A = 1, B = 2, C = 5, D = 3, E = 4. Indikator yang diukur: integritas (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0044",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Kontribusi terhadap organisasi",
+  "difficulty": "sedang",
+  "question_text": "Anda diminta mendadak menggantikan rekan yang sakit untuk presentasi di depan pimpinan satu jam lagi. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Menerima, segera mempelajari materi dan berkoordinasi dengan rekan tersebut, lalu presentasi sebaik mungkin.",
+    "weight": 5
+   },
+   {
+    "label": "B",
+    "text": "Menolak karena tidak siap.",
+    "weight": 1
+   },
+   {
+    "label": "C",
+    "text": "Menerima dan hanya membacakan isi slide.",
+    "weight": 2
+   },
+   {
+    "label": "D",
+    "text": "Meminta agar presentasi ditunda.",
+    "weight": 3
+   },
+   {
+    "label": "E",
+    "text": "Menerima dan meminta rekan lain mendampingi.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi A (skor 5). Urutan skor: A = 5, B = 1, C = 2, D = 3, E = 4. Indikator yang diukur: kontribusi terhadap organisasi (Profesionalisme)."
+ },
+ {
+  "code": "TKP-0045",
+  "subtest": "TKP",
+  "materi": "Profesionalisme",
+  "submateri": "Akuntabilitas",
+  "difficulty": "sedang",
+  "question_text": "Pertengahan tahun, Anda memperkirakan target kinerja unit tidak akan tercapai karena kendala anggaran. Sikap Anda ………",
+  "image_url": null,
+  "options": [
+   {
+    "label": "A",
+    "text": "Diam saja dan menunggu evaluasi akhir tahun.",
+    "weight": 1
+   },
+   {
+    "label": "B",
+    "text": "Menurunkan kualitas pekerjaan agar target angka tercapai.",
+    "weight": 2
+   },
+   {
+    "label": "C",
+    "text": "Melaporkannya pada akhir tahun.",
+    "weight": 3
+   },
+   {
+    "label": "D",
+    "text": "Melaporkannya sejak dini kepada atasan disertai analisis kendala dan alternatif solusi.",
+    "weight": 5
+   },
+   {
+    "label": "E",
+    "text": "Melaporkannya sejak dini kepada atasan.",
+    "weight": 4
+   }
+  ],
+  "explanation": "Respons paling ideal adalah opsi D (skor 5). Urutan skor: A = 1, B = 2, C = 3, D = 5, E = 4. Indikator yang diukur: akuntabilitas (Profesionalisme)."
+ }
+]
