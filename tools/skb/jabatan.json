@@ -1,0 +1,927 @@
+[
+  {
+    "kode": "PRAKOM",
+    "nama": "Pranata Komputer Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Badan Pusat Statistik (BPS)",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Mengelola infrastruktur TI, sistem informasi, basis data, dan keamanan informasi untuk mendukung layanan pemerintahan berbasis elektronik.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga",
+      "Pemerintah provinsi/kabupaten/kota (Dinas Kominfo)",
+      "BPS",
+      "BSSN"
+    ],
+    "materi": [
+      {
+        "nama": "Tata Kelola TI & SPBE",
+        "porsi": 15,
+        "topik": [
+          "SPBE (Perpres 95/2018) dan arsitektur SPBE",
+          "Satu Data Indonesia",
+          "Pelindungan data pribadi (UU 27/2022)",
+          "Manajemen layanan TI (ITIL)"
+        ]
+      },
+      {
+        "nama": "Infrastruktur & Jaringan",
+        "porsi": 22,
+        "topik": [
+          "Model OSI dan TCP/IP",
+          "Pengalamatan IP & subnetting",
+          "Perangkat jaringan",
+          "Server, virtualisasi & cloud"
+        ]
+      },
+      {
+        "nama": "Sistem Informasi & Rekayasa Perangkat Lunak",
+        "porsi": 18,
+        "topik": [
+          "SDLC, Agile/Scrum",
+          "UML & analisis kebutuhan",
+          "Pemrograman dasar & web",
+          "Pengujian perangkat lunak"
+        ]
+      },
+      {
+        "nama": "Basis Data & Pengolahan Data",
+        "porsi": 20,
+        "topik": [
+          "Model relasional & normalisasi",
+          "SQL",
+          "Data warehouse & big data",
+          "Visualisasi & kualitas data"
+        ]
+      },
+      {
+        "nama": "Keamanan Informasi",
+        "porsi": 15,
+        "topik": [
+          "Prinsip CIA",
+          "Ancaman siber & malware",
+          "Kriptografi & autentikasi",
+          "Penanganan insiden & cadangan data"
+        ]
+      },
+      {
+        "nama": "Dukungan & Operasional TI",
+        "porsi": 10,
+        "topik": [
+          "Pemeliharaan perangkat",
+          "Helpdesk & troubleshooting",
+          "Manajemen aset TI"
+        ]
+      }
+    ],
+    "tips": [
+      "Kuasai subnetting dan konsep jaringan karena sering muncul dalam bentuk kasus.",
+      "Latih membaca kueri SQL sederhana dan menebak hasilnya.",
+      "Pahami regulasi SPBE dan pelindungan data pribadi karena menjadi konteks kerja instansi pemerintah."
+    ]
+  },
+  {
+    "kode": "ASDM",
+    "nama": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Badan Kepegawaian Negara (BKN)",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Melaksanakan manajemen ASN: perencanaan, pengadaan, pengembangan kompetensi, kinerja, karier, dan administrasi kepegawaian.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga (Biro SDM)",
+      "BKD/BKPSDM pemerintah daerah",
+      "BKN"
+    ],
+    "materi": [
+      {
+        "nama": "Regulasi Manajemen ASN",
+        "porsi": 20,
+        "topik": [
+          "UU 20/2023 tentang ASN",
+          "Nilai dasar & kode etik ASN (BerAKHLAK)",
+          "Disiplin PNS (PP 94/2021)",
+          "Sistem merit"
+        ]
+      },
+      {
+        "nama": "Perencanaan & Pengadaan ASN",
+        "porsi": 15,
+        "topik": [
+          "Analisis jabatan & beban kerja",
+          "Penyusunan kebutuhan ASN",
+          "Seleksi CASN & PPPK",
+          "Masa percobaan & orientasi"
+        ]
+      },
+      {
+        "nama": "Pengembangan Kompetensi & Karier",
+        "porsi": 15,
+        "topik": [
+          "Kompetensi teknis, manajerial, sosial kultural",
+          "Pengembangan kompetensi 20 JP",
+          "Talent pool & manajemen talenta",
+          "Pola karier"
+        ]
+      },
+      {
+        "nama": "Manajemen Kinerja",
+        "porsi": 15,
+        "topik": [
+          "SKP dan perilaku kerja",
+          "Penilaian kinerja & predikat",
+          "Dialog kinerja & umpan balik",
+          "Pengelolaan kinerja organisasi"
+        ]
+      },
+      {
+        "nama": "Kepangkatan, Jabatan, Mutasi & Pensiun",
+        "porsi": 20,
+        "topik": [
+          "Golongan & kenaikan pangkat",
+          "Jabatan fungsional & pelaksana",
+          "Mutasi & promosi",
+          "Pemberhentian & pensiun"
+        ]
+      },
+      {
+        "nama": "Sistem Informasi & Administrasi Kepegawaian",
+        "porsi": 15,
+        "topik": [
+          "SIASN & data ASN",
+          "Penghargaan & kesejahteraan",
+          "Cuti PNS",
+          "Arsip kepegawaian"
+        ]
+      }
+    ],
+    "tips": [
+      "Perhatikan perubahan istilah setelah UU 20/2023 tentang ASN.",
+      "Banyak soal berbentuk kasus kepegawaian: baca kronologinya dengan teliti.",
+      "Hafalkan jenis cuti PNS dan jenis hukuman disiplin."
+    ]
+  },
+  {
+    "kode": "APKAPBN",
+    "nama": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Kementerian Keuangan",
+    "jumlah_soal": 80,
+    "dominan_hitung": true,
+    "ringkasan": "Mengelola perencanaan, pelaksanaan, akuntansi, dan pelaporan keuangan negara di satuan kerja, termasuk pengelolaan Barang Milik Negara.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga (satuan kerja)",
+      "Kementerian Keuangan"
+    ],
+    "materi": [
+      {
+        "nama": "Perencanaan & Penganggaran",
+        "porsi": 15,
+        "topik": [
+          "Siklus APBN",
+          "RKA-K/L & DIPA",
+          "Klasifikasi anggaran (fungsi, organisasi, ekonomi)",
+          "Revisi anggaran"
+        ]
+      },
+      {
+        "nama": "Pelaksanaan Anggaran",
+        "porsi": 20,
+        "topik": [
+          "UP/TUP & GUP",
+          "Pembayaran LS",
+          "SPP–SPM–SP2D",
+          "Pemotongan & pemungutan pajak"
+        ]
+      },
+      {
+        "nama": "Akuntansi & Pelaporan Keuangan",
+        "porsi": 25,
+        "topik": [
+          "SAP berbasis akrual",
+          "Jurnal & neraca",
+          "Laporan Realisasi Anggaran & Laporan Operasional",
+          "Rekonsiliasi"
+        ]
+      },
+      {
+        "nama": "Pengelolaan Barang Milik Negara",
+        "porsi": 10,
+        "topik": [
+          "Siklus BMN",
+          "Penyusutan aset tetap",
+          "Penghapusan & pemindahtanganan"
+        ]
+      },
+      {
+        "nama": "Pengendalian & Pertanggungjawaban",
+        "porsi": 10,
+        "topik": [
+          "SPIP",
+          "Pejabat perbendaharaan (KPA, PPK, PPSPM, Bendahara)",
+          "Tindak lanjut temuan"
+        ]
+      }
+    ],
+    "tips": [
+      "Jabatan ini dominan perhitungan, sehingga paket SKB-nya 80 soal: latih soal pajak, penyusutan, dan jurnal akrual.",
+      "Pahami alur dokumen SPP–SPM–SP2D dan siapa penandatangannya.",
+      "Bedakan LRA (basis kas) dan LO/neraca (basis akrual)."
+    ]
+  },
+  {
+    "kode": "PERAWAT",
+    "nama": "Perawat Ahli Pertama",
+    "kategori": "SKB_NAKES",
+    "pembina": "Kementerian Kesehatan",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Memberikan asuhan keperawatan kepada individu, keluarga, dan masyarakat di fasilitas pelayanan kesehatan.",
+    "instansi_umum": [
+      "Kementerian Kesehatan (RS vertikal)",
+      "Pemerintah daerah (RSUD, puskesmas)",
+      "TNI/Polri (formasi sipil)"
+    ],
+    "materi": [
+      {
+        "nama": "Konsep & Proses Keperawatan",
+        "porsi": 15,
+        "topik": [
+          "Pengkajian & diagnosis (SDKI)",
+          "Luaran (SLKI) & intervensi (SIKI)",
+          "Dokumentasi asuhan",
+          "Kebutuhan dasar manusia"
+        ]
+      },
+      {
+        "nama": "Keperawatan Medikal Bedah",
+        "porsi": 25,
+        "topik": [
+          "Sistem kardiovaskular & respirasi",
+          "Sistem endokrin & perkemihan",
+          "Perawatan luka & perioperatif",
+          "Pemberian obat & cairan"
+        ]
+      },
+      {
+        "nama": "Keperawatan Maternitas & Anak",
+        "porsi": 15,
+        "topik": [
+          "Kehamilan, persalinan, nifas",
+          "Bayi baru lahir",
+          "Tumbuh kembang & imunisasi",
+          "MTBS"
+        ]
+      },
+      {
+        "nama": "Keperawatan Gawat Darurat & Kritis",
+        "porsi": 15,
+        "topik": [
+          "Triase",
+          "Bantuan hidup dasar",
+          "Syok & perdarahan",
+          "Penanganan trauma"
+        ]
+      },
+      {
+        "nama": "Keperawatan Jiwa & Komunitas",
+        "porsi": 15,
+        "topik": [
+          "Gangguan jiwa & komunikasi terapeutik",
+          "Keperawatan keluarga",
+          "Keperawatan gerontik",
+          "Promosi kesehatan"
+        ]
+      },
+      {
+        "nama": "Etika, Keselamatan Pasien & Regulasi",
+        "porsi": 15,
+        "topik": [
+          "Prinsip etik keperawatan",
+          "Sasaran keselamatan pasien",
+          "Pencegahan infeksi",
+          "UU 17/2023 tentang Kesehatan"
+        ]
+      }
+    ],
+    "tips": [
+      "Soal berbentuk kasus klinis: tentukan masalah keperawatan prioritas terlebih dahulu.",
+      "Kuasai triase dan bantuan hidup dasar terbaru.",
+      "Latih perhitungan tetesan infus dan dosis obat."
+    ]
+  },
+  {
+    "kode": "GURU",
+    "nama": "Guru Ahli Pertama",
+    "kategori": "SKB_GURU",
+    "pembina": "Kementerian Pendidikan Dasar dan Menengah",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Merencanakan, melaksanakan, dan menilai pembelajaran serta membimbing peserta didik.",
+    "instansi_umum": [
+      "Pemerintah daerah (dinas pendidikan)",
+      "Kementerian Agama (madrasah)",
+      "Kementerian/lembaga dengan sekolah kedinasan/vokasi"
+    ],
+    "materi": [
+      {
+        "nama": "Karakteristik Peserta Didik & Teori Belajar",
+        "porsi": 20,
+        "topik": [
+          "Perkembangan peserta didik",
+          "Teori belajar behavioristik, kognitif, konstruktivistik",
+          "Gaya belajar & kecerdasan majemuk",
+          "Kebutuhan khusus & inklusi"
+        ]
+      },
+      {
+        "nama": "Kurikulum & Perencanaan Pembelajaran",
+        "porsi": 20,
+        "topik": [
+          "Kurikulum Merdeka",
+          "Capaian pembelajaran, tujuan, alur tujuan pembelajaran",
+          "Modul ajar",
+          "Projek penguatan profil pelajar"
+        ]
+      },
+      {
+        "nama": "Strategi & Model Pembelajaran",
+        "porsi": 20,
+        "topik": [
+          "Pembelajaran berdiferensiasi",
+          "PBL, PjBL, discovery, inkuiri",
+          "Pengelolaan kelas",
+          "Pemanfaatan teknologi pembelajaran"
+        ]
+      },
+      {
+        "nama": "Asesmen & Evaluasi",
+        "porsi": 20,
+        "topik": [
+          "Asesmen diagnostik, formatif, sumatif",
+          "Rubrik & umpan balik",
+          "Analisis butir soal",
+          "Rapor & tindak lanjut"
+        ]
+      },
+      {
+        "nama": "Profesionalisme & Etika Guru",
+        "porsi": 20,
+        "topik": [
+          "Kompetensi guru & kode etik",
+          "Refleksi & pengembangan diri",
+          "Kolaborasi dengan orang tua",
+          "Pencegahan perundungan & kekerasan di sekolah"
+        ]
+      }
+    ],
+    "tips": [
+      "Soal SKB guru menekankan situasi kelas nyata: pilih tindakan yang berpusat pada peserta didik.",
+      "Pahami perbedaan asesmen formatif dan sumatif beserta contohnya.",
+      "Selain pedagogik, pelajari juga materi bidang studi yang Anda lamar."
+    ]
+  },
+  {
+    "kode": "PENYULUH_TAN",
+    "nama": "Penyuluh Pertanian Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Kementerian Pertanian",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Menyuluh dan mendampingi petani agar mampu meningkatkan produktivitas, pendapatan, dan kelembagaan usaha tani.",
+    "instansi_umum": [
+      "Kementerian Pertanian",
+      "Pemerintah kabupaten/kota (dinas pertanian, BPP)"
+    ],
+    "materi": [
+      {
+        "nama": "Penyuluhan & Komunikasi Pertanian",
+        "porsi": 20,
+        "topik": [
+          "UU 16/2006 tentang Sistem Penyuluhan",
+          "Metode penyuluhan",
+          "Adopsi inovasi",
+          "Media penyuluhan"
+        ]
+      },
+      {
+        "nama": "Budi Daya Tanaman",
+        "porsi": 20,
+        "topik": [
+          "Tanaman pangan",
+          "Hortikultura",
+          "Benih & pembibitan",
+          "Panen & pascapanen"
+        ]
+      },
+      {
+        "nama": "Tanah, Pupuk & Air",
+        "porsi": 15,
+        "topik": [
+          "Kesuburan tanah & pH",
+          "Pemupukan berimbang",
+          "Pupuk organik",
+          "Irigasi & konservasi"
+        ]
+      },
+      {
+        "nama": "Perlindungan Tanaman",
+        "porsi": 15,
+        "topik": [
+          "Organisme pengganggu tumbuhan",
+          "Pengendalian hama terpadu",
+          "Pestisida yang bijak",
+          "Dampak perubahan iklim"
+        ]
+      },
+      {
+        "nama": "Kelembagaan Petani & Agribisnis",
+        "porsi": 15,
+        "topik": [
+          "Kelompok tani & gapoktan",
+          "Analisis usaha tani",
+          "Pemasaran & kemitraan",
+          "Pembiayaan & asuransi pertanian"
+        ]
+      },
+      {
+        "nama": "Programa & Evaluasi Penyuluhan",
+        "porsi": 15,
+        "topik": [
+          "Programa penyuluhan",
+          "Rencana kerja penyuluh",
+          "Monitoring & evaluasi",
+          "Data & pelaporan"
+        ]
+      }
+    ],
+    "tips": [
+      "Kuasai metode penyuluhan dan tahapan adopsi inovasi.",
+      "Pahami konsep PHT dan pemupukan berimbang.",
+      "Latih analisis usaha tani sederhana (R/C ratio)."
+    ]
+  },
+  {
+    "kode": "STATISTISI",
+    "nama": "Statistisi Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Badan Pusat Statistik (BPS)",
+    "jumlah_soal": 80,
+    "dominan_hitung": true,
+    "ringkasan": "Merancang, mengumpulkan, mengolah, menganalisis, dan menyajikan data statistik untuk perencanaan dan evaluasi pembangunan.",
+    "instansi_umum": [
+      "BPS",
+      "Kementerian/lembaga (pusat data & informasi)",
+      "Pemerintah daerah (Bappeda, Kominfo)"
+    ],
+    "materi": [
+      {
+        "nama": "Statistika Deskriptif",
+        "porsi": 20,
+        "topik": [
+          "Ukuran pemusatan",
+          "Ukuran penyebaran",
+          "Kuartil & persentil",
+          "Penyajian data"
+        ]
+      },
+      {
+        "nama": "Peluang & Distribusi",
+        "porsi": 15,
+        "topik": [
+          "Kaidah pencacahan & peluang",
+          "Distribusi binomial",
+          "Distribusi normal & angka baku",
+          "Nilai harapan"
+        ]
+      },
+      {
+        "nama": "Metode Sampling & Survei",
+        "porsi": 15,
+        "topik": [
+          "Teknik sampling",
+          "Ukuran sampel",
+          "Kerangka sampel",
+          "Kesalahan sampling & nonsampling"
+        ]
+      },
+      {
+        "nama": "Statistika Inferensial",
+        "porsi": 15,
+        "topik": [
+          "Estimasi & selang kepercayaan",
+          "Uji hipotesis",
+          "Korelasi & regresi",
+          "Galat tipe I dan II"
+        ]
+      },
+      {
+        "nama": "Statistik Resmi & Indikator",
+        "porsi": 15,
+        "topik": [
+          "Inflasi & IHK",
+          "PDB/PDRB & pertumbuhan ekonomi",
+          "Ketenagakerjaan",
+          "Kemiskinan & IPM"
+        ]
+      }
+    ],
+    "tips": [
+      "Jabatan ini dominan perhitungan, sehingga paket SKB-nya 80 soal: latih rumus rata-rata, simpangan baku, dan peluang.",
+      "Kuasai definisi indikator resmi BPS seperti TPT, TPAK, inflasi, dan pertumbuhan ekonomi.",
+      "Bawa kebiasaan menghitung cepat tanpa kalkulator."
+    ]
+  },
+  {
+    "kode": "ARSIPARIS",
+    "nama": "Arsiparis Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Arsip Nasional Republik Indonesia (ANRI)",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Mengelola arsip dinamis dan statis, termasuk arsip elektronik, agar autentik, terpercaya, dan mudah diakses.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga",
+      "Pemerintah daerah (dinas kearsipan)",
+      "ANRI"
+    ],
+    "materi": [
+      {
+        "nama": "Regulasi Kearsipan",
+        "porsi": 15,
+        "topik": [
+          "UU 43/2009 tentang Kearsipan",
+          "PP 28/2012",
+          "Jenis arsip & tanggung jawab lembaga"
+        ]
+      },
+      {
+        "nama": "Pengelolaan Arsip Dinamis",
+        "porsi": 25,
+        "topik": [
+          "Penciptaan & tata naskah dinas",
+          "Penggunaan & pemeliharaan",
+          "Arsip vital & arsip terjaga",
+          "Pemberkasan"
+        ]
+      },
+      {
+        "nama": "Klasifikasi, JRA & Penyusutan",
+        "porsi": 20,
+        "topik": [
+          "Klasifikasi arsip",
+          "Jadwal Retensi Arsip",
+          "Pemindahan & pemusnahan",
+          "Penyerahan arsip statis"
+        ]
+      },
+      {
+        "nama": "Arsip Statis & Preservasi",
+        "porsi": 15,
+        "topik": [
+          "Akuisisi",
+          "Pengolahan & deskripsi",
+          "Preservasi preventif & kuratif",
+          "Alih media"
+        ]
+      },
+      {
+        "nama": "Arsip Elektronik",
+        "porsi": 15,
+        "topik": [
+          "Aplikasi SRIKANDI",
+          "Autentikasi arsip elektronik",
+          "Metadata",
+          "Keamanan arsip elektronik"
+        ]
+      },
+      {
+        "nama": "Akses & Layanan Arsip",
+        "porsi": 10,
+        "topik": [
+          "Klasifikasi keamanan & akses",
+          "Layanan arsip",
+          "Pemanfaatan arsip"
+        ]
+      }
+    ],
+    "tips": [
+      "Hafalkan tahapan penyusutan arsip dan siapa yang berwenang.",
+      "Pahami perbedaan arsip aktif, inaktif, vital, dan statis.",
+      "Kenali fungsi aplikasi SRIKANDI dalam tata naskah dinas elektronik."
+    ]
+  },
+  {
+    "kode": "AUDITOR",
+    "nama": "Auditor Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Badan Pengawasan Keuangan dan Pembangunan (BPKP)",
+    "jumlah_soal": 80,
+    "dominan_hitung": true,
+    "ringkasan": "Melaksanakan pengawasan intern (audit, reviu, evaluasi, pemantauan) atas akuntabilitas keuangan dan kinerja instansi pemerintah.",
+    "instansi_umum": [
+      "BPKP",
+      "Inspektorat jenderal kementerian/lembaga",
+      "Inspektorat provinsi/kabupaten/kota"
+    ],
+    "materi": [
+      {
+        "nama": "Standar & Kode Etik Audit Intern",
+        "porsi": 15,
+        "topik": [
+          "Standar Audit Intern Pemerintah Indonesia",
+          "Kode etik AAIPI",
+          "Independensi & objektivitas",
+          "Jenis pengawasan intern"
+        ]
+      },
+      {
+        "nama": "SPIP & Manajemen Risiko",
+        "porsi": 15,
+        "topik": [
+          "Lima unsur SPIP (PP 60/2008)",
+          "Penilaian risiko",
+          "Kegiatan pengendalian",
+          "Maturitas SPIP"
+        ]
+      },
+      {
+        "nama": "Akuntansi & Analisis Keuangan",
+        "porsi": 20,
+        "topik": [
+          "Persamaan akuntansi & jurnal",
+          "Penyusutan",
+          "Rasio keuangan",
+          "Laporan keuangan pemerintah"
+        ]
+      },
+      {
+        "nama": "Teknik Audit, Bukti & Sampling",
+        "porsi": 15,
+        "topik": [
+          "Prosedur & teknik audit",
+          "Bukti audit",
+          "Sampling audit & materialitas",
+          "Kertas kerja"
+        ]
+      },
+      {
+        "nama": "Audit Kinerja, PBJ & Investigatif",
+        "porsi": 15,
+        "topik": [
+          "Audit 3E (ekonomis, efisien, efektif)",
+          "Audit pengadaan barang/jasa",
+          "Indikasi fraud",
+          "Penghitungan kerugian negara"
+        ]
+      }
+    ],
+    "tips": [
+      "Jabatan ini dominan perhitungan, sehingga paket SKB-nya 80 soal: latih jurnal, penyusutan, dan rasio keuangan.",
+      "Kuasai lima unsur SPIP dan contoh penerapannya.",
+      "Pahami perbedaan audit, reviu, evaluasi, dan pemantauan."
+    ]
+  },
+  {
+    "kode": "ANJAK",
+    "nama": "Analis Kebijakan Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Lembaga Administrasi Negara (LAN)",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Menyusun kajian dan rekomendasi kebijakan berbasis bukti untuk mendukung pengambilan keputusan pimpinan.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga",
+      "Pemerintah daerah (Bappeda, sekretariat daerah)",
+      "LAN"
+    ],
+    "materi": [
+      {
+        "nama": "Konsep & Siklus Kebijakan Publik",
+        "porsi": 20,
+        "topik": [
+          "Definisi & karakteristik kebijakan publik",
+          "Siklus kebijakan",
+          "Aktor kebijakan",
+          "Kebijakan berbasis bukti"
+        ]
+      },
+      {
+        "nama": "Analisis Masalah & Agenda Kebijakan",
+        "porsi": 15,
+        "topik": [
+          "Perumusan masalah",
+          "Pohon masalah",
+          "Agenda setting",
+          "Analisis akar masalah"
+        ]
+      },
+      {
+        "nama": "Metode Analisis Kebijakan",
+        "porsi": 20,
+        "topik": [
+          "Analisis biaya–manfaat",
+          "Analisis multikriteria",
+          "Analisis pemangku kepentingan",
+          "RIA & analisis risiko"
+        ]
+      },
+      {
+        "nama": "Formulasi & Rekomendasi",
+        "porsi": 15,
+        "topik": [
+          "Alternatif kebijakan",
+          "Kriteria evaluasi alternatif",
+          "Policy brief & policy paper",
+          "Rekomendasi yang dapat dilaksanakan"
+        ]
+      },
+      {
+        "nama": "Implementasi & Evaluasi Kebijakan",
+        "porsi": 15,
+        "topik": [
+          "Model implementasi",
+          "Indikator kinerja",
+          "Monitoring & evaluasi",
+          "Evaluasi dampak"
+        ]
+      },
+      {
+        "nama": "Advokasi & Komunikasi Kebijakan",
+        "porsi": 15,
+        "topik": [
+          "Strategi advokasi",
+          "Komunikasi kepada pemangku kepentingan",
+          "Partisipasi publik",
+          "Etika analis kebijakan"
+        ]
+      }
+    ],
+    "tips": [
+      "Banyak soal berupa studi kasus: identifikasi masalah utama sebelum memilih alternatif.",
+      "Pahami perbedaan policy brief dan policy paper.",
+      "Latih membaca data sederhana untuk mendukung rekomendasi."
+    ]
+  },
+  {
+    "kode": "PPBJ",
+    "nama": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP)",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Melaksanakan perencanaan, persiapan, pemilihan penyedia, dan pengelolaan kontrak pengadaan barang/jasa pemerintah.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga (UKPBJ)",
+      "Pemerintah daerah (Bagian/UKPBJ)",
+      "LKPP"
+    ],
+    "materi": [
+      {
+        "nama": "Regulasi & Prinsip PBJ",
+        "porsi": 15,
+        "topik": [
+          "Perpres 16/2018 dan perubahannya",
+          "Prinsip & etika pengadaan",
+          "Pelaku pengadaan",
+          "Penggunaan produk dalam negeri & UMK"
+        ]
+      },
+      {
+        "nama": "Perencanaan & Persiapan Pengadaan",
+        "porsi": 20,
+        "topik": [
+          "Identifikasi kebutuhan",
+          "Spesifikasi teknis/KAK",
+          "Harga Perkiraan Sendiri",
+          "Rancangan kontrak"
+        ]
+      },
+      {
+        "nama": "Pemilihan Penyedia",
+        "porsi": 25,
+        "topik": [
+          "Metode pemilihan",
+          "Kualifikasi penyedia",
+          "Evaluasi penawaran",
+          "Sanggah & tender gagal"
+        ]
+      },
+      {
+        "nama": "Kontrak & Pelaksanaan Kontrak",
+        "porsi": 15,
+        "topik": [
+          "Jenis kontrak",
+          "Jaminan",
+          "Perubahan kontrak & addendum",
+          "Serah terima & denda"
+        ]
+      },
+      {
+        "nama": "Pengadaan Elektronik",
+        "porsi": 15,
+        "topik": [
+          "SPSE",
+          "Katalog elektronik",
+          "Toko daring",
+          "SIRUP"
+        ]
+      },
+      {
+        "nama": "Swakelola & Pengadaan Khusus",
+        "porsi": 10,
+        "topik": [
+          "Tipe swakelola",
+          "Pengadaan darurat",
+          "Pengadaan dikecualikan"
+        ]
+      }
+    ],
+    "tips": [
+      "Hafalkan pelaku pengadaan dan tugasnya (PA, KPA, PPK, Pokja, Pejabat Pengadaan).",
+      "Pahami kapan memakai tender, seleksi, penunjukan langsung, pengadaan langsung, dan e-purchasing.",
+      "Latih penghitungan HPS dan denda keterlambatan."
+    ]
+  },
+  {
+    "kode": "ANHUK",
+    "nama": "Analis Hukum Ahli Pertama",
+    "kategori": "SKB_TEKNIS",
+    "pembina": "Kementerian Hukum",
+    "jumlah_soal": 100,
+    "dominan_hitung": false,
+    "ringkasan": "Melakukan analisis dan evaluasi hukum, memberikan pertimbangan hukum, serta mendukung penyusunan produk hukum instansi.",
+    "instansi_umum": [
+      "Semua kementerian/lembaga (biro hukum)",
+      "Pemerintah daerah (bagian hukum)",
+      "Kementerian Hukum"
+    ],
+    "materi": [
+      {
+        "nama": "Teori Hukum & Peraturan Perundang-undangan",
+        "porsi": 20,
+        "topik": [
+          "Sumber & asas hukum",
+          "Jenis & hierarki peraturan (UU 12/2011 dan perubahannya)",
+          "Asas pembentukan peraturan",
+          "Pengundangan"
+        ]
+      },
+      {
+        "nama": "Hukum Tata Negara & Administrasi Negara",
+        "porsi": 20,
+        "topik": [
+          "Lembaga negara",
+          "Kewenangan & diskresi (UU 30/2014)",
+          "Keputusan tata usaha negara",
+          "Pelayanan publik"
+        ]
+      },
+      {
+        "nama": "Hukum Pidana & Perdata Dasar",
+        "porsi": 15,
+        "topik": [
+          "Asas legalitas",
+          "Unsur tindak pidana",
+          "Perikatan & perjanjian",
+          "Wanprestasi & perbuatan melawan hukum"
+        ]
+      },
+      {
+        "nama": "Analisis & Evaluasi Hukum",
+        "porsi": 20,
+        "topik": [
+          "Analisis dan evaluasi peraturan",
+          "Harmonisasi",
+          "Analisis dampak regulasi",
+          "Pengujian peraturan"
+        ]
+      },
+      {
+        "nama": "Teknik Penyusunan Peraturan",
+        "porsi": 15,
+        "topik": [
+          "Naskah akademik",
+          "Kerangka peraturan",
+          "Bahasa peraturan",
+          "Ketentuan peralihan & penutup"
+        ]
+      },
+      {
+        "nama": "Bantuan Hukum & Penyelesaian Sengketa",
+        "porsi": 10,
+        "topik": [
+          "Litigasi & nonlitigasi",
+          "PTUN",
+          "Mediasi",
+          "HAM dalam kebijakan"
+        ]
+      }
+    ],
+    "tips": [
+      "Hafalkan hierarki peraturan perundang-undangan dan materi muatannya.",
+      "Pahami syarat sah keputusan tata usaha negara dan diskresi.",
+      "Latih menganalisis pasal: cari subjek, perbuatan, dan akibat hukumnya."
+    ]
+  }
+]

@@ -1,8 +1,7 @@
 import clsx from "clsx";
 import {
   BarChart3, BookOpenCheck, ClipboardList, FileSpreadsheet, GraduationCap, History, LayoutDashboard, LogOut,
-  Menu, Package, Settings, Trophy, Upload, Users, X,
-} from "lucide-react";
+  Menu, Package, Settings, Trophy, Upload, Users, X, Crosshair } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { useAuth } from "@/context/AuthContext";
@@ -13,6 +12,7 @@ interface NavItem { to: string; label: string; icon: ReactNode; end?: boolean }
 const NAV: Record<AppRole, NavItem[]> = {
   peserta: [
     { to: "/peserta", label: "Dashboard", icon: <LayoutDashboard className="h-5 w-5" />, end: true },
+    { to: "/peserta/target", label: "Target & Peta SKB", icon: <Crosshair className="h-5 w-5" /> },
     { to: "/peserta/paket", label: "Paket Latihan", icon: <Package className="h-5 w-5" /> },
     { to: "/peserta/riwayat", label: "Riwayat Ujian", icon: <History className="h-5 w-5" /> },
     { to: "/peserta/ranking", label: "Ranking", icon: <Trophy className="h-5 w-5" /> },

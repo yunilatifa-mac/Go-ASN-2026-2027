@@ -1,12 +1,12 @@
 import { Clock, FileQuestion, PlayCircle, RotateCcw, Trophy } from "lucide-react";
 import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useToast } from "@/components/Toast";
 import { Badge, Button, Card, ConfirmDialog, EmptyState, ErrorState, Loading, PageHeader, Tabs } from "@/components/ui";
 import { NEED_LABELS } from "@/lib/format";
-import { errorMessage, rpc } from "@/lib/supabase";
+import { errorMessage, rpc, supabase } from "@/lib/supabase";
 import type { StudentPackage } from "@/lib/types";
-import { useAsync } from "@/lib/useAsync";
+import { unwrap, useAsync } from "@/lib/useAsync";
 
 type Filter = "skd" | "latihan" | "skb";
 
@@ -17,10 +17,21 @@ export default function PesertaPackages() {
   const [confirm, setConfirm] = useState<StudentPackage | null>(null);
   const [starting, setStarting] = useState(false);
   const { data, loading, error, reload } = useAsync(() => rpc<StudentPackage[]>("list_student_packages"), []);
+  const { data: tgt } = useAsync(async () => {
+    const [st, pk] = await Promise.all([
+      supabase.from("students").select("target_jabatan").maybeSingle().then(unwrap),
+      supabase.from("exam_packages").select("id, jabatan_kode").not("jabatan_kode", "is", null).then(unwrap),
+    ]);
+    const kode = (st as { target_jabatan: string | null } | null)?.target_jabatan;
+    return new Set(((pk ?? []) as { id: string; jabatan_kode: string }[]).filter((x) => kode && x.jabatan_kode === kode).map((x) => x.id));
+  }, []);
+  const isTarget = (id: string) => tgt?.has(id) ?? false;
 
   const list = useMemo(() => (data ?? []).filter((p) =>
     filter === "skb" ? p.exam_kind === "SKB" : filter === "latihan" ? p.exam_kind === "SKD" && p.mode === "latihan" : p.exam_kind === "SKD" && p.mode === "simulasi",
-  ).sort((a, b) => a.title.localeCompare(b.title, "id", { numeric: true })), [data, filter]);
+  ).sort((a, b) => Number(isTarget(b.id)) - Number(isTarget(a.id)) || a.title.localeCompare(b.title, "id", { numeric: true })),
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  [data, filter, tgt]);
 
   async function start(p: StudentPackage) {
     setStarting(true);
@@ -38,6 +49,9 @@ export default function PesertaPackages() {
   return (
     <div>
       <PageHeader title="Paket Latihan" subtitle="Pilih simulasi CAT SKD, latihan per materi, atau simulasi SKB." />
+      {filter === "skb" && (
+        <p className="-mt-2 mb-4 text-sm text-slate-600">Belum tahu paket SKB mana yang sesuai? <Link to="/peserta/target" className="font-semibold text-royal hover:underline">Tentukan target formasi Anda</Link> untuk melihat peta SKB.</p>
+      )}
       <Tabs<Filter> value={filter} onChange={setFilter} items={[
         { value: "skd", label: "Simulasi CAT SKD" }, { value: "latihan", label: "Latihan per Materi" }, { value: "skb", label: "Simulasi CAT SKB" },
       ]} />
@@ -54,6 +68,7 @@ export default function PesertaPackages() {
                   <Badge tone="slate">{p.mode === "simulasi" ? "Simulasi" : "Latihan"}</Badge>
                   {p.exam_kind === "SKD" && p.mode === "simulasi" && <Badge tone="gold">Kebutuhan {NEED_LABELS[p.need_type]}</Badge>}
                   {p.category && p.exam_kind === "SKB" && <Badge tone="navy">{p.category}</Badge>}
+                  {isTarget(p.id) && <Badge tone="gold">Sesuai target Anda</Badge>}
                 </div>
                 <h3 className="mt-3 text-lg font-bold text-navy">{p.title}</h3>
                 {p.description && <p className="mt-1 text-sm text-slate-500">{p.description}</p>}

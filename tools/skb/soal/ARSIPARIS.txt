@@ -1,0 +1,706 @@
+#Regulasi Kearsipan
+## UU 43/2009 tentang Kearsipan | mudah
+Q: Undang-undang yang mengatur penyelenggaraan kearsipan di Indonesia adalah ………
++ Undang-Undang Nomor 43 Tahun 2009
+- Undang-Undang Nomor 7 Tahun 1971
+- Undang-Undang Nomor 14 Tahun 2008
+- Undang-Undang Nomor 28 Tahun 2012
+E: UU 43/2009 tentang Kearsipan menggantikan UU 7/1971.
+## UU 43/2009 tentang Kearsipan | sedang
+Q: Peraturan pelaksanaan UU Kearsipan yang mengatur lebih rinci penyelenggaraan kearsipan adalah ………
++ PP Nomor 28 Tahun 2012
+- PP Nomor 34 Tahun 1979
+- PP Nomor 60 Tahun 2008
+- PP Nomor 71 Tahun 2010
+E: PP 28/2012 merupakan peraturan pelaksanaan UU 43/2009.
+## Jenis arsip | sedang
+Q: Arsip yang digunakan secara langsung dalam kegiatan pencipta arsip dan disimpan selama jangka waktu tertentu disebut arsip ………
++ dinamis
+- statis
+- terjaga
+- permanen
+E: Arsip dinamis meliputi arsip aktif, inaktif, dan vital.
+## Jenis arsip | sedang
+Q: Arsip yang frekuensi penggunaannya tinggi dan/atau terus-menerus disebut arsip ………
++ aktif
+- inaktif
+- statis
+- vital
+E: Arsip aktif digunakan secara terus-menerus dan dikelola unit pengolah.
+## Jenis arsip | sedang
+Q: Arsip yang frekuensi penggunaannya telah menurun disebut arsip ………
++ inaktif
+- aktif
+- vital
+- statis
+E: Arsip inaktif dikelola unit kearsipan pada pusat arsip (records center).
+## Jenis arsip | sedang
+Q: Arsip yang keberadaannya merupakan persyaratan dasar bagi kelangsungan operasional pencipta arsip, tidak dapat diperbarui, dan tidak tergantikan bila rusak atau hilang disebut arsip ………
++ vital
+- inaktif
+- statis
+- umum
+E: Arsip vital diperlukan agar organisasi tetap dapat beroperasi.
+## Jenis arsip | sulit
+Q: Arsip negara yang berkaitan dengan keberadaan dan kelangsungan hidup bangsa dan negara yang harus dijaga keutuhan, keamanan, dan keselamatannya disebut arsip ………
++ terjaga
+- vital
+- aktif
+- inaktif
+E: UU 43/2009 menetapkan arsip terjaga, misalnya arsip kependudukan dan perjanjian internasional, yang wajib dijaga keutuhannya.
+## Tanggung jawab lembaga | sedang
+Q: Lembaga kearsipan nasional yang bertanggung jawab membina kearsipan secara nasional adalah ………
++ Arsip Nasional Republik Indonesia (ANRI)
+- Perpustakaan Nasional
+- Badan Pusat Statistik
+- Kementerian Dalam Negeri
+E: ANRI adalah lembaga kearsipan nasional dan pembina kearsipan.
+## Tanggung jawab lembaga | sedang
+Q: Unit di lingkungan pencipta arsip yang bertugas mengelola arsip inaktif dan melaksanakan pembinaan kearsipan di lingkungannya disebut ………
++ unit kearsipan
+- unit pengolah
+- lembaga kearsipan nasional
+- satuan kerja pengadaan
+E: Unit pengolah mengelola arsip aktif; unit kearsipan mengelola arsip inaktif.
+## Tanggung jawab lembaga | sedang
+Q: Lembaga kearsipan yang wajib dibentuk oleh pemerintah daerah kabupaten/kota adalah ………
++ arsip daerah kabupaten/kota
+- arsip nasional daerah
+- perpustakaan sekolah
+- dinas komunikasi
+E: Pemerintah daerah membentuk lembaga kearsipan daerah sesuai UU Kearsipan.
+## UU 43/2009 tentang Kearsipan | sulit
+Q: Pejabat yang dengan sengaja memusnahkan arsip di luar prosedur yang benar dapat dikenai ………
++ sanksi pidana sesuai UU Kearsipan
+- teguran lisan saja
+- hukuman administratif ringan tanpa pidana
+- tidak ada sanksi karena arsip milik instansi
+E: UU 43/2009 mengatur ancaman pidana bagi pemusnahan arsip di luar prosedur.
+## UU 43/2009 tentang Kearsipan | sedang
+Q: Organisasi atau perorangan yang mempunyai kemandirian dan otoritas dalam pelaksanaan fungsi dan tugas di bidang pengelolaan arsip dinamis disebut ………
++ pencipta arsip
+- pengguna arsip
+- lembaga kearsipan
+- arsiparis
+E: Pencipta arsip adalah pihak yang menciptakan dan mengelola arsip dinamis.
+## Jenis arsip | sedang
+Q: Arsip yang dihasilkan pencipta arsip karena memiliki nilai guna kesejarahan, telah habis retensinya, dan berketerangan dipermanenkan disebut arsip ………
++ statis
+- inaktif
+- aktif
+- vital
+E: Arsip statis disimpan permanen oleh lembaga kearsipan.
+## Tanggung jawab lembaga | sedang
+Q: Arsiparis adalah ………
++ seseorang yang memiliki kompetensi di bidang kearsipan dan tanggung jawab melaksanakan kegiatan kearsipan
+- setiap pegawai yang menyimpan dokumen
+- petugas fotokopi
+- pengunjung lembaga kearsipan
+E: Arsiparis adalah jabatan fungsional yang kompeten di bidang kearsipan.
+## Tanggung jawab lembaga | sedang
+Q: Pedoman pengelolaan arsip yang wajib dimiliki setiap pencipta arsip sebagai instrumen pengelolaan arsip dinamis adalah ………
++ tata naskah dinas, klasifikasi arsip, JRA, serta sistem klasifikasi keamanan dan akses arsip
+- buku tamu dan daftar hadir
+- rencana strategis instansi
+- daftar inventaris barang
+E: Keempat instrumen tersebut menjadi dasar pengelolaan arsip dinamis.
+#Pengelolaan Arsip Dinamis
+## Penciptaan & tata naskah dinas | mudah
+Q: Kegiatan pengelolaan arsip dinamis meliputi ………
++ penciptaan, penggunaan dan pemeliharaan, serta penyusutan
+- pengadaan, penjualan, dan pembuangan
+- penulisan, pencetakan, dan pengiriman saja
+- akuisisi, deskripsi, dan pameran
+E: Pengelolaan arsip dinamis mencakup penciptaan, penggunaan, pemeliharaan, dan penyusutan.
+## Penciptaan & tata naskah dinas | sedang
+Q: Peraturan, keputusan, instruksi, dan surat edaran termasuk jenis naskah dinas ………
++ arahan
+- korespondensi
+- khusus
+- elektronik semata
+E: Naskah dinas arahan bersifat mengatur atau memberi arahan.
+## Penciptaan & tata naskah dinas | sedang
+Q: Naskah dinas internal yang dibuat pejabat dalam melaksanakan tugas untuk menyampaikan pemberitahuan atau permintaan kepada pejabat lain di lingkungan instansi yang sama disebut ………
++ nota dinas
+- surat keputusan
+- surat perjanjian
+- berita acara
+E: Nota dinas adalah naskah korespondensi internal.
+## Penciptaan & tata naskah dinas | sedang
+Q: Naskah dinas yang memuat uraian tentang terjadinya suatu kejadian atau kegiatan dan ditandatangani para pihak disebut ………
++ berita acara
+- surat edaran
+- nota dinas
+- memo
+E: Berita acara mencatat suatu peristiwa dan ditandatangani para pihak.
+## Penciptaan & tata naskah dinas | sulit
+Q: Registrasi surat masuk dan keluar pada saat penciptaan arsip bertujuan terutama untuk ………
++ menjamin keterlacakan, autentisitas, dan kendali atas arsip sejak awal dibuat
+- menambah jumlah dokumen
+- mempercepat pemusnahan arsip
+- menggantikan klasifikasi arsip
+E: Registrasi menjadi bukti penciptaan dan memudahkan penelusuran.
+## Penggunaan & pemeliharaan | sedang
+Q: Kegiatan mengelompokkan arsip yang berkaitan dalam satu kesatuan (berkas) berdasarkan klasifikasi disebut ………
++ pemberkasan
+- penyusutan
+- alih media
+- akuisisi
+E: Pemberkasan menyatukan arsip yang saling berkaitan dalam satu berkas.
+## Penggunaan & pemeliharaan | sedang
+Q: Daftar yang berisi informasi tentang berkas-berkas arsip aktif yang dikelola unit pengolah disebut ………
++ daftar berkas
+- daftar arsip statis
+- inventaris arsip
+- jadwal retensi arsip
+E: Daftar berkas merupakan sarana temu balik arsip aktif.
+## Penggunaan & pemeliharaan | sedang
+Q: Sistem penataan arsip berdasarkan urutan huruf nama orang, organisasi, atau tempat disebut sistem ………
++ abjad
+- nomor
+- kronologis
+- wilayah
+E: Sistem abjad mengurutkan arsip menurut huruf awal kata tangkap.
+## Penggunaan & pemeliharaan | sedang
+Q: Sistem penataan arsip berdasarkan urutan tanggal, bulan, dan tahun disebut sistem ………
++ kronologis
+- subjek
+- abjad
+- nomor
+E: Sistem kronologis berdasarkan urutan waktu.
+## Penggunaan & pemeliharaan | sulit
+Q: Arsip aktif sering sulit ditemukan karena setiap pegawai menyimpan dengan cara masing-masing. Langkah perbaikan yang paling tepat adalah ………
++ menerapkan pemberkasan sesuai klasifikasi arsip dan membuat daftar berkas di setiap unit pengolah
+- memindahkan semua arsip ke gudang
+- memusnahkan arsip yang sulit ditemukan
+- meminta setiap pegawai membawa pulang arsipnya
+E: Pemberkasan berbasis klasifikasi dan daftar berkas memudahkan temu balik.
+## Penggunaan & pemeliharaan | sedang
+Q: Peminjaman arsip aktif oleh unit lain sebaiknya dicatat menggunakan ………
++ bon pinjam/lembar peminjaman arsip
+- buku tamu kantor
+- daftar hadir rapat
+- surat keputusan
+E: Pencatatan peminjaman menjamin arsip dapat ditelusuri dan dikembalikan.
+## Penggunaan & pemeliharaan | sedang
+Q: Peralatan penyimpanan arsip kertas yang dianjurkan agar arsip terlindungi dari debu dan kerusakan adalah ………
++ folder, map, dan boks arsip pada filing cabinet atau rak yang sesuai
+- kantong plastik bekas
+- kardus basah di lantai
+- tumpukan terbuka di meja
+E: Sarana penyimpanan yang sesuai melindungi fisik arsip.
+## Arsip vital & arsip terjaga | sedang
+Q: Program arsip vital bertujuan untuk ………
++ melindungi arsip vital dari bencana dan ancaman agar operasional organisasi dapat dipulihkan
+- memusnahkan arsip lama
+- memamerkan arsip kepada publik
+- mengurangi jumlah pegawai arsip
+E: Program arsip vital meliputi identifikasi, perlindungan, pengamanan, dan penyelamatan.
+## Arsip vital & arsip terjaga | sedang
+Q: Metode perlindungan arsip vital dengan membuat salinan dan menyimpannya di lokasi berbeda disebut ………
++ duplikasi dan pemencaran (dispersal)
+- fumigasi
+- laminasi
+- enkapsulasi
+E: Duplikasi dan dispersal mengurangi risiko kehilangan total akibat bencana.
+## Arsip vital & arsip terjaga | sulit
+Q: Setelah banjir merendam ruang arsip, langkah awal penyelamatan arsip kertas yang basah adalah ………
++ memindahkan arsip ke tempat aman, memisahkan, mengeringkan dengan cara yang tepat, atau membekukan bila belum sempat ditangani
+- menjemur langsung di bawah terik matahari dalam tumpukan
+- memusnahkan seluruh arsip basah
+- membiarkan arsip di ruangan sampai kering sendiri
+E: Penanganan cepat mencegah jamur dan kerusakan permanen; pembekuan menunda kerusakan sebelum dikeringkan.
+## Arsip vital & arsip terjaga | sedang
+Q: Contoh arsip vital pada instansi pemerintah adalah ………
++ sertifikat tanah aset instansi dan dokumen hukum pendirian
+- undangan rapat rutin
+- surat pengumuman libur
+- daftar menu konsumsi rapat
+E: Dokumen kepemilikan dan dasar hukum organisasi merupakan arsip vital.
+## Penggunaan & pemeliharaan | sedang
+Q: Penyimpanan arsip inaktif dilakukan di ………
++ pusat arsip (records center) yang dikelola unit kearsipan
+- meja kerja masing-masing pegawai
+- lembaga kearsipan nasional untuk semua arsip
+- gudang barang bekas
+E: Arsip inaktif dipindahkan ke records center unit kearsipan.
+## Penciptaan & tata naskah dinas | sedang
+Q: Tujuan penggunaan klasifikasi keamanan pada naskah dinas adalah ………
++ menentukan tingkat kerahasiaan dan pembatasan akses arsip
+- menghias tampilan naskah
+- mempercepat pemusnahan
+- menentukan warna kertas
+E: Klasifikasi keamanan melindungi informasi sesuai tingkat kerahasiaannya.
+## Penggunaan & pemeliharaan | sedang
+Q: Pemeliharaan arsip dinamis meliputi ………
++ pemberkasan, penataan, penyimpanan, dan alih media arsip
+- penjualan arsip lama
+- pameran arsip statis
+- penulisan sejarah instansi
+E: Pemeliharaan menjaga keautentikan, keutuhan, dan keamanan arsip dinamis.
+## Penciptaan & tata naskah dinas | sedang
+Q: Kop naskah dinas, nomor, sifat, lampiran, dan hal termasuk bagian ………
++ kepala naskah dinas
+- batang tubuh
+- kaki naskah
+- lampiran
+E: Kepala naskah memuat identitas naskah dinas.
+## Penggunaan & pemeliharaan | sulit
+Q: Indikator utama keberhasilan pengelolaan arsip aktif di unit pengolah adalah ………
++ arsip dapat ditemukan kembali dengan cepat dan tepat saat dibutuhkan
+- jumlah lemari arsip bertambah
+- arsip disimpan sebanyak-banyaknya
+- arsip dipinjamkan tanpa pencatatan
+E: Temu balik yang cepat dan tepat merupakan tujuan utama pengelolaan arsip aktif.
+## Penciptaan & tata naskah dinas | sedang
+Q: Surat perjanjian, surat kuasa, dan berita acara termasuk naskah dinas ………
++ khusus
+- arahan
+- korespondensi internal
+- pengumuman
+E: Naskah dinas khusus memiliki format dan fungsi tertentu.
+## Penggunaan & pemeliharaan | sedang
+Q: Kegiatan mengubah arsip dari satu media ke media lain, misalnya memindai arsip kertas menjadi digital, disebut ………
++ alih media
+- penyusutan
+- akuisisi
+- deskripsi
+E: Alih media dilakukan untuk efisiensi dan pengamanan arsip.
+## Penggunaan & pemeliharaan | sedang
+Q: Sarana temu balik yang memuat rincian isi setiap berkas arsip aktif disebut ………
++ daftar isi berkas
+- jadwal retensi arsip
+- berita acara pemindahan
+- inventaris arsip statis
+E: Daftar isi berkas merinci item arsip di dalam setiap berkas.
+## Penciptaan & tata naskah dinas | sedang
+Q: Penggunaan kertas, tinta, dan media penyimpanan yang bermutu baik pada saat penciptaan naskah dinas penting karena ………
++ menjamin arsip tahan lama dan terbaca selama masa simpannya
+- membuat naskah terlihat mewah
+- mengurangi jumlah naskah
+- mempercepat pemusnahan
+E: Kualitas bahan memengaruhi keawetan arsip.
+#Klasifikasi, JRA & Penyusutan
+## Klasifikasi arsip | sedang
+Q: Pola klasifikasi arsip di instansi pemerintah sebaiknya disusun berdasarkan ………
++ fungsi dan kegiatan pencipta arsip
+- warna map yang digunakan
+- nama pegawai pembuat arsip
+- ukuran kertas
+E: Klasifikasi berbasis fungsi menghubungkan arsip dengan kegiatan yang menciptakannya.
+## Klasifikasi arsip | sedang
+Q: Kode klasifikasi arsip digunakan antara lain untuk ………
++ pemberkasan, penataan, dan penentuan retensi arsip
+- menentukan gaji arsiparis
+- mengganti nomor surat
+- menghias sampul berkas
+E: Kode klasifikasi menjadi dasar pemberkasan dan pengaitan dengan JRA.
+## Jadwal Retensi Arsip | sedang
+Q: Daftar yang berisi jangka waktu penyimpanan arsip, jenis arsip, dan keterangan rekomendasi untuk dimusnahkan, dinilai kembali, atau dipermanenkan disebut ………
++ Jadwal Retensi Arsip (JRA)
+- daftar berkas
+- klasifikasi keamanan
+- inventaris arsip statis
+E: JRA menjadi pedoman penyusutan arsip.
+## Jadwal Retensi Arsip | sedang
+Q: Keterangan "permanen" pada JRA berarti arsip tersebut ………
++ diserahkan ke lembaga kearsipan sebagai arsip statis setelah habis retensinya
+- dimusnahkan setelah retensi berakhir
+- disimpan di meja kerja selamanya
+- dinilai kembali setiap bulan
+E: Arsip berketerangan permanen memiliki nilai guna kesejarahan.
+## Jadwal Retensi Arsip | sulit
+Q: Penentuan jangka waktu retensi arsip didasarkan terutama pada ………
++ nilai guna arsip, termasuk nilai guna administrasi, hukum, keuangan, dan ilmiah
+- ketersediaan ruang simpan saja
+- usia pegawai yang membuat arsip
+- keinginan pimpinan unit
+E: Retensi ditentukan berdasarkan analisis nilai guna arsip.
+## Pemindahan & pemusnahan | sedang
+Q: Penyusutan arsip meliputi ………
++ pemindahan arsip inaktif, pemusnahan arsip yang tidak bernilai guna, dan penyerahan arsip statis
+- pembelian, pengadaan, dan penjualan arsip
+- penciptaan, registrasi, dan distribusi
+- alih media, fumigasi, dan laminasi
+E: UU Kearsipan menetapkan tiga kegiatan penyusutan tersebut.
+## Pemindahan & pemusnahan | sedang
+Q: Pemindahan arsip inaktif dari unit pengolah ke unit kearsipan dilakukan apabila ………
++ retensi aktifnya telah habis sesuai JRA
+- unit pengolah kehabisan lemari saja
+- pimpinan unit berganti
+- arsip sudah rusak
+E: Pemindahan dilakukan berdasarkan retensi aktif dalam JRA.
+## Pemindahan & pemusnahan | sedang
+Q: Salah satu syarat arsip dapat dimusnahkan adalah ………
++ tidak berkaitan dengan penyelesaian proses suatu perkara
+- arsip sudah berusia lebih dari satu tahun
+- arsip tidak disukai pimpinan
+- arsip berbahasa asing
+E: Arsip yang masih terkait perkara tidak boleh dimusnahkan.
+## Pemindahan & pemusnahan | sulit
+Q: Pemusnahan arsip di lingkungan lembaga negara yang memiliki retensi 10 tahun atau lebih wajib mendapat ………
++ persetujuan Kepala ANRI
+- persetujuan kepala unit pengolah saja
+- izin kepolisian
+- persetujuan DPR
+E: Pemusnahan arsip dengan retensi minimal 10 tahun memerlukan persetujuan Kepala ANRI sesuai ketentuan.
+## Pemindahan & pemusnahan | sedang
+Q: Dokumen yang wajib dibuat dalam pelaksanaan pemusnahan arsip adalah ………
++ berita acara pemusnahan dan daftar arsip yang dimusnahkan
+- surat edaran pimpinan
+- undangan rapat
+- laporan keuangan
+E: Berita acara dan daftar arsip menjadi bukti pemusnahan yang sah.
+## Pemindahan & pemusnahan | sedang
+Q: Pemusnahan arsip harus dilakukan secara ………
++ total sehingga fisik dan informasinya tidak dapat dikenali lagi
+- sebagian agar dapat dipakai kembali
+- dengan membuang ke tempat sampah umum
+- dengan menjual kertasnya kepada pengepul tanpa dihancurkan
+E: Pemusnahan total mencegah informasi disalahgunakan.
+## Penyerahan arsip statis | sedang
+Q: Arsip statis milik pemerintah kabupaten wajib diserahkan kepada ………
++ lembaga kearsipan daerah kabupaten
+- ANRI langsung tanpa melalui daerah
+- perpustakaan sekolah
+- museum swasta
+E: Penyerahan arsip statis dilakukan ke lembaga kearsipan sesuai wilayah kewenangannya.
+## Penyerahan arsip statis | sulit
+Q: Sebelum diserahkan ke lembaga kearsipan, arsip statis harus ………
++ dalam keadaan tertata, lengkap, autentik, dan disertai daftar arsip yang diserahkan
+- dialihmediakan seluruhnya ke digital lalu fisiknya dimusnahkan
+- dipisahkan halaman per halaman tanpa urutan
+- disimpan bersama arsip yang akan dimusnahkan
+E: Penyerahan arsip statis memerlukan kelengkapan, keautentikan, dan daftar arsip.
+## Klasifikasi arsip | sedang
+Q: Struktur pola klasifikasi arsip yang umum terdiri atas tingkatan ………
++ pokok masalah, sub-masalah, dan sub-sub-masalah
+- direktorat, subdirektorat, dan seksi
+- tahun, bulan, dan tanggal
+- abjad, angka, dan warna
+E: Pola klasifikasi disusun berjenjang dari pokok masalah ke rincian.
+## Jadwal Retensi Arsip | sedang
+Q: Keterangan "dinilai kembali" pada JRA berarti ………
++ arsip perlu dinilai ulang nilai gunanya setelah retensi berakhir sebelum diputuskan musnah atau permanen
+- arsip langsung dimusnahkan
+- arsip langsung menjadi arsip statis
+- arsip dikembalikan ke pembuatnya
+E: Penilaian kembali dilakukan karena nilai gunanya belum dapat dipastikan.
+## Pemindahan & pemusnahan | sedang
+Q: Panitia penilai arsip dalam proses pemusnahan bertugas untuk ………
++ menilai arsip yang diusulkan musnah dan memastikan sesuai ketentuan
+- membeli arsip dari pencipta lain
+- membuat naskah dinas baru
+- mengatur jadwal piket pegawai
+E: Panitia penilai menjamin pemusnahan dilakukan berdasarkan penilaian yang tepat.
+## Jadwal Retensi Arsip | sedang
+Q: Arsip keuangan seperti bukti pembayaran umumnya memiliki retensi yang mempertimbangkan ………
++ ketentuan pemeriksaan dan daluwarsa tuntutan hukum keuangan negara
+- keinginan bendahara
+- jumlah halaman bukti
+- jenis kertas yang digunakan
+E: Retensi arsip keuangan mengikuti kebutuhan pemeriksaan dan aspek hukum.
+## Klasifikasi arsip | sulit
+Q: Instansi baru selesai melakukan reorganisasi sehingga beberapa unit berubah nama. Klasifikasi arsip berbasis fungsi lebih unggul karena ………
++ tetap relevan selama fungsinya sama meskipun struktur organisasi berubah
+- harus diganti setiap pergantian pimpinan
+- bergantung pada nama unit
+- tidak memerlukan kode
+E: Fungsi relatif stabil dibanding struktur organisasi.
+## Pemindahan & pemusnahan | sedang
+Q: Pemusnahan arsip harus disaksikan oleh ………
++ sekurang-kurangnya dua pejabat dari unit hukum dan/atau pengawasan di lingkungan pencipta arsip
+- seluruh pegawai instansi
+- wartawan
+- pihak swasta pembeli kertas bekas
+E: Kehadiran saksi dari unit hukum/pengawasan menjamin akuntabilitas pemusnahan.
+## Penyerahan arsip statis | sedang
+Q: Daftar arsip statis yang diserahkan berfungsi sebagai ………
++ bukti serah terima dan sarana temu balik awal
+- kuitansi pembayaran
+- daftar hadir pegawai
+- jadwal retensi baru
+E: Daftar arsip menjadi bukti dan acuan pengolahan oleh lembaga kearsipan.
+#Arsip Statis & Preservasi
+## Akuisisi | sedang
+Q: Proses penambahan khazanah arsip statis pada lembaga kearsipan melalui serah terima arsip statis disebut ………
++ akuisisi
+- deskripsi
+- preservasi
+- akses
+E: Akuisisi menambah koleksi arsip statis lembaga kearsipan.
+## Pengolahan & deskripsi | sedang
+Q: Sarana bantu penemuan kembali arsip statis yang berisi uraian arsip secara rinci disebut ………
++ inventaris arsip
+- daftar berkas aktif
+- JRA
+- nota dinas
+E: Inventaris arsip adalah salah satu sarana bantu temu balik arsip statis.
+## Pengolahan & deskripsi | sulit
+Q: Prinsip pengolahan arsip statis yang mengharuskan arsip ditata sesuai asal-usul penciptanya dan tidak dicampur dengan arsip pencipta lain adalah ………
++ asas asal-usul (provenance)
+- asas aturan asli
+- asas kronologis
+- asas subjek
+E: Asas provenans menjaga arsip tetap dalam konteks penciptanya.
+## Pengolahan & deskripsi | sedang
+Q: Prinsip mempertahankan urutan arsip sebagaimana ditata oleh penciptanya disebut ………
++ asas aturan asli (original order)
+- asas provenans
+- asas abjad
+- asas wilayah
+E: Original order mempertahankan susunan asli dari pencipta arsip.
+## Preservasi preventif & kuratif | sedang
+Q: Upaya pencegahan kerusakan arsip melalui pengendalian suhu, kelembapan, cahaya, dan hama disebut preservasi ………
++ preventif
+- kuratif
+- restoratif
+- represif
+E: Preservasi preventif mencegah kerusakan sebelum terjadi.
+## Preservasi preventif & kuratif | sedang
+Q: Tindakan memperbaiki arsip yang rusak, misalnya menambal kertas sobek, disebut preservasi ………
++ kuratif (restorasi)
+- preventif
+- akuisisi
+- autentikasi
+E: Preservasi kuratif dilakukan pada arsip yang sudah rusak.
+## Preservasi preventif & kuratif | sedang
+Q: Pengasapan arsip dengan bahan kimia untuk membasmi serangga dan jamur disebut ………
++ fumigasi
+- laminasi
+- enkapsulasi
+- digitalisasi
+E: Fumigasi memusnahkan hama perusak arsip.
+## Preservasi preventif & kuratif | sedang
+Q: Melindungi lembaran arsip rapuh dengan menempatkannya di antara dua lembar film poliester yang direkatkan di tepinya disebut ………
++ enkapsulasi
+- laminasi panas
+- fumigasi
+- deasidifikasi
+E: Enkapsulasi bersifat reversibel karena arsip tidak direkatkan langsung.
+## Preservasi preventif & kuratif | sulit
+Q: Kertas arsip menguning dan rapuh akibat kandungan asam. Tindakan preservasi yang tepat adalah ………
++ deasidifikasi untuk menetralkan asam pada kertas
+- menyetrika kertas
+- menyimpan arsip di ruangan lembap
+- menjemur di bawah sinar matahari langsung
+E: Deasidifikasi menetralkan asam sehingga memperlambat kerusakan kertas.
+## Preservasi preventif & kuratif | sedang
+Q: Faktor lingkungan yang paling memicu pertumbuhan jamur pada arsip kertas adalah ………
++ kelembapan udara yang tinggi
+- ruangan sejuk dan kering
+- sirkulasi udara baik
+- pencahayaan terbatas
+E: Kelembapan tinggi mendorong pertumbuhan jamur.
+## Alih media | sedang
+Q: Agar hasil alih media arsip mempunyai kekuatan hukum, kegiatan alih media harus ………
++ dilengkapi berita acara dan daftar arsip yang dialihmediakan serta diautentikasi
+- dilakukan tanpa dokumentasi
+- diikuti pemusnahan arsip asli tanpa penilaian
+- dilakukan oleh pihak mana saja tanpa prosedur
+E: Prosedur alih media dan autentikasi menjamin keautentikan arsip hasil alih media.
+## Alih media | sedang
+Q: Format berkas digital yang dianjurkan untuk penyimpanan jangka panjang dokumen hasil pemindaian adalah ………
++ PDF/A
+- DOC
+- GIF animasi
+- format aplikasi tertutup tanpa standar
+E: PDF/A dirancang untuk pelestarian dokumen elektronik jangka panjang.
+## Pengolahan & deskripsi | sedang
+Q: Arsip statis yang telah diolah dapat dimanfaatkan untuk ………
++ penelitian, pendidikan, dan penerbitan naskah sumber sejarah
+- dimusnahkan setelah dipakai
+- dijual kepada pihak swasta
+- disimpan tanpa akses selamanya
+E: Arsip statis dilestarikan dan dimanfaatkan untuk kepentingan publik.
+## Akuisisi | sedang
+Q: Arsip statis yang dimiliki perorangan atau organisasi kemasyarakatan dapat diserahkan kepada lembaga kearsipan melalui ………
++ akuisisi dengan serah terima atau hibah sesuai ketentuan
+- penyitaan tanpa prosedur
+- pembelian di pasar loak
+- penyalinan tanpa izin
+E: Lembaga kearsipan dapat mengakuisisi arsip statis dari masyarakat.
+## Preservasi preventif & kuratif | sedang
+Q: Ruang penyimpanan arsip statis kertas sebaiknya ………
++ memiliki suhu dan kelembapan stabil, terhindar dari sinar matahari langsung, dan bebas hama
+- berada di basement yang rawan banjir
+- bersuhu dan berkelembapan berubah-ubah
+- terkena cahaya matahari sepanjang hari
+E: Lingkungan yang stabil memperpanjang usia arsip.
+#Arsip Elektronik
+## Aplikasi SRIKANDI | sedang
+Q: Aplikasi umum bidang kearsipan dinamis yang digunakan instansi pemerintah untuk tata naskah dinas elektronik secara terintegrasi adalah ………
++ SRIKANDI
+- SIPD
+- SAKTI
+- SIASN
+E: SRIKANDI (Sistem Informasi Kearsipan Dinamis Terintegrasi) adalah aplikasi umum bidang kearsipan.
+## Aplikasi SRIKANDI | sedang
+Q: Manfaat utama penerapan tata naskah dinas elektronik bagi instansi adalah ………
++ efisiensi, kecepatan, keterlacakan naskah, dan pengurangan penggunaan kertas
+- menghapus kewajiban pengelolaan arsip
+- membuat naskah tidak perlu ditandatangani
+- menghilangkan kebutuhan klasifikasi arsip
+E: Naskah elektronik tetap harus dikelola sebagai arsip dengan klasifikasi dan retensi.
+## Autentikasi arsip elektronik | sedang
+Q: Karakteristik arsip yang autentik meliputi ………
++ autentisitas, reliabilitas, integritas, dan kegunaan (usability)
+- warna, ukuran, berat, dan ketebalan
+- harga, merek, jenis, dan jumlah
+- cepat, murah, banyak, dan baru
+E: Arsip yang terpercaya harus autentik, reliabel, utuh, dan dapat digunakan.
+## Autentikasi arsip elektronik | sedang
+Q: Tanda tangan elektronik tersertifikasi pada naskah dinas elektronik berfungsi untuk ………
++ menjamin keaslian penanda tangan dan keutuhan naskah
+- memperindah tampilan naskah
+- mempercepat pengetikan naskah
+- menggantikan nomor naskah
+E: Tanda tangan elektronik memberikan jaminan identitas dan integritas.
+## Metadata | sedang
+Q: Data yang menjelaskan konteks, isi, dan struktur arsip elektronik serta pengelolaannya dari waktu ke waktu disebut ………
++ metadata
+- backup
+- enkripsi
+- server
+E: Metadata penting untuk keautentikan dan temu balik arsip elektronik.
+## Metadata | sulit
+Q: Arsip elektronik disalin dari satu sistem ke sistem lain tanpa metadata penciptaannya. Risiko utamanya adalah ………
++ hilangnya konteks dan bukti keautentikan arsip
+- ukuran berkas bertambah besar
+- arsip menjadi lebih mudah ditemukan
+- kualitas gambar meningkat
+E: Tanpa metadata, arsip kehilangan konteks sehingga sulit dibuktikan keautentikannya.
+## Keamanan arsip elektronik | sedang
+Q: Strategi pelestarian arsip elektronik dengan memindahkan arsip ke format atau sistem yang lebih baru sebelum teknologi lama usang disebut ………
++ migrasi
+- fumigasi
+- laminasi
+- akuisisi
+E: Migrasi menjaga arsip tetap dapat diakses ketika teknologi berubah.
+## Keamanan arsip elektronik | sedang
+Q: Upaya menjaga arsip elektronik dari kehilangan akibat kerusakan perangkat adalah ………
++ pencadangan (backup) berkala di lokasi terpisah
+- menyimpan hanya di satu komputer pribadi
+- menghapus arsip lama
+- membagikan kata sandi kepada semua pegawai
+E: Backup berkala dan terpisah menjamin ketersediaan arsip elektronik.
+## Keamanan arsip elektronik | sulit
+Q: Pegawai menyimpan arsip dinas elektronik di layanan penyimpanan awan pribadi. Risiko kearsipan yang paling utama adalah ………
++ arsip berada di luar kendali instansi sehingga keamanan, keautentikan, dan aksesnya tidak terjamin
+- arsip menjadi lebih autentik
+- arsip otomatis terklasifikasi
+- arsip lebih mudah diaudit
+E: Arsip dinas harus dikelola dalam sistem resmi yang terkendali.
+## Aplikasi SRIKANDI | sedang
+Q: Dalam aplikasi tata naskah dinas elektronik, disposisi pimpinan atas surat masuk berfungsi untuk ………
++ memberikan instruksi tindak lanjut yang terekam dan dapat dilacak
+- menghapus surat masuk
+- mengubah isi surat masuk
+- mengirim surat ke luar instansi tanpa izin
+E: Disposisi elektronik mendokumentasikan alur tindak lanjut naskah.
+## Metadata | sedang
+Q: Contoh metadata arsip elektronik adalah ………
++ nomor naskah, tanggal, pencipta, kode klasifikasi, dan klasifikasi keamanan
+- warna latar belakang layar
+- merek komputer pegawai
+- nama aplikasi pengolah kata saja
+E: Metadata menggambarkan identitas dan konteks arsip.
+## Autentikasi arsip elektronik | sedang
+Q: Arsip elektronik dinyatakan sah sebagai alat bukti apabila ………
++ dapat dijamin keautentikan, keutuhan, dan ketersediaannya sesuai ketentuan peraturan
+- dicetak berwarna
+- disimpan di flashdisk pribadi
+- dikirim lewat pesan pribadi
+E: Informasi dan dokumen elektronik dapat menjadi alat bukti bila keandalannya terjamin.
+## Keamanan arsip elektronik | sedang
+Q: Pembatasan hak akses aplikasi arsip elektronik sesuai jabatan dan kewenangan pegawai bertujuan untuk ………
++ menjaga kerahasiaan dan mencegah perubahan arsip oleh pihak tidak berwenang
+- memperlambat pekerjaan
+- menghapus jejak audit
+- menambah jumlah pengguna
+E: Kontrol akses melindungi arsip elektronik.
+## Arsip elektronik | sedang
+Q: Jejak audit (audit trail) pada sistem arsip elektronik berfungsi untuk ………
++ merekam siapa melakukan apa terhadap arsip dan kapan
+- mempercepat jaringan internet
+- mengurangi ukuran berkas
+- menghapus arsip otomatis
+E: Audit trail mendukung akuntabilitas dan keautentikan arsip.
+## Arsip elektronik | sulit
+Q: Arsip elektronik yang retensinya telah habis dan berketerangan musnah harus ………
++ dimusnahkan sesuai prosedur penyusutan dengan berita acara, termasuk salinan cadangannya
+- dibiarkan di server karena tidak memakan tempat fisik
+- dipindahkan ke flashdisk pribadi
+- dicetak lalu disimpan
+E: Prosedur penyusutan berlaku juga bagi arsip elektronik, termasuk seluruh salinannya.
+#Akses & Layanan Arsip
+## Klasifikasi keamanan & akses | sedang
+Q: Tingkat klasifikasi keamanan arsip dinamis dari terendah adalah ………
++ biasa/terbuka, terbatas, rahasia, sangat rahasia
+- sangat rahasia, rahasia, terbatas, terbuka
+- umum, khusus, istimewa, pribadi
+- aktif, inaktif, vital, statis
+E: Klasifikasi keamanan menentukan siapa yang berhak mengakses arsip.
+## Klasifikasi keamanan & akses | sedang
+Q: Arsip statis pada dasarnya bersifat ………
++ terbuka untuk umum, kecuali yang dinyatakan tertutup sesuai ketentuan
+- tertutup selamanya
+- hanya untuk pejabat
+- hanya untuk peneliti asing
+E: Arsip statis dapat diakses publik kecuali yang dibatasi.
+## Klasifikasi keamanan & akses | sulit
+Q: Menurut UU Kearsipan, arsip statis yang dinyatakan tertutup dapat dibuka untuk umum setelah jangka waktu ………
++ 25 tahun
+- 5 tahun
+- 10 tahun
+- 50 tahun
+E: Arsip statis tertutup dapat dibuka setelah 25 tahun sesuai ketentuan.
+## Layanan arsip | sedang
+Q: Prinsip layanan arsip yang baik kepada pengguna adalah ………
++ cepat, tepat, aman, dan sesuai hak akses
+- melayani siapa saja tanpa memperhatikan klasifikasi
+- menolak semua permintaan arsip
+- meminta imbalan di luar ketentuan
+E: Layanan arsip harus efektif dan memperhatikan keamanan.
+## Layanan arsip | sedang
+Q: Permintaan salinan arsip oleh masyarakat yang termasuk informasi publik diproses dengan memperhatikan ………
++ UU Keterbukaan Informasi Publik dan klasifikasi akses arsip
+- keinginan arsiparis
+- hubungan keluarga pemohon
+- jumlah halaman arsip saja
+E: Akses arsip mengacu pada ketentuan keterbukaan informasi dan pembatasan akses.
+## Pemanfaatan arsip | sedang
+Q: Kegiatan memperkenalkan arsip statis kepada masyarakat melalui pameran dan penerbitan bertujuan untuk ………
++ meningkatkan kesadaran dan pemanfaatan arsip sebagai memori kolektif bangsa
+- menjual arsip asli
+- memusnahkan arsip yang dipamerkan
+- mengurangi koleksi arsip
+E: Pemanfaatan arsip statis mendukung pendidikan dan pelestarian memori bangsa.
+## Pemanfaatan arsip | sedang
+Q: Program yang mengakui arsip bernilai penting dalam register nasional atau internasional, seperti Memory of the World UNESCO, bertujuan ………
++ melindungi dan meningkatkan kesadaran terhadap warisan dokumenter
+- menjual arsip ke luar negeri
+- menutup akses arsip
+- mengganti arsip asli dengan salinan
+E: Pengakuan warisan dokumenter mendorong pelestarian dan akses.
+## Layanan arsip | sulit
+Q: Seorang peneliti meminta akses arsip dinamis berklasifikasi rahasia milik instansi. Tindakan arsiparis yang tepat adalah ………
++ meneruskan permohonan kepada pejabat berwenang untuk diputuskan sesuai ketentuan akses
+- langsung memberikan arsip karena untuk penelitian
+- menolak tanpa penjelasan
+- memberikan salinan secara diam-diam
+E: Akses arsip berklasifikasi diputuskan pejabat berwenang sesuai aturan.
+## Klasifikasi keamanan & akses | sedang
+Q: Pembatasan akses arsip dinamis didasarkan antara lain pada pertimbangan ………
++ kerahasiaan negara, data pribadi, dan kepentingan hukum
+- selera pengguna
+- usia arsip saja
+- ukuran berkas
+E: Pembatasan akses melindungi kepentingan negara, hukum, dan privasi.
+## Layanan arsip | sedang
+Q: Pencatatan setiap layanan peminjaman dan penggunaan arsip bertujuan untuk ………
++ menjamin keamanan arsip dan menjadi bahan evaluasi layanan
+- menambah pekerjaan administrasi tanpa manfaat
+- mengurangi pengunjung
+- mempercepat pemusnahan
+E: Catatan layanan mendukung pengawasan dan perbaikan layanan.

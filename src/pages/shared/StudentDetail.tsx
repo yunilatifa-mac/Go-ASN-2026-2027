@@ -19,7 +19,7 @@ export default function StudentDetail() {
   const base = account?.role === "guru" ? "/guru" : "/admin";
   const { data, loading, error, reload } = useAsync(async () => {
     const [student, results] = await Promise.all([
-      supabase.from("students").select("id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, profiles(full_name)").eq("id", studentId).maybeSingle().then(unwrap),
+      supabase.from("students").select("id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, target_instansi, target_formasi, target_updated_at, profiles(full_name), skb_jabatan(nama)").eq("id", studentId).maybeSingle().then(unwrap),
       supabase.from("exam_results").select("*, exam_packages(title)").eq("student_id", studentId).order("finished_at", { ascending: true }).then(unwrap),
     ]);
     return { student: student as unknown as { id: string; participant_number: string | null; study_group: string | null; profiles: { full_name: string } | null } | null, results: results as Row[] };
@@ -51,6 +51,15 @@ export default function StudentDetail() {
         subtitle={[student.participant_number && `No. ${student.participant_number}`, student.study_group && `Kelompok ${student.study_group}`].filter(Boolean).join(" · ") || "Detail perkembangan peserta"}
         actions={<Button variant="outline" icon={<Download className="h-4 w-4" />} onClick={exportCsv} disabled={!results.length}>Unduh rekap</Button>} />
 
+      {(student as unknown as { target_updated_at: string | null }).target_updated_at && (() => {
+        const t = student as unknown as { target_instansi: string | null; target_formasi: string | null; skb_jabatan: { nama: string } | null };
+        return (
+          <Card className="mb-4 flex items-center gap-3 border-gold/40 bg-gold-50/40">
+            <Badge tone="gold">Target formasi</Badge>
+            <span className="text-sm text-navy"><strong>{t.skb_jabatan?.nama ?? "Jabatan lain"}</strong> · {t.target_instansi}{t.target_formasi ? ` · ${t.target_formasi}` : ""}</span>
+          </Card>
+        );
+      })()}
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatCard label="Simulasi SKD" value={skd.length} />
         <StatCard label="Nilai tertinggi" value={best ?? "–"} tone="gold" />

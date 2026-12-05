@@ -1,0 +1,285 @@
+#Statistika Deskriptif
+## Penyajian data | mudah
+Q: Data jumlah penduduk menurut jenis kelamin (laki-laki, perempuan) merupakan data berskala ………
++ nominal
+- ordinal
+- interval
+- rasio
+E: Jenis kelamin adalah kategori tanpa urutan, sehingga berskala nominal.
+## Penyajian data | sedang
+Q: Tingkat pendidikan (SD, SMP, SMA, perguruan tinggi) merupakan data berskala ………
++ ordinal
+- nominal
+- interval
+- rasio
+E: Kategori pendidikan memiliki urutan tetapi jaraknya tidak terukur sama, sehingga berskala ordinal.
+## Ukuran pemusatan | sedang
+Q: Data pendapatan rumah tangga biasanya menjulur ke kanan karena ada sedikit rumah tangga berpendapatan sangat tinggi. Ukuran pemusatan yang paling tepat untuk menggambarkan pendapatan tipikal adalah ………
++ median
+- rata-rata hitung
+- jangkauan
+- simpangan baku
+E: Median tidak terpengaruh nilai ekstrem sehingga lebih mewakili data yang menjulur.
+## Ukuran pemusatan | sedang
+Q: Pada distribusi yang menjulur ke kanan (positively skewed), hubungan ukuran pemusatan yang umum adalah ………
++ modus < median < rata-rata
+- rata-rata < median < modus
+- rata-rata = median = modus
+- median < modus < rata-rata
+E: Ekor kanan menarik rata-rata ke atas sehingga rata-rata paling besar.
+## Penyajian data | sedang
+Q: Grafik yang paling tepat untuk menunjukkan komposisi persentase penduduk menurut lapangan usaha pada satu waktu adalah ………
++ diagram lingkaran atau batang bertumpuk 100%
+- diagram pencar
+- grafik garis deret waktu
+- histogram
+E: Komposisi bagian terhadap keseluruhan paling tepat disajikan dengan diagram lingkaran atau batang 100%.
+## Ukuran penyebaran | sulit
+Q: Jika setiap nilai dalam suatu data dikalikan 3, maka simpangan bakunya menjadi ………
++ 3 kali simpangan baku semula
+- 9 kali simpangan baku semula
+- sama dengan semula
+- simpangan baku semula ditambah 3
+E: Perkalian dengan konstanta mengalikan simpangan baku dengan konstanta tersebut, sedangkan ragam dikalikan kuadratnya.
+#Peluang & Distribusi
+## Kaidah pencacahan & peluang | mudah
+Q: Nilai peluang suatu kejadian selalu berada pada rentang ………
++ 0 sampai 1
+- −1 sampai 1
+- 0 sampai 100
+- 1 sampai 10
+E: Peluang bernilai antara 0 (mustahil) dan 1 (pasti).
+## Kaidah pencacahan & peluang | sedang
+Q: Dua kejadian A dan B disebut saling bebas apabila ………
++ P(A ∩ B) = P(A) × P(B)
+- P(A ∩ B) = 0
+- P(A ∪ B) = P(A) + P(B)
+- P(A) = P(B)
+E: Kejadian saling bebas memenuhi P(A ∩ B) = P(A)·P(B); P(A ∩ B) = 0 adalah syarat saling lepas.
+## Distribusi normal & angka baku | sedang
+Q: Pada distribusi normal, sekitar 95% data berada dalam rentang ………
++ rata-rata ± 2 simpangan baku
+- rata-rata ± 1 simpangan baku
+- rata-rata ± 3 simpangan baku
+- median ± jangkauan
+E: Kaidah empiris: sekitar 68% dalam ±1σ, 95% dalam ±2σ, dan 99,7% dalam ±3σ.
+## Distribusi binomial | sedang
+Q: Rata-rata (nilai harapan) distribusi binomial dengan n percobaan dan peluang sukses p adalah ………
++ n × p
+- n × p × (1 − p)
+- p : n
+- √(n × p)
+E: E(X) = np; ragamnya np(1 − p).
+## Distribusi normal & angka baku | sulit
+Q: Teorema limit pusat menyatakan bahwa untuk ukuran sampel yang cukup besar, distribusi rata-rata sampel ………
++ mendekati distribusi normal apa pun bentuk distribusi populasinya
+- selalu sama dengan distribusi populasi
+- mendekati distribusi seragam
+- tidak dapat ditentukan
+E: Teorema limit pusat menjadi dasar penggunaan distribusi normal dalam inferensi rata-rata.
+#Metode Sampling & Survei
+## Teknik sampling | mudah
+Q: Teknik pengambilan sampel yang memberi peluang sama kepada setiap unit populasi untuk terpilih disebut ………
++ sampling acak sederhana
+- sampling kuota
+- sampling purposif
+- sampling bola salju
+E: Pada sampling acak sederhana setiap unit memiliki peluang terpilih yang sama.
+## Teknik sampling | sedang
+Q: Populasi rumah tangga dibagi menurut wilayah perkotaan dan perdesaan, lalu sampel diambil secara acak dari masing-masing kelompok. Teknik ini disebut ………
++ sampling acak berstrata
+- sampling klaster
+- sampling sistematik
+- sampling kuota
+E: Sampling berstrata membagi populasi ke dalam strata homogen lalu mengambil sampel dari setiap strata.
+## Teknik sampling | sedang
+Q: Survei memilih beberapa blok sensus secara acak, lalu mencacah semua rumah tangga di blok terpilih. Teknik ini disebut ………
++ sampling klaster
+- sampling berstrata
+- sampling acak sederhana
+- sampling purposif
+E: Sampling klaster memilih kelompok (klaster) lalu mencacah seluruh unit di dalamnya.
+## Teknik sampling | sulit
+Q: Survei rumah tangga skala nasional memilih kabupaten, lalu blok sensus, lalu rumah tangga secara bertahap. Desain ini disebut ………
++ sampling bertahap (multistage sampling)
+- sampling kuota
+- sampling acak sederhana
+- sampling insidental
+E: Pemilihan unit secara berjenjang dari unit besar ke unit kecil adalah sampling bertahap.
+## Teknik sampling | sedang
+Q: Teknik berikut yang termasuk nonprobability sampling adalah ………
++ sampling kuota
+- sampling acak berstrata
+- sampling sistematik
+- sampling klaster
+E: Sampling kuota tidak memberi peluang terukur pada setiap unit sehingga termasuk nonprobabilitas.
+## Ukuran sampel | sedang
+Q: Jika tingkat ketelitian (margin of error) yang diinginkan diperkecil, maka ukuran sampel yang dibutuhkan ………
++ semakin besar
+- semakin kecil
+- tetap sama
+- tidak berhubungan
+E: Presisi yang lebih tinggi memerlukan sampel yang lebih besar.
+## Kerangka sampel | sedang
+Q: Daftar seluruh unit populasi yang menjadi dasar pemilihan sampel disebut ………
++ kerangka sampel
+- desain sampel
+- kuesioner
+- unit observasi
+E: Kerangka sampel adalah daftar unit populasi tempat sampel dipilih.
+## Kerangka sampel | sulit
+Q: Kerangka sampel yang tidak mencakup permukiman baru akan menimbulkan kesalahan ………
++ cakupan (coverage error) yang termasuk kesalahan nonsampling
+- sampling yang dapat dihitung dengan galat baku
+- pembulatan
+- tipe II
+E: Kerangka yang tidak lengkap menyebabkan coverage error, salah satu jenis kesalahan nonsampling.
+## Kesalahan sampling & nonsampling | sedang
+Q: Responden enggan menjawab pertanyaan pendapatan sehingga banyak isian kosong. Hal ini termasuk ………
++ kesalahan nonsampling berupa nonresponse
+- kesalahan sampling
+- kesalahan acak yang hilang dengan sampel besar
+- kesalahan pembulatan
+E: Nonresponse merupakan kesalahan nonsampling yang tidak berkurang hanya dengan memperbesar sampel.
+## Kesalahan sampling & nonsampling | sedang
+Q: Kesalahan yang timbul karena pengamatan hanya dilakukan pada sebagian populasi disebut ………
++ kesalahan sampling
+- kesalahan pengukuran
+- kesalahan pengolahan
+- kesalahan cakupan
+E: Kesalahan sampling terjadi karena data berasal dari sampel, bukan sensus.
+## Kesalahan sampling & nonsampling | sedang
+Q: Upaya mengurangi kesalahan nonsampling dalam survei antara lain ………
++ pelatihan petugas, uji coba kuesioner, dan pengawasan lapangan
+- memperbesar ukuran sampel saja
+- mengurangi jumlah pertanyaan menjadi satu
+- mengganti sampel setiap hari
+E: Kesalahan nonsampling ditekan melalui kualitas instrumen, petugas, dan pengawasan.
+## Teknik sampling | sedang
+Q: Sensus penduduk di Indonesia dilaksanakan setiap ………
++ 10 tahun sekali pada tahun yang berakhiran angka 0
+- 5 tahun sekali pada tahun berakhiran angka 5
+- 10 tahun sekali pada tahun berakhiran angka 3
+- 3 tahun sekali
+E: Sensus Penduduk berakhiran 0, Sensus Pertanian berakhiran 3, dan Sensus Ekonomi berakhiran 6.
+#Statistika Inferensial
+## Uji hipotesis | sedang
+Q: Kesalahan menolak hipotesis nol padahal hipotesis nol benar disebut ………
++ galat tipe I
+- galat tipe II
+- galat baku
+- galat sampling
+E: Galat tipe I (α) terjadi ketika H₀ yang benar ditolak.
+## Uji hipotesis | sedang
+Q: Kesalahan menerima hipotesis nol padahal hipotesis nol salah disebut ………
++ galat tipe II
+- galat tipe I
+- taraf signifikansi
+- kuasa uji
+E: Galat tipe II (β) terjadi ketika H₀ yang salah gagal ditolak.
+## Uji hipotesis | sedang
+Q: Hasil uji menunjukkan p-value = 0,02 dengan taraf nyata α = 0,05. Keputusan yang tepat adalah ………
++ tolak H₀ karena p-value lebih kecil dari α
+- terima H₀ karena p-value lebih kecil dari α
+- tolak H₀ karena p-value lebih besar dari α
+- tidak dapat diambil keputusan
+E: H₀ ditolak bila p-value < α.
+## Uji hipotesis | sulit
+Q: Untuk membandingkan rata-rata pendapatan dua kelompok sampel independen berukuran kecil dengan ragam populasi tidak diketahui, uji yang tepat adalah ………
++ uji t dua sampel independen
+- uji chi-square
+- uji z satu sampel
+- analisis regresi berganda
+E: Uji t dua sampel digunakan untuk membandingkan dua rata-rata ketika ragam populasi tidak diketahui.
+## Uji hipotesis | sedang
+Q: Uji yang tepat untuk mengetahui hubungan antara dua variabel kategorik, misalnya jenis kelamin dan status bekerja, adalah ………
++ uji chi-square independensi
+- uji t berpasangan
+- korelasi Pearson
+- uji F ANOVA
+E: Chi-square digunakan untuk menguji keterkaitan dua variabel kategorik dalam tabel kontingensi.
+## Korelasi & regresi | sedang
+Q: Koefisien korelasi Pearson sebesar −0,85 antara harga dan jumlah permintaan menunjukkan hubungan ………
++ negatif dan kuat
+- positif dan kuat
+- negatif dan lemah
+- tidak ada hubungan
+E: Tanda negatif menunjukkan arah berlawanan; nilai mutlak 0,85 menunjukkan hubungan kuat.
+## Korelasi & regresi | sedang
+Q: Koefisien determinasi (R²) sebesar 0,64 berarti ………
++ 64% variasi variabel terikat dapat dijelaskan oleh model regresi
+- korelasinya sebesar 0,64
+- 64% data berada di sekitar garis regresi
+- model salah sebanyak 64%
+E: R² menunjukkan proporsi variasi Y yang dijelaskan oleh model.
+## Estimasi & selang kepercayaan | sedang
+Q: Jika ukuran sampel diperbesar dan tingkat kepercayaan tetap, maka lebar selang kepercayaan bagi rata-rata ………
++ semakin sempit
+- semakin lebar
+- tetap sama
+- menjadi nol
+E: Galat baku σ/√n mengecil ketika n bertambah sehingga selang menyempit.
+## Estimasi & selang kepercayaan | sulit
+Q: Penaksir yang nilai harapannya sama dengan parameter yang ditaksir disebut penaksir ………
++ tak bias
+- konsisten
+- efisien
+- cukup
+E: Penaksir tak bias memiliki E(θ̂) = θ.
+#Statistik Resmi & Indikator
+## Statistik resmi | sedang
+Q: Menurut UU Nomor 16 Tahun 1997 tentang Statistik, statistik yang pemanfaatannya untuk keperluan yang bersifat luas dan penyelenggaraannya menjadi tanggung jawab BPS disebut ………
++ statistik dasar
+- statistik sektoral
+- statistik khusus
+- statistik inferensial
+E: Statistik dasar diselenggarakan BPS; statistik sektoral oleh instansi pemerintah; statistik khusus oleh masyarakat.
+## Ketenagakerjaan | sedang
+Q: Menurut konsep BPS, penduduk usia kerja adalah penduduk berumur ………
++ 15 tahun ke atas
+- 10 tahun ke atas
+- 18 tahun ke atas
+- 15–64 tahun saja
+E: BPS menggunakan batas usia kerja 15 tahun ke atas.
+## Ketenagakerjaan | sedang
+Q: Angkatan kerja terdiri atas ………
++ penduduk usia kerja yang bekerja dan pengangguran
+- penduduk yang bekerja saja
+- penduduk usia kerja yang sekolah dan mengurus rumah tangga
+- seluruh penduduk usia 15–64 tahun
+E: Angkatan kerja = bekerja + pengangguran; sekolah dan mengurus rumah tangga termasuk bukan angkatan kerja.
+## Kemiskinan & IPM | sedang
+Q: BPS mengukur kemiskinan menggunakan pendekatan ………
++ kemampuan memenuhi kebutuhan dasar (basic needs approach) melalui garis kemiskinan
+- jumlah kepemilikan kendaraan
+- tingkat pendidikan kepala rumah tangga saja
+- luas lantai rumah saja
+E: Penduduk miskin adalah yang rata-rata pengeluaran per kapitanya di bawah garis kemiskinan makanan dan nonmakanan.
+## Kemiskinan & IPM | sedang
+Q: Tiga dimensi pembentuk Indeks Pembangunan Manusia (IPM) adalah ………
++ umur panjang dan hidup sehat, pengetahuan, serta standar hidup layak
+- pendapatan, pengeluaran, dan tabungan
+- pendidikan, pekerjaan, dan perumahan
+- kesehatan, keamanan, dan kebebasan
+E: IPM disusun dari dimensi kesehatan, pendidikan, dan standar hidup layak.
+## Kemiskinan & IPM | sedang
+Q: Rasio Gini bernilai 0 menunjukkan ………
++ pemerataan pendapatan/pengeluaran sempurna
+- ketimpangan sempurna
+- seluruh penduduk miskin
+- pertumbuhan ekonomi nol
+E: Rasio Gini 0 berarti merata sempurna dan 1 berarti timpang sempurna.
+## PDB/PDRB & pertumbuhan ekonomi | sedang
+Q: Laju pertumbuhan ekonomi dihitung berdasarkan PDB/PDRB atas dasar harga ………
++ konstan
+- berlaku
+- pasar internasional
+- produsen tanpa pajak
+E: Harga konstan menghilangkan pengaruh perubahan harga sehingga mencerminkan pertumbuhan riil.
+## Inflasi & IHK | sedang
+Q: Indeks yang digunakan BPS untuk mengukur inflasi di tingkat konsumen adalah ………
++ Indeks Harga Konsumen (IHK)
+- Indeks Harga Produsen
+- Nilai Tukar Petani
+- Indeks Pembangunan Manusia
+E: Inflasi konsumen diukur dari perubahan IHK.

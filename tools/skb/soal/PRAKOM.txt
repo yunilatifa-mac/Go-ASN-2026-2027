@@ -1,0 +1,706 @@
+#Tata Kelola TI & SPBE
+## SPBE | mudah
+Q: Penyelenggaraan pemerintahan yang memanfaatkan teknologi informasi dan komunikasi untuk memberikan layanan kepada pengguna SPBE diatur dalam ………
++ Peraturan Presiden Nomor 95 Tahun 2018
+- Peraturan Presiden Nomor 39 Tahun 2019
+- Undang-Undang Nomor 27 Tahun 2022
+- Undang-Undang Nomor 14 Tahun 2008
+E: Perpres 95/2018 mengatur Sistem Pemerintahan Berbasis Elektronik (SPBE).
+## SPBE | sedang
+Q: Dokumen yang memuat kerangka dasar yang mendeskripsikan integrasi proses bisnis, data, aplikasi, infrastruktur, dan keamanan SPBE disebut ………
++ Arsitektur SPBE
+- Peta Rencana SPBE
+- Rencana Strategis TI
+- Standar Operasional Prosedur
+E: Arsitektur SPBE menggambarkan integrasi proses bisnis, data dan informasi, infrastruktur, aplikasi, dan keamanan SPBE.
+## SPBE | sedang
+Q: Dokumen yang memuat langkah dan target pelaksanaan SPBE dalam jangka waktu tertentu disebut ………
++ Peta Rencana SPBE
+- Arsitektur SPBE
+- Katalog layanan TI
+- Indeks SPBE
+E: Peta Rencana SPBE berisi langkah, program, dan target pelaksanaan SPBE secara bertahap.
+## SPBE | sulit
+Q: Penggunaan pusat data nasional dan jaringan intra pemerintah secara bersama-sama oleh instansi pusat dan daerah bertujuan terutama untuk ………
++ mewujudkan efisiensi dan keterpaduan infrastruktur SPBE serta mengurangi duplikasi belanja TI
+- memberikan kebebasan setiap instansi membangun pusat data sendiri
+- menghapus kewajiban keamanan informasi di setiap instansi
+- memindahkan seluruh pegawai TI ke instansi pusat
+E: Infrastruktur SPBE nasional yang dipakai bersama mencegah duplikasi, menghemat anggaran, dan memudahkan integrasi layanan.
+## Satu Data Indonesia | sedang
+Q: Kebijakan tata kelola data pemerintah untuk menghasilkan data yang akurat, mutakhir, terpadu, dapat dipertanggungjawabkan, dan mudah diakses dikenal dengan ………
++ Satu Data Indonesia
+- Sistem Informasi Pemerintahan Daerah
+- Data Terpadu Kesejahteraan Sosial
+- Big Data Nasional
+E: Satu Data Indonesia diatur dalam Perpres 39/2019 untuk menghasilkan data pemerintah yang berkualitas dan mudah dibagipakaikan.
+## Satu Data Indonesia | sedang
+Q: Dalam prinsip Satu Data Indonesia, keterangan tentang data yang menjelaskan isi, sumber, struktur, dan cara memperoleh data disebut ………
++ metadata
+- kode referensi
+- data induk
+- interoperabilitas
+E: Metadata adalah informasi yang menjelaskan data sehingga data dapat dipahami dan digunakan dengan benar.
+## Satu Data Indonesia | sulit
+Q: Kemampuan data untuk dibagipakaikan antarsistem elektronik yang saling berinteraksi disebut ………
++ interoperabilitas
+- redundansi
+- normalisasi
+- enkripsi
+E: Interoperabilitas memungkinkan data dipertukarkan dan dipakai bersama antarsistem tanpa kehilangan makna.
+## Pelindungan data pribadi | mudah
+Q: Undang-undang yang mengatur pelindungan data pribadi di Indonesia adalah ………
++ Undang-Undang Nomor 27 Tahun 2022
+- Undang-Undang Nomor 11 Tahun 2008
+- Undang-Undang Nomor 14 Tahun 2008
+- Undang-Undang Nomor 25 Tahun 2009
+E: UU 27/2022 mengatur Pelindungan Data Pribadi.
+## Pelindungan data pribadi | sedang
+Q: Instansi yang memproses data pribadi warga dalam jumlah besar wajib menunjuk pejabat atau petugas yang melaksanakan fungsi ………
++ pelindungan data pribadi
+- hubungan masyarakat
+- pengadaan barang/jasa
+- pengelolaan keuangan
+E: UU PDP mewajibkan pengendali data pada kondisi tertentu menunjuk pejabat atau petugas pelindungan data pribadi.
+## Pelindungan data pribadi | sedang
+Q: Data berikut yang termasuk data pribadi yang bersifat spesifik menurut UU PDP adalah ………
++ data kesehatan dan data biometrik
+- nama lengkap dan jenis kelamin
+- kewarganegaraan dan agama yang tercantum di KTP
+- alamat surel kantor
+E: UU PDP menggolongkan antara lain data kesehatan, biometrik, genetika, catatan kejahatan, dan data keuangan pribadi sebagai data spesifik.
+## Pelindungan data pribadi | sulit
+Q: Ketika terjadi kegagalan pelindungan data pribadi, pengendali data wajib menyampaikan pemberitahuan tertulis kepada subjek data dan lembaga paling lambat ………
++ 3 x 24 jam
+- 7 x 24 jam
+- 14 hari kerja
+- 30 hari kalender
+E: UU PDP mewajibkan pemberitahuan tertulis kegagalan pelindungan data pribadi paling lambat 3 x 24 jam.
+## Manajemen layanan TI | sedang
+Q: Dalam kerangka ITIL, proses yang bertujuan memulihkan layanan normal secepat mungkin setelah terjadi gangguan disebut ………
++ incident management
+- problem management
+- change management
+- capacity management
+E: Incident management berfokus memulihkan layanan secepatnya, sedangkan problem management mencari akar penyebab.
+## Manajemen layanan TI | sedang
+Q: Kesepakatan tertulis antara penyedia layanan TI dan pengguna yang memuat target kinerja layanan, misalnya waktu respons, disebut ………
++ Service Level Agreement (SLA)
+- Memorandum of Understanding (MoU)
+- Standard Operating Procedure (SOP)
+- Request for Proposal (RFP)
+E: SLA menetapkan target layanan yang terukur seperti ketersediaan dan waktu respons.
+## Manajemen layanan TI | sulit
+Q: Gangguan aplikasi kepegawaian terjadi berulang setiap akhir bulan. Setelah layanan dipulihkan, langkah yang paling tepat adalah ………
++ melakukan problem management untuk menemukan dan menghilangkan akar penyebab gangguan
+- terus memulihkan layanan setiap kali gangguan terjadi
+- menghentikan layanan aplikasi pada akhir bulan
+- mengganti seluruh perangkat server tanpa analisis
+E: Gangguan berulang menandakan adanya masalah mendasar yang harus dianalisis melalui problem management.
+## Tata kelola TI | sedang
+Q: Kerangka kerja tata kelola dan manajemen TI yang dikembangkan ISACA dan banyak dipakai sebagai acuan audit TI adalah ………
++ COBIT
+- Scrum
+- TOGAF
+- Waterfall
+E: COBIT adalah kerangka tata kelola dan manajemen TI dari ISACA; TOGAF adalah kerangka arsitektur enterprise.
+#Infrastruktur & Jaringan
+## Model OSI dan TCP/IP | mudah
+Q: Lapisan model OSI yang bertanggung jawab atas pengalamatan logis dan penentuan rute paket data adalah lapisan ………
++ network
+- data link
+- transport
+- session
+E: Lapisan network (lapisan 3) menangani pengalamatan IP dan routing.
+## Model OSI dan TCP/IP | sedang
+Q: Protokol lapisan transport yang menjamin pengiriman data secara andal dan berurutan dengan mekanisme acknowledgment adalah ………
++ TCP
+- UDP
+- IP
+- ICMP
+E: TCP bersifat connection-oriented dan menjamin keandalan; UDP tidak menjamin pengiriman.
+## Model OSI dan TCP/IP | sedang
+Q: Protokol yang berfungsi menerjemahkan nama domain seperti layanan.go.id menjadi alamat IP adalah ………
++ DNS
+- DHCP
+- ARP
+- SMTP
+E: DNS (Domain Name System) memetakan nama domain ke alamat IP.
+## Model OSI dan TCP/IP | sedang
+Q: Port standar yang digunakan protokol HTTPS adalah ………
++ 443
+- 80
+- 21
+- 25
+E: HTTPS menggunakan port 443, HTTP port 80, FTP port 21, dan SMTP port 25.
+## Model OSI dan TCP/IP | mudah
+Q: Protokol yang secara otomatis memberikan alamat IP kepada perangkat yang terhubung ke jaringan adalah ………
++ DHCP
+- DNS
+- FTP
+- SNMP
+E: DHCP (Dynamic Host Configuration Protocol) membagikan alamat IP secara otomatis.
+## Pengalamatan IP & subnetting | sedang
+Q: Jumlah alamat host yang dapat digunakan pada subnet dengan prefiks /26 adalah ………
++ 62
+- 64
+- 30
+- 126
+E: /26 menyisakan 6 bit host: 2⁶ = 64 alamat, dikurangi alamat jaringan dan broadcast menjadi 62.
+## Pengalamatan IP & subnetting | sedang
+Q: Subnet mask desimal yang setara dengan prefiks /27 adalah ………
++ 255.255.255.224
+- 255.255.255.192
+- 255.255.255.240
+- 255.255.255.248
+E: /27 berarti 27 bit bernilai 1; oktet terakhir 11100000 = 224.
+## Pengalamatan IP & subnetting | sulit
+Q: Alamat broadcast dari jaringan 192.168.10.64/26 adalah ………
++ 192.168.10.127
+- 192.168.10.63
+- 192.168.10.128
+- 192.168.10.255
+E: Blok /26 berukuran 64 alamat: 192.168.10.64 sampai 192.168.10.127, sehingga broadcast-nya .127.
+## Pengalamatan IP & subnetting | sulit
+Q: Sebuah kantor membutuhkan subnet yang dapat menampung 50 host. Prefiks yang paling efisien adalah ………
++ /26
+- /25
+- /27
+- /24
+E: /26 menyediakan 62 host (cukup untuk 50), sedangkan /27 hanya 30 host dan /25 terlalu boros.
+## Pengalamatan IP & subnetting | sedang
+Q: Alamat IP berikut yang termasuk rentang alamat privat adalah ………
++ 172.16.5.10
+- 172.32.5.10
+- 11.0.0.5
+- 192.169.1.1
+E: Rentang privat: 10.0.0.0/8, 172.16.0.0–172.31.255.255, dan 192.168.0.0/16.
+## Pengalamatan IP & subnetting | sedang
+Q: Panjang alamat IPv6 adalah ………
++ 128 bit
+- 32 bit
+- 64 bit
+- 256 bit
+E: IPv4 berukuran 32 bit, sedangkan IPv6 128 bit.
+## Perangkat jaringan | mudah
+Q: Perangkat jaringan yang menghubungkan dua jaringan berbeda dan menentukan jalur terbaik pengiriman paket adalah ………
++ router
+- hub
+- repeater
+- access point
+E: Router bekerja di lapisan network dan meneruskan paket antarjaringan.
+## Perangkat jaringan | sedang
+Q: Fitur pada switch yang memungkinkan satu switch fisik dibagi menjadi beberapa jaringan logis terpisah adalah ………
++ VLAN
+- NAT
+- VPN
+- DHCP relay
+E: VLAN (Virtual LAN) memisahkan domain broadcast secara logis dalam satu perangkat switch.
+## Perangkat jaringan | sedang
+Q: Teknologi yang menerjemahkan alamat IP privat menjadi alamat IP publik agar perangkat internal dapat mengakses internet disebut ………
++ NAT
+- VLAN
+- DNS
+- STP
+E: Network Address Translation (NAT) mengubah alamat privat menjadi publik saat keluar jaringan.
+## Perangkat jaringan | sedang
+Q: Perintah yang umum dipakai untuk menguji konektivitas ke sebuah host dengan mengirim paket ICMP echo adalah ………
++ ping
+- ipconfig
+- netstat
+- nslookup
+E: Ping mengirim paket ICMP echo request untuk memeriksa apakah host dapat dijangkau.
+## Perangkat jaringan | sulit
+Q: Perintah yang menampilkan jalur (hop) yang dilalui paket menuju suatu tujuan sehingga membantu menemukan titik gangguan jaringan adalah ………
++ traceroute/tracert
+- ping
+- arp
+- hostname
+E: Traceroute menampilkan setiap router yang dilalui paket menuju tujuan.
+## Perangkat jaringan | sedang
+Q: Topologi jaringan yang semua perangkatnya terhubung ke satu perangkat pusat seperti switch disebut topologi ………
++ star
+- bus
+- ring
+- mesh
+E: Pada topologi star, setiap node terhubung ke perangkat pusat.
+## Server, virtualisasi & cloud | sedang
+Q: Model layanan komputasi awan yang menyediakan mesin virtual, penyimpanan, dan jaringan sehingga pengguna mengelola sistem operasinya sendiri adalah ………
++ Infrastructure as a Service (IaaS)
+- Software as a Service (SaaS)
+- Platform as a Service (PaaS)
+- Function as a Service (FaaS)
+E: IaaS menyediakan infrastruktur; pengguna mengelola sistem operasi dan aplikasinya.
+## Server, virtualisasi & cloud | sedang
+Q: Perangkat lunak yang memungkinkan beberapa mesin virtual berjalan di atas satu server fisik disebut ………
++ hypervisor
+- compiler
+- firewall
+- load balancer
+E: Hypervisor mengelola dan menjalankan beberapa mesin virtual pada satu perangkat keras.
+## Server, virtualisasi & cloud | sulit
+Q: Konfigurasi RAID yang menyimpan data cermin (mirroring) pada dua disk sehingga data tetap aman jika satu disk rusak adalah ………
++ RAID 1
+- RAID 0
+- RAID 5 dengan satu disk
+- JBOD
+E: RAID 1 menduplikasi data ke dua disk; RAID 0 hanya striping tanpa redundansi.
+## Server, virtualisasi & cloud | sedang
+Q: Perangkat yang membagi beban permintaan pengguna ke beberapa server aplikasi agar layanan tetap responsif disebut ………
++ load balancer
+- proxy cache
+- modem
+- hub
+E: Load balancer mendistribusikan lalu lintas ke beberapa server untuk ketersediaan dan kinerja.
+## Server, virtualisasi & cloud | sedang
+Q: Teknologi kontainer yang membungkus aplikasi beserta dependensinya agar dapat berjalan konsisten di berbagai lingkungan, contohnya adalah ………
++ Docker
+- VirtualBox
+- Apache
+- MySQL
+E: Docker adalah platform kontainer; VirtualBox adalah hypervisor.
+#Sistem Informasi & Rekayasa Perangkat Lunak
+## SDLC, Agile/Scrum | mudah
+Q: Model pengembangan perangkat lunak yang tahapannya berurutan dari analisis, desain, implementasi, pengujian, hingga pemeliharaan disebut ………
++ waterfall
+- scrum
+- prototyping
+- spiral
+E: Model waterfall berjalan berurutan seperti air terjun; tahap berikutnya dimulai setelah tahap sebelumnya selesai.
+## SDLC, Agile/Scrum | sedang
+Q: Dalam Scrum, periode kerja berdurasi tetap (biasanya 1–4 minggu) untuk menghasilkan increment produk disebut ………
++ sprint
+- backlog
+- milestone
+- release plan
+E: Sprint adalah iterasi berdurasi tetap dalam Scrum.
+## SDLC, Agile/Scrum | sedang
+Q: Peran dalam Scrum yang bertanggung jawab memaksimalkan nilai produk dan mengelola product backlog adalah ………
++ Product Owner
+- Scrum Master
+- Development Team
+- Project Sponsor
+E: Product Owner mengelola dan memprioritaskan product backlog.
+## SDLC, Agile/Scrum | sulit
+Q: Pengguna aplikasi layanan publik sering meminta perubahan fitur dan kebutuhannya belum jelas di awal. Pendekatan pengembangan yang paling sesuai adalah ………
++ agile atau prototyping yang iteratif dengan umpan balik pengguna
+- waterfall dengan spesifikasi dikunci sejak awal
+- big bang tanpa perencanaan
+- membeli aplikasi jadi tanpa analisis kebutuhan
+E: Pendekatan iteratif cocok ketika kebutuhan berubah dan perlu divalidasi bersama pengguna.
+## UML & analisis kebutuhan | sedang
+Q: Diagram UML yang menggambarkan interaksi antara aktor dan fungsi-fungsi yang disediakan sistem adalah ………
++ use case diagram
+- class diagram
+- sequence diagram
+- deployment diagram
+E: Use case diagram menunjukkan apa yang dapat dilakukan aktor terhadap sistem.
+## UML & analisis kebutuhan | sedang
+Q: Kebutuhan bahwa "aplikasi harus dapat diakses 99,5% waktu dalam sebulan" termasuk kebutuhan ………
++ nonfungsional
+- fungsional
+- bisnis
+- pengguna akhir
+E: Ketersediaan, kinerja, dan keamanan termasuk kebutuhan nonfungsional.
+## UML & analisis kebutuhan | sedang
+Q: Diagram UML yang menggambarkan urutan pertukaran pesan antarobjek berdasarkan waktu adalah ………
++ sequence diagram
+- activity diagram
+- use case diagram
+- component diagram
+E: Sequence diagram menampilkan interaksi objek secara berurutan menurut waktu.
+## UML & analisis kebutuhan | sulit
+Q: Dalam class diagram, hubungan "Pegawai adalah Orang" paling tepat dimodelkan dengan ………
++ generalisasi (inheritance)
+- agregasi
+- komposisi
+- dependensi
+E: Hubungan "adalah" (is-a) dimodelkan sebagai generalisasi atau pewarisan.
+## Pemrograman dasar & web | mudah
+Q: Bahasa yang digunakan untuk mengatur tampilan (warna, tata letak, huruf) halaman web adalah ………
++ CSS
+- HTML
+- SQL
+- XML
+E: HTML menyusun struktur halaman, CSS mengatur tampilan.
+## Pemrograman dasar & web | sedang
+Q: Metode HTTP yang umumnya dipakai untuk mengirim data formulir baru ke server dalam REST API adalah ………
++ POST
+- GET
+- DELETE
+- HEAD
+E: POST dipakai untuk membuat atau mengirim data baru; GET untuk mengambil data.
+## Pemrograman dasar & web | sedang
+Q: Kode status HTTP yang menunjukkan bahwa sumber daya yang diminta tidak ditemukan adalah ………
++ 404
+- 200
+- 500
+- 301
+E: 404 Not Found; 200 berhasil; 500 kesalahan server; 301 pengalihan permanen.
+## Pemrograman dasar & web | sedang
+Q: Format pertukaran data ringan berbasis teks yang paling umum digunakan oleh REST API adalah ………
++ JSON
+- CSV
+- PDF
+- DOCX
+E: JSON (JavaScript Object Notation) banyak digunakan untuk pertukaran data antarsistem.
+## Pemrograman dasar & web | sulit
+Q: Perhatikan pseudocode: total = 0; untuk i dari 1 sampai 5: jika i habis dibagi 2 maka total = total + i. Nilai total di akhir adalah ………
++ 6
+- 9
+- 15
+- 4
+E: Bilangan genap antara 1 dan 5 adalah 2 dan 4, sehingga total = 2 + 4 = 6.
+## Pemrograman dasar & web | sedang
+Q: Sistem kendali versi terdistribusi yang banyak digunakan untuk mengelola perubahan kode program adalah ………
++ Git
+- FTP
+- Jira
+- Postman
+E: Git mencatat riwayat perubahan kode dan mendukung kolaborasi pengembang.
+## Pengujian perangkat lunak | sedang
+Q: Teknik pengujian yang menguji fungsi aplikasi berdasarkan masukan dan keluaran tanpa melihat kode programnya disebut ………
++ black box testing
+- white box testing
+- unit testing
+- code review
+E: Black box testing fokus pada perilaku sistem dari sisi pengguna.
+## Pengujian perangkat lunak | sedang
+Q: Pengujian yang dilakukan oleh pengguna untuk memastikan sistem sesuai kebutuhan sebelum diterima secara resmi disebut ………
++ User Acceptance Test (UAT)
+- unit test
+- stress test
+- regression test
+E: UAT dilakukan pengguna untuk menyatakan sistem dapat diterima.
+## Pengujian perangkat lunak | sulit
+Q: Setelah perbaikan bug, tim menguji ulang fitur-fitur lama untuk memastikan tidak ada yang rusak akibat perubahan. Pengujian ini disebut ………
++ regression testing
+- smoke testing
+- load testing
+- alpha testing
+E: Regression testing memastikan perubahan baru tidak merusak fungsi yang sudah ada.
+## Pengujian perangkat lunak | sedang
+Q: Pengujian untuk mengetahui kemampuan aplikasi melayani banyak pengguna secara bersamaan disebut ………
++ load testing
+- usability testing
+- unit testing
+- integration testing
+E: Load testing mengukur kinerja sistem di bawah beban pengguna tertentu.
+#Basis Data & Pengolahan Data
+## Model relasional & normalisasi | mudah
+Q: Atribut yang nilainya unik dan digunakan untuk mengidentifikasi setiap baris dalam tabel disebut ………
++ primary key
+- foreign key
+- index
+- view
+E: Primary key mengidentifikasi setiap baris secara unik.
+## Model relasional & normalisasi | sedang
+Q: Atribut pada suatu tabel yang merujuk ke primary key tabel lain untuk membentuk relasi disebut ………
++ foreign key
+- candidate key
+- composite key
+- surrogate key
+E: Foreign key menghubungkan tabel melalui rujukan ke primary key tabel lain.
+## Model relasional & normalisasi | sedang
+Q: Sebuah tabel menyimpan beberapa nomor telepon dalam satu kolom dipisahkan koma. Tabel tersebut melanggar bentuk normal ………
++ pertama (1NF)
+- kedua (2NF)
+- ketiga (3NF)
+- Boyce-Codd (BCNF)
+E: 1NF mensyaratkan setiap kolom berisi nilai atomik, bukan daftar nilai.
+## Model relasional & normalisasi | sulit
+Q: Pada tabel PEGAWAI(NIP, nama, kode_unit, nama_unit), atribut nama_unit bergantung pada kode_unit, bukan langsung pada NIP. Masalah ini diselesaikan pada tahap normalisasi ………
++ 3NF, dengan memisahkan tabel UNIT
+- 1NF, dengan memecah nama pegawai
+- 2NF, dengan menggabungkan kunci
+- denormalisasi, dengan menambah kolom
+E: Ketergantungan transitif (NIP → kode_unit → nama_unit) dihilangkan pada 3NF.
+## Model relasional & normalisasi | sedang
+Q: Relasi antara entitas PEGAWAI dan PELATIHAN, di mana satu pegawai dapat mengikuti banyak pelatihan dan satu pelatihan diikuti banyak pegawai, adalah relasi ………
++ many-to-many
+- one-to-one
+- one-to-many
+- tidak berelasi
+E: Relasi banyak-ke-banyak biasanya diimplementasikan dengan tabel penghubung.
+## SQL | mudah
+Q: Perintah SQL untuk menampilkan data dari tabel adalah ………
++ SELECT
+- INSERT
+- UPDATE
+- CREATE
+E: SELECT digunakan untuk mengambil data.
+## SQL | sedang
+Q: Klausa SQL yang digunakan untuk menyaring hasil setelah pengelompokan (GROUP BY) adalah ………
++ HAVING
+- WHERE
+- ORDER BY
+- LIMIT
+E: WHERE menyaring baris sebelum dikelompokkan, HAVING menyaring hasil kelompok.
+## SQL | sedang
+Q: Hasil kueri SELECT COUNT(*) FROM pegawai WHERE unit = 'TI'; adalah ………
++ jumlah baris pegawai yang unitnya TI
+- daftar nama pegawai unit TI
+- jumlah seluruh pegawai
+- jumlah unit kerja
+E: COUNT(*) menghitung jumlah baris yang memenuhi kondisi WHERE.
+## SQL | sulit
+Q: Jenis JOIN yang menampilkan seluruh baris tabel kiri beserta pasangannya di tabel kanan, dan mengisi NULL bila tidak ada pasangan, adalah ………
++ LEFT JOIN
+- INNER JOIN
+- RIGHT JOIN
+- CROSS JOIN
+E: LEFT JOIN mempertahankan semua baris tabel kiri.
+## SQL | sedang
+Q: Perintah SQL yang menghapus seluruh baris tabel tetapi tetap mempertahankan struktur tabelnya adalah ………
++ TRUNCATE TABLE
+- DROP TABLE
+- ALTER TABLE
+- DROP DATABASE
+E: TRUNCATE menghapus isi tabel, sedangkan DROP menghapus tabel beserta strukturnya.
+## SQL | sedang
+Q: Tabel nilai(nama, skor) berisi skor 70, 80, dan 90. Hasil SELECT AVG(skor) FROM nilai; adalah ………
++ 80
+- 240
+- 70
+- 90
+E: AVG menghitung rata-rata: (70 + 80 + 90) : 3 = 80.
+## SQL | sulit
+Q: Sifat transaksi basis data yang menjamin semua operasi dalam satu transaksi berhasil seluruhnya atau dibatalkan seluruhnya adalah ………
++ atomicity
+- consistency
+- isolation
+- durability
+E: Atomicity pada prinsip ACID berarti transaksi bersifat "semua atau tidak sama sekali".
+## SQL | sedang
+Q: Objek basis data yang mempercepat pencarian data pada kolom tertentu adalah ………
++ index
+- trigger
+- view
+- sequence
+E: Index mempercepat pencarian dengan struktur data khusus.
+## SQL | sedang
+Q: Perintah SQL untuk mengubah nilai data yang sudah ada di dalam tabel adalah ………
++ UPDATE
+- ALTER
+- INSERT
+- MODIFY
+E: UPDATE mengubah isi baris; ALTER mengubah struktur tabel.
+## Data warehouse & big data | sedang
+Q: Proses mengambil data dari berbagai sumber, mengubah formatnya, lalu memuatnya ke gudang data disebut ………
++ ETL (Extract, Transform, Load)
+- CRUD
+- OLTP
+- backup
+E: ETL adalah proses utama pengisian data warehouse.
+## Data warehouse & big data | sedang
+Q: Sistem yang dirancang untuk analisis data historis dan pelaporan, bukan transaksi harian, disebut ………
++ OLAP
+- OLTP
+- ERP
+- CMS
+E: OLAP mendukung analisis multidimensi; OLTP menangani transaksi harian.
+## Data warehouse & big data | sulit
+Q: Karakteristik big data yang menggambarkan keragaman jenis data (terstruktur, semiterstruktur, tidak terstruktur) adalah ………
++ variety
+- volume
+- velocity
+- veracity
+E: Variety menunjukkan keragaman format data.
+## Visualisasi & kualitas data | sedang
+Q: Jenis grafik yang paling tepat untuk menampilkan perkembangan jumlah pengguna layanan dari bulan ke bulan adalah ………
++ grafik garis
+- grafik lingkaran
+- peta panas
+- diagram venn
+E: Grafik garis cocok untuk menampilkan tren deret waktu.
+## Visualisasi & kualitas data | sedang
+Q: Ditemukan data NIK yang sama tercatat dua kali dengan nama berbeda dalam basis data layanan. Masalah kualitas data ini termasuk aspek ………
++ keunikan dan konsistensi data
+- ketepatan waktu
+- aksesibilitas
+- visualisasi
+E: Duplikasi kunci identitas mencerminkan masalah keunikan dan konsistensi data.
+## Visualisasi & kualitas data | sedang
+Q: Langkah membersihkan data dari duplikasi, salah ketik, dan nilai kosong sebelum dianalisis disebut ………
++ data cleansing
+- data mining
+- data mart
+- data entry
+E: Data cleansing meningkatkan kualitas data sebelum dianalisis.
+#Keamanan Informasi
+## Prinsip CIA | mudah
+Q: Prinsip keamanan informasi yang menjamin informasi hanya dapat diakses oleh pihak yang berwenang adalah ………
++ kerahasiaan (confidentiality)
+- integritas (integrity)
+- ketersediaan (availability)
+- akuntabilitas
+E: Confidentiality menjaga informasi dari akses tidak sah.
+## Prinsip CIA | sedang
+Q: Serangan yang membanjiri server dengan permintaan sehingga layanan tidak dapat diakses pengguna terutama mengancam aspek ………
++ ketersediaan (availability)
+- kerahasiaan (confidentiality)
+- integritas (integrity)
+- nirsangkal (non-repudiation)
+E: Serangan DoS/DDoS mengganggu ketersediaan layanan.
+## Prinsip CIA | sedang
+Q: Penggunaan nilai hash untuk memastikan berkas unduhan tidak diubah pihak lain berkaitan dengan aspek ………
++ integritas
+- ketersediaan
+- kerahasiaan
+- skalabilitas
+E: Hash memverifikasi bahwa data tidak berubah, sehingga menjaga integritas.
+## Ancaman siber & malware | sedang
+Q: Program jahat yang mengenkripsi berkas korban lalu meminta tebusan disebut ………
++ ransomware
+- spyware
+- adware
+- worm
+E: Ransomware mengunci atau mengenkripsi data dan meminta tebusan.
+## Ancaman siber & malware | sedang
+Q: Upaya menipu pengguna melalui surel palsu agar menyerahkan kata sandi atau data penting disebut ………
++ phishing
+- sniffing
+- spoofing ARP
+- brute force
+E: Phishing memanfaatkan rekayasa sosial melalui pesan palsu.
+## Ancaman siber & malware | sulit
+Q: Penyerang menyisipkan perintah SQL melalui kolom masukan formulir login agar dapat masuk tanpa kata sandi yang sah. Serangan ini disebut ………
++ SQL injection
+- cross-site scripting
+- man-in-the-middle
+- denial of service
+E: SQL injection memanfaatkan masukan yang tidak divalidasi untuk memanipulasi kueri basis data.
+## Ancaman siber & malware | sedang
+Q: Cara pencegahan paling efektif terhadap SQL injection pada aplikasi web adalah ………
++ menggunakan parameterized query/prepared statement dan validasi masukan
+- memperbesar kapasitas server
+- menyembunyikan alamat URL aplikasi
+- mengganti warna tampilan formulir
+E: Prepared statement memisahkan data dari perintah SQL sehingga masukan tidak dieksekusi sebagai kode.
+## Kriptografi & autentikasi | sedang
+Q: Pada kriptografi kunci publik, pesan yang dienkripsi dengan kunci publik penerima hanya dapat didekripsi menggunakan ………
++ kunci privat penerima
+- kunci publik pengirim
+- kunci privat pengirim
+- kunci publik penerima
+E: Pasangan kunci asimetris: kunci publik untuk enkripsi, kunci privat pemiliknya untuk dekripsi.
+## Kriptografi & autentikasi | sedang
+Q: Penggunaan kata sandi ditambah kode OTP yang dikirim ke ponsel untuk masuk ke sistem disebut ………
++ autentikasi multifaktor
+- otorisasi berbasis peran
+- enkripsi simetris
+- single sign-on
+E: Autentikasi multifaktor menggabungkan lebih dari satu faktor, misalnya sesuatu yang diketahui dan dimiliki.
+## Kriptografi & autentikasi | sulit
+Q: Tanda tangan elektronik tersertifikasi pada dokumen dinas terutama menjamin aspek ………
++ autentikasi penanda tangan, integritas dokumen, dan nirsangkal
+- kerahasiaan isi dokumen dari semua pihak
+- ketersediaan dokumen setiap saat
+- kecepatan pengiriman dokumen
+E: Tanda tangan digital membuktikan identitas penanda tangan, mendeteksi perubahan, dan mencegah penyangkalan.
+## Kriptografi & autentikasi | sedang
+Q: Prinsip pemberian hak akses yang hanya sebatas kebutuhan untuk menjalankan tugas disebut ………
++ least privilege
+- defense in depth
+- separation of duties
+- zero day
+E: Least privilege membatasi hak akses seminimal mungkin sesuai kebutuhan tugas.
+## Penanganan insiden & cadangan data | sedang
+Q: Strategi pencadangan 3-2-1 yang dianjurkan berarti ………
++ tiga salinan data, pada dua jenis media, dengan satu salinan di lokasi berbeda
+- tiga server, dua jaringan, satu operator
+- pencadangan tiga kali sehari, dua kali seminggu, satu kali sebulan
+- tiga kata sandi, dua faktor autentikasi, satu admin
+E: Aturan 3-2-1 meningkatkan peluang pemulihan saat terjadi bencana atau serangan.
+## Penanganan insiden & cadangan data | sulit
+Q: Server instansi terindikasi terinfeksi ransomware. Langkah pertama yang paling tepat adalah ………
++ mengisolasi server dari jaringan lalu melaporkan kepada tim tanggap insiden
+- membayar tebusan agar data segera kembali
+- mematikan seluruh komputer kantor tanpa laporan
+- menghapus semua log agar tidak menyebar
+E: Isolasi mencegah penyebaran, lalu penanganan insiden dilakukan oleh tim yang berwenang dengan menjaga bukti.
+## Penanganan insiden & cadangan data | sedang
+Q: Lembaga negara yang menjadi koordinator nasional di bidang keamanan siber dan sandi di Indonesia adalah ………
++ Badan Siber dan Sandi Negara (BSSN)
+- Kementerian Pertahanan
+- Badan Intelijen Negara
+- Kepolisian Republik Indonesia
+E: BSSN bertugas melaksanakan keamanan siber dan persandian nasional.
+## Penanganan insiden & cadangan data | sedang
+Q: Target waktu maksimal yang dapat diterima untuk memulihkan layanan setelah bencana disebut ………
++ Recovery Time Objective (RTO)
+- Recovery Point Objective (RPO)
+- Mean Time Between Failure (MTBF)
+- Service Level Indicator (SLI)
+E: RTO adalah batas waktu pemulihan; RPO adalah batas kehilangan data yang dapat diterima.
+#Dukungan & Operasional TI
+## Pemeliharaan perangkat | mudah
+Q: Pemeliharaan yang dilakukan secara terjadwal sebelum terjadi kerusakan, misalnya membersihkan dan memeriksa perangkat, disebut pemeliharaan ………
++ preventif
+- korektif
+- darurat
+- reaktif
+E: Pemeliharaan preventif bertujuan mencegah kerusakan.
+## Pemeliharaan perangkat | sedang
+Q: Perangkat yang menyediakan daya cadangan sementara agar server tidak mati mendadak ketika listrik padam adalah ………
++ UPS
+- stabilizer saja
+- power supply internal
+- KVM switch
+E: UPS (Uninterruptible Power Supply) memberi daya cadangan sementara.
+## Helpdesk & troubleshooting | sedang
+Q: Seorang pengguna tidak dapat mengakses internet, sedangkan rekan di ruangan yang sama dapat. Langkah pemeriksaan awal yang paling tepat adalah ………
++ memeriksa kabel/koneksi Wi-Fi dan konfigurasi IP pada komputer pengguna tersebut
+- mengganti router utama kantor
+- menghubungi penyedia internet
+- memformat ulang server
+E: Karena gangguan hanya pada satu komputer, pemeriksaan dimulai dari perangkat dan konfigurasi pengguna.
+## Helpdesk & troubleshooting | sedang
+Q: Komputer pengguna mendapat alamat IP 169.254.x.x. Hal ini paling mungkin menunjukkan ………
++ komputer gagal memperoleh alamat dari server DHCP
+- komputer terhubung ke internet dengan baik
+- alamat IP statis sudah dikonfigurasi dengan benar
+- DNS server terlalu lambat
+E: Alamat 169.254.x.x (APIPA) diberikan otomatis oleh sistem operasi saat DHCP tidak merespons.
+## Helpdesk & troubleshooting | sulit
+Q: Banyak tiket helpdesk melaporkan masalah yang sama tentang cara reset kata sandi. Langkah perbaikan yang paling efektif adalah ………
++ menyediakan layanan reset mandiri dan basis pengetahuan untuk pengguna
+- menambah petugas helpdesk tanpa analisis
+- menolak tiket dengan masalah yang sama
+- menonaktifkan fitur kata sandi
+E: Layanan mandiri dan knowledge base mengurangi tiket berulang dan mempercepat penyelesaian.
+## Helpdesk & troubleshooting | sedang
+Q: Tingkatan dukungan pertama yang menerima laporan pengguna dan menyelesaikan masalah sederhana disebut ………
++ first level support (level 1)
+- third level support
+- vendor support
+- change advisory board
+E: Level 1 menangani laporan awal; masalah kompleks dieskalasi ke level berikutnya.
+## Manajemen aset TI | sedang
+Q: Pencatatan seluruh perangkat keras dan lisensi perangkat lunak beserta lokasi, pengguna, dan masa berlakunya merupakan kegiatan ………
++ manajemen aset TI
+- manajemen insiden
+- manajemen kapasitas
+- manajemen rilis
+E: Manajemen aset TI memastikan aset tercatat, terkendali, dan lisensinya sah.
+## Manajemen aset TI | sedang
+Q: Instansi masih menggunakan sistem operasi yang sudah tidak mendapat pembaruan keamanan dari pembuatnya. Risiko utamanya adalah ………
++ kerentanan keamanan yang tidak lagi ditambal
+- tampilan aplikasi menjadi kuno
+- kapasitas penyimpanan berkurang
+- lisensi otomatis diperpanjang
+E: Perangkat lunak yang sudah end-of-life tidak mendapat patch sehingga rentan diserang.
+## Manajemen aset TI | sulit
+Q: Sebelum laptop dinas yang rusak dihapuskan dari daftar barang milik negara, langkah keamanan yang wajib dilakukan adalah ………
++ menghapus data secara aman atau memusnahkan media penyimpanannya sesuai prosedur
+- menjual laptop apa adanya kepada pihak ketiga
+- menyimpan laptop di gudang tanpa pencatatan
+- memberikan laptop kepada pegawai untuk dipakai pribadi
+E: Media penyimpanan dapat berisi data dinas sehingga harus disanitasi atau dimusnahkan dengan aman.
+## Pemeliharaan perangkat | sedang
+Q: Pemutakhiran perangkat lunak untuk menutup celah keamanan yang ditemukan disebut ………
++ patching
+- formatting
+- defragmentasi
+- partisi
+E: Patch adalah pembaruan yang memperbaiki bug atau celah keamanan.

@@ -1,0 +1,411 @@
+#Perencanaan & Penganggaran
+## Siklus APBN | mudah
+Q: Undang-undang yang menjadi dasar pengelolaan keuangan negara, termasuk penyusunan dan penetapan APBN, adalah ………
++ Undang-Undang Nomor 17 Tahun 2003
+- Undang-Undang Nomor 1 Tahun 2004
+- Undang-Undang Nomor 15 Tahun 2004
+- Undang-Undang Nomor 23 Tahun 2014
+E: UU 17/2003 tentang Keuangan Negara; UU 1/2004 tentang Perbendaharaan Negara; UU 15/2004 tentang pemeriksaan.
+## Siklus APBN | mudah
+Q: Tahun anggaran APBN meliputi masa ………
++ 1 Januari sampai dengan 31 Desember
+- 1 April sampai dengan 31 Maret
+- 1 Juli sampai dengan 30 Juni
+- sesuai tanggal penetapan DIPA
+E: Tahun anggaran APBN dimulai 1 Januari dan berakhir 31 Desember.
+## Siklus APBN | sedang
+Q: Urutan siklus APBN yang tepat adalah ………
++ perencanaan dan penganggaran, penetapan, pelaksanaan, pelaporan, pemeriksaan dan pertanggungjawaban
+- pelaksanaan, perencanaan, penetapan, pemeriksaan, pelaporan
+- penetapan, perencanaan, pelaporan, pelaksanaan, pemeriksaan
+- pemeriksaan, perencanaan, pelaksanaan, penetapan, pelaporan
+E: Siklus APBN berawal dari perencanaan dan penganggaran hingga pertanggungjawaban.
+## Siklus APBN | sedang
+Q: Lembaga yang memberikan persetujuan atas RUU APBN yang diajukan Presiden adalah ………
++ Dewan Perwakilan Rakyat
+- Badan Pemeriksa Keuangan
+- Majelis Permusyawaratan Rakyat
+- Dewan Perwakilan Daerah saja
+E: Pasal 23 UUD 1945: RUU APBN diajukan Presiden untuk dibahas bersama DPR.
+## RKA-K/L & DIPA | sedang
+Q: Dokumen perencanaan anggaran yang memuat program dan kegiatan suatu kementerian/lembaga dan disusun berdasarkan pagu anggaran disebut ………
++ Rencana Kerja dan Anggaran Kementerian/Lembaga (RKA-K/L)
+- Daftar Isian Pelaksanaan Anggaran (DIPA)
+- Surat Perintah Membayar (SPM)
+- Laporan Realisasi Anggaran (LRA)
+E: RKA-K/L adalah dokumen perencanaan anggaran K/L yang menjadi dasar penyusunan DIPA.
+## RKA-K/L & DIPA | sedang
+Q: Dokumen pelaksanaan anggaran yang menjadi dasar satuan kerja melakukan tindakan yang mengakibatkan pengeluaran negara adalah ………
++ DIPA
+- RKA-K/L
+- Renstra
+- RPJMN
+E: DIPA berfungsi sebagai dokumen pelaksanaan anggaran dan dasar pembayaran.
+## RKA-K/L & DIPA | sedang
+Q: Pejabat yang bertindak sebagai Pengguna Anggaran pada kementerian adalah ………
++ menteri
+- kepala satuan kerja
+- bendahara pengeluaran
+- Pejabat Pembuat Komitmen
+E: Menteri/pimpinan lembaga adalah Pengguna Anggaran; kepala satker umumnya ditetapkan sebagai Kuasa Pengguna Anggaran.
+## RKA-K/L & DIPA | sulit
+Q: Tahapan pagu dalam penyusunan anggaran K/L secara berurutan adalah ………
++ pagu indikatif, pagu anggaran, alokasi anggaran
+- alokasi anggaran, pagu anggaran, pagu indikatif
+- pagu anggaran, pagu indikatif, alokasi anggaran
+- pagu definitif, pagu indikatif, pagu anggaran
+E: Pagu indikatif ditetapkan di awal perencanaan, lalu pagu anggaran, dan akhirnya alokasi anggaran setelah APBN ditetapkan.
+## Klasifikasi anggaran | sedang
+Q: Belanja untuk pembelian alat tulis kantor dan biaya pemeliharaan gedung diklasifikasikan sebagai ………
++ belanja barang
+- belanja modal
+- belanja pegawai
+- belanja bantuan sosial
+E: Pengeluaran operasional dan pemeliharaan yang tidak menambah aset tetap termasuk belanja barang.
+## Klasifikasi anggaran | sedang
+Q: Pengeluaran untuk membangun gedung kantor baru yang masa manfaatnya lebih dari satu tahun diklasifikasikan sebagai ………
++ belanja modal
+- belanja barang
+- belanja lain-lain
+- belanja hibah
+E: Belanja modal digunakan untuk memperoleh aset tetap yang memberi manfaat lebih dari satu periode.
+## Klasifikasi anggaran | sulit
+Q: Klasifikasi anggaran menurut organisasi, fungsi, dan jenis belanja (ekonomi) bertujuan antara lain ………
++ memudahkan pengendalian, analisis, dan pertanggungjawaban penggunaan anggaran
+- memperbesar jumlah anggaran setiap tahun
+- menghindari pemeriksaan oleh BPK
+- menggantikan fungsi DIPA
+E: Klasifikasi anggaran memberikan informasi siapa yang menggunakan, untuk fungsi apa, dan jenis pengeluarannya.
+## Klasifikasi anggaran | sedang
+Q: Pembayaran gaji dan tunjangan PNS di satuan kerja dibebankan pada ………
++ belanja pegawai
+- belanja barang
+- belanja modal
+- belanja subsidi
+E: Gaji dan tunjangan pegawai termasuk belanja pegawai.
+## Revisi anggaran | sedang
+Q: Perubahan rincian anggaran yang telah ditetapkan dalam DIPA, misalnya pergeseran antarakun, dilakukan melalui ………
++ revisi anggaran sesuai kewenangan dan ketentuan yang berlaku
+- pencoretan langsung oleh bendahara
+- persetujuan lisan kepala satker tanpa dokumen
+- penerbitan SP2D baru
+E: Perubahan rincian anggaran dilakukan melalui mekanisme revisi anggaran.
+## Revisi anggaran | sulit
+Q: Pergeseran anggaran yang menambah atau mengurangi pagu total suatu program antarunit eselon I umumnya ………
++ memerlukan persetujuan pada tingkat kewenangan yang lebih tinggi dan dapat melibatkan DPR sesuai ketentuan
+- cukup ditetapkan bendahara pengeluaran
+- tidak memerlukan dokumen apa pun
+- dapat dilakukan setelah tahun anggaran berakhir
+E: Revisi yang mengubah pagu program memiliki kewenangan dan persyaratan lebih ketat dibanding pergeseran dalam satu kegiatan.
+## Siklus APBN | sedang
+Q: Laporan keuangan pemerintah pusat yang telah diperiksa BPK disampaikan Presiden kepada DPR dalam bentuk ………
++ rancangan undang-undang pertanggungjawaban pelaksanaan APBN
+- peraturan menteri keuangan
+- keputusan presiden
+- surat edaran
+E: Pertanggungjawaban pelaksanaan APBN disampaikan dalam bentuk RUU yang dilampiri laporan keuangan yang diperiksa BPK.
+#Pelaksanaan Anggaran
+## Pejabat perbendaharaan | sedang
+Q: Pejabat yang berwenang menerbitkan Surat Permintaan Pembayaran (SPP) di satuan kerja adalah ………
++ Pejabat Pembuat Komitmen (PPK)
+- Pejabat Penanda Tangan SPM (PPSPM)
+- Kuasa Bendahara Umum Negara
+- auditor internal
+E: SPP diterbitkan PPK, SPM oleh PPSPM, dan SP2D oleh KPPN selaku Kuasa BUN.
+## Pejabat perbendaharaan | sedang
+Q: Surat Perintah Pencairan Dana (SP2D) diterbitkan oleh ………
++ KPPN selaku Kuasa Bendahara Umum Negara
+- PPSPM satuan kerja
+- bendahara pengeluaran
+- Pejabat Pembuat Komitmen
+E: SP2D diterbitkan KPPN berdasarkan SPM yang diajukan satker.
+## UP/TUP & GUP | sedang
+Q: Uang muka kerja yang diberikan kepada bendahara pengeluaran untuk membiayai kegiatan operasional sehari-hari satker disebut ………
++ Uang Persediaan (UP)
+- Tambahan Uang Persediaan (TUP)
+- pembayaran langsung (LS)
+- dana talangan
+E: UP adalah uang muka kerja untuk operasional sehari-hari yang tidak dapat dibayar melalui mekanisme LS.
+## UP/TUP & GUP | sedang
+Q: Penggantian Uang Persediaan yang telah digunakan dan dipertanggungjawabkan oleh bendahara disebut ………
++ GUP
+- TUP
+- LS
+- PTUP
+E: GUP (Ganti Uang Persediaan) mengisi kembali UP yang telah digunakan.
+## UP/TUP & GUP | sulit
+Q: Satker membutuhkan dana untuk kegiatan mendesak yang melebihi sisa UP. Mekanisme yang tepat adalah ………
++ mengajukan Tambahan Uang Persediaan (TUP) yang harus dipertanggungjawabkan dalam batas waktu tertentu
+- meminjam uang pribadi pegawai
+- menunda pembayaran sampai tahun berikutnya
+- menggunakan dana titipan pihak ketiga
+E: TUP diberikan untuk kebutuhan mendesak melebihi UP dan wajib dipertanggungjawabkan paling lama satu bulan sesuai ketentuan.
+## Pembayaran LS | sedang
+Q: Pembayaran kepada penyedia barang/jasa berdasarkan kontrak sebaiknya dilakukan melalui mekanisme ………
++ pembayaran langsung (LS) ke rekening penyedia
+- uang persediaan secara tunai oleh bendahara
+- transfer ke rekening pribadi pejabat
+- penundaan sampai akhir tahun
+E: Tagihan berdasarkan kontrak dibayar dengan mekanisme LS langsung kepada penyedia.
+## SPP–SPM–SP2D | sedang
+Q: Urutan dokumen dalam proses pembayaran APBN di satuan kerja adalah ………
++ SPP, SPM, SP2D
+- SP2D, SPM, SPP
+- SPM, SPP, SP2D
+- SPP, SP2D, SPM
+E: PPK menerbitkan SPP, PPSPM menguji lalu menerbitkan SPM, dan KPPN menerbitkan SP2D.
+## SPP–SPM–SP2D | sulit
+Q: Sebelum menerbitkan SPM, PPSPM wajib melakukan pengujian, antara lain ………
++ kebenaran perhitungan tagihan dan ketersediaan pagu dalam DIPA
+- kesesuaian warna dokumen
+- persetujuan DPR atas setiap tagihan
+- jumlah pegawai di satker
+E: PPSPM menguji kelengkapan dokumen, kebenaran perhitungan, dan ketersediaan dana sebelum menerbitkan SPM.
+## Pejabat perbendaharaan | sulit
+Q: Seorang pegawai ditunjuk sekaligus sebagai PPK dan bendahara pengeluaran pada satu satker. Penunjukan ini bertentangan dengan prinsip ………
++ pemisahan fungsi (segregation of duties)
+- efisiensi anggaran
+- desentralisasi
+- transparansi publik
+E: Fungsi pengujian, perintah pembayaran, dan penyimpanan uang harus dipisahkan untuk mencegah penyalahgunaan.
+## Pemotongan & pemungutan pajak | sedang
+Q: Kewajiban bendahara pengeluaran terkait pajak atas pembayaran yang dilakukannya adalah ………
++ memotong/memungut pajak dan menyetorkannya ke kas negara serta melaporkannya
+- membayar pajak penyedia dari uang pribadi
+- membebaskan penyedia dari pajak
+- menyimpan pajak di brankas sampai akhir tahun
+E: Bendahara berperan sebagai pemotong/pemungut pajak dan wajib menyetor serta melaporkannya.
+## Pembayaran LS | sedang
+Q: Pembayaran gaji pegawai satker umumnya dilakukan dengan mekanisme ………
++ LS bendahara/langsung ke rekening pegawai
+- Uang Persediaan tunai
+- Tambahan Uang Persediaan
+- dana hibah
+E: Gaji dibayarkan melalui mekanisme LS berdasarkan daftar gaji.
+## UP/TUP & GUP | sedang
+Q: Pada akhir tahun anggaran, sisa Uang Persediaan yang belum dipertanggungjawabkan wajib ………
++ disetorkan kembali ke kas negara sesuai batas waktu yang ditentukan
+- dibawa ke tahun anggaran berikutnya
+- dibagikan kepada pegawai
+- disimpan bendahara sebagai cadangan
+E: Sisa UP wajib disetor kembali ke kas negara sebelum batas waktu akhir tahun anggaran.
+#Akuntansi & Pelaporan Keuangan
+## SAP berbasis akrual | mudah
+Q: Standar Akuntansi Pemerintahan berbasis akrual ditetapkan dengan ………
++ Peraturan Pemerintah Nomor 71 Tahun 2010
+- Peraturan Pemerintah Nomor 24 Tahun 2005
+- Undang-Undang Nomor 17 Tahun 2003
+- Peraturan Menteri Keuangan tentang DIPA
+E: PP 71/2010 menetapkan SAP berbasis akrual; PP 24/2005 adalah SAP berbasis kas menuju akrual.
+## SAP berbasis akrual | sedang
+Q: Laporan keuangan kementerian/lembaga berbasis akrual terdiri atas ………
++ Laporan Realisasi Anggaran, Neraca, Laporan Operasional, Laporan Perubahan Ekuitas, dan Catatan atas Laporan Keuangan
+- Laporan Arus Kas, Neraca, dan Laporan Laba Rugi
+- Laporan Realisasi Anggaran dan Laporan Kinerja saja
+- Neraca, Laporan Arus Kas, dan Laporan Perubahan SAL
+E: K/L menyusun LRA, Neraca, LO, LPE, dan CaLK; Laporan Arus Kas disusun oleh BUN.
+## SAP berbasis akrual | sedang
+Q: Dalam SAP berbasis akrual, Laporan Realisasi Anggaran disusun dengan basis ………
++ kas
+- akrual
+- komitmen
+- modifikasi akrual
+E: LRA tetap disajikan berbasis kas; LO dan neraca berbasis akrual.
+## SAP berbasis akrual | sulit
+Q: Belanja modal untuk membeli peralatan disajikan di LRA sebagai belanja, sedangkan di neraca peralatan tersebut disajikan sebagai ………
++ aset tetap, dan tidak dicatat sebagai beban di Laporan Operasional
+- beban operasional sebesar nilai pembelian
+- kewajiban jangka pendek
+- pendapatan diterima di muka
+E: Belanja modal menambah aset tetap; bebannya diakui bertahap melalui penyusutan.
+## Jurnal & neraca | sedang
+Q: Unsur neraca pemerintah terdiri atas ………
++ aset, kewajiban, dan ekuitas
+- pendapatan, beban, dan surplus
+- belanja, pembiayaan, dan SiLPA
+- kas masuk dan kas keluar
+E: Neraca menyajikan posisi aset, kewajiban, dan ekuitas pada tanggal tertentu.
+## Jurnal & neraca | sedang
+Q: Tagihan listrik bulan Desember yang baru dibayar pada Januari tahun berikutnya disajikan pada neraca 31 Desember sebagai ………
++ belanja yang masih harus dibayar (kewajiban)
+- piutang
+- pendapatan diterima di muka
+- persediaan
+E: Beban yang sudah terjadi tetapi belum dibayar diakui sebagai kewajiban dalam basis akrual.
+## Jurnal & neraca | sedang
+Q: Pendapatan negara bukan pajak yang sudah menjadi hak satker tetapi belum diterima kasnya pada akhir tahun dicatat sebagai ………
++ piutang PNBP
+- utang PNBP
+- pendapatan diterima di muka
+- kas di bendahara penerimaan
+E: Hak tagih yang belum diterima kasnya diakui sebagai piutang.
+## Laporan Realisasi Anggaran & Laporan Operasional | sedang
+Q: Laporan yang menyajikan pendapatan-LO, beban, dan surplus/defisit operasional suatu entitas dalam satu periode adalah ………
++ Laporan Operasional
+- Laporan Realisasi Anggaran
+- Neraca
+- Laporan Perubahan Ekuitas
+E: Laporan Operasional menyajikan pendapatan dan beban berbasis akrual.
+## Laporan Realisasi Anggaran & Laporan Operasional | sulit
+Q: Penyusutan aset tetap selama satu tahun mempengaruhi laporan keuangan dengan cara ………
++ menambah beban di Laporan Operasional dan mengurangi nilai aset tetap di neraca, tanpa memengaruhi LRA
+- menambah belanja modal di LRA
+- menambah pendapatan di Laporan Operasional
+- mengurangi kas di neraca
+E: Penyusutan adalah beban nonkas: dicatat di LO dan akumulasi penyusutan di neraca, tidak tercermin di LRA.
+## Rekonsiliasi | sedang
+Q: Kegiatan mencocokkan data transaksi keuangan satker dengan data KPPN untuk memastikan kesamaan pencatatan disebut ………
++ rekonsiliasi
+- konsolidasi
+- revaluasi
+- kapitalisasi
+E: Rekonsiliasi memastikan data realisasi satker sama dengan data Kuasa BUN.
+## Rekonsiliasi | sedang
+Q: Aplikasi terintegrasi yang digunakan satuan kerja kementerian/lembaga untuk mengelola keuangan mulai dari perencanaan hingga pelaporan adalah ………
++ SAKTI
+- SIPD
+- SIMDA
+- SPSE
+E: SAKTI (Sistem Aplikasi Keuangan Tingkat Instansi) digunakan satker K/L.
+## Rekonsiliasi | sulit
+Q: Hasil rekonsiliasi menunjukkan realisasi belanja di SAKTI lebih kecil daripada data SP2D KPPN. Penyebab yang paling mungkin adalah ………
++ ada SP2D yang belum direkam atau belum di-posting dalam pembukuan satker
+- KPPN menerbitkan SP2D tanpa SPM
+- pagu DIPA belum disahkan
+- pegawai tidak menerima gaji
+E: Perbedaan biasanya disebabkan transaksi yang belum dicatat di salah satu pihak, sehingga perlu ditelusuri dan dikoreksi.
+## SAP berbasis akrual | sedang
+Q: Prinsip akuntansi yang mengakui pendapatan dan beban pada saat terjadinya transaksi, bukan saat kas diterima atau dibayar, disebut basis ………
++ akrual
+- kas
+- komitmen
+- anggaran
+E: Basis akrual mengakui transaksi saat hak atau kewajiban timbul.
+## Jurnal & neraca | sedang
+Q: Catatan atas Laporan Keuangan berfungsi untuk ………
++ memberikan penjelasan naratif dan rincian angka yang disajikan dalam laporan keuangan
+- menggantikan neraca
+- mencatat transaksi harian
+- menyajikan laporan kinerja pegawai
+E: CaLK menjelaskan kebijakan akuntansi dan rincian pos laporan keuangan.
+## Laporan Realisasi Anggaran & Laporan Operasional | sedang
+Q: Perbedaan antara pendapatan-LRA dan belanja dalam satu periode disebut ………
++ surplus/defisit anggaran
+- ekuitas akhir
+- surplus/defisit operasional
+- saldo kas awal
+E: Selisih pendapatan-LRA dan belanja adalah surplus/defisit-LRA.
+#Pengelolaan Barang Milik Negara
+## Siklus BMN | sedang
+Q: Dalam pengelolaan Barang Milik Negara, yang bertindak sebagai Pengelola Barang adalah ………
++ Menteri Keuangan
+- menteri/pimpinan lembaga
+- kepala satuan kerja
+- Badan Pemeriksa Keuangan
+E: Menteri Keuangan adalah Pengelola Barang; menteri/pimpinan lembaga adalah Pengguna Barang.
+## Siklus BMN | sedang
+Q: Pendayagunaan BMN yang tidak digunakan untuk tugas dan fungsi K/L dalam bentuk sewa, pinjam pakai, atau kerja sama pemanfaatan disebut ………
++ pemanfaatan
+- pemindahtanganan
+- penghapusan
+- pemusnahan
+E: Pemanfaatan BMN dilakukan tanpa mengubah status kepemilikan.
+## Siklus BMN | sulit
+Q: Berikut yang termasuk bentuk pemindahtanganan BMN adalah ………
++ penjualan, tukar-menukar, hibah, dan penyertaan modal pemerintah
+- sewa, pinjam pakai, dan kerja sama pemanfaatan
+- inventarisasi, penilaian, dan pembukuan
+- pemeliharaan dan pengamanan
+E: Pemindahtanganan mengalihkan kepemilikan BMN melalui penjualan, tukar-menukar, hibah, atau penyertaan modal.
+## Penyusutan aset tetap | sedang
+Q: Aset tetap berikut yang tidak disusutkan adalah ………
++ tanah
+- gedung kantor
+- kendaraan dinas
+- peralatan komputer
+E: Tanah dianggap memiliki masa manfaat tidak terbatas sehingga tidak disusutkan.
+## Penghapusan & pemindahtanganan | sedang
+Q: Tindakan menghapus BMN dari daftar barang dengan menerbitkan keputusan dari pejabat berwenang untuk membebaskan pengguna dari tanggung jawab administrasi disebut ………
++ penghapusan
+- pemanfaatan
+- penilaian
+- penggunaan
+E: Penghapusan membebaskan pengguna/pengelola dari tanggung jawab administrasi dan fisik atas barang.
+## Siklus BMN | sedang
+Q: Kegiatan pendataan, pencatatan, dan pelaporan hasil pendataan BMN secara fisik disebut ………
++ inventarisasi
+- penilaian
+- pemanfaatan
+- pemusnahan
+E: Inventarisasi BMN dilakukan untuk memastikan kesesuaian data dan fisik barang.
+#Pengendalian & Pertanggungjawaban
+## SPIP | mudah
+Q: Sistem Pengendalian Intern Pemerintah diatur dalam ………
++ Peraturan Pemerintah Nomor 60 Tahun 2008
+- Peraturan Pemerintah Nomor 71 Tahun 2010
+- Undang-Undang Nomor 15 Tahun 2004
+- Peraturan Presiden Nomor 16 Tahun 2018
+E: SPIP diatur dalam PP 60/2008.
+## SPIP | sedang
+Q: Lima unsur SPIP adalah ………
++ lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, pemantauan
+- perencanaan, pengorganisasian, pelaksanaan, pengawasan, evaluasi
+- input, proses, output, outcome, dampak
+- kas, piutang, persediaan, aset tetap, kewajiban
+E: PP 60/2008 menetapkan lima unsur SPIP tersebut.
+## SPIP | sedang
+Q: Pemisahan tugas antara pejabat yang memerintahkan pembayaran dan bendahara yang menyimpan uang merupakan contoh unsur SPIP ………
++ kegiatan pengendalian
+- lingkungan pengendalian
+- penilaian risiko
+- informasi dan komunikasi
+E: Pemisahan fungsi termasuk kegiatan pengendalian.
+## Pejabat perbendaharaan | sedang
+Q: Pemeriksaan kas bendahara pengeluaran secara berkala oleh KPA bertujuan untuk ………
++ memastikan saldo kas sesuai dengan pembukuan dan mencegah penyalahgunaan
+- menambah jumlah uang persediaan
+- menggantikan pemeriksaan BPK
+- menetapkan pagu anggaran
+E: Pemeriksaan kas merupakan pengendalian atas pengelolaan uang di bendahara.
+## Tindak lanjut temuan | sedang
+Q: Lembaga negara yang berwenang memeriksa pengelolaan dan tanggung jawab keuangan negara serta memberikan opini atas laporan keuangan pemerintah adalah ………
++ Badan Pemeriksa Keuangan
+- Badan Pengawasan Keuangan dan Pembangunan
+- Inspektorat Jenderal
+- Komisi Pemberantasan Korupsi
+E: BPK memeriksa keuangan negara dan memberikan opini atas laporan keuangan.
+## Tindak lanjut temuan | sedang
+Q: Opini tertinggi yang dapat diberikan BPK atas laporan keuangan pemerintah adalah ………
++ Wajar Tanpa Pengecualian (WTP)
+- Wajar Dengan Pengecualian (WDP)
+- Tidak Wajar (TW)
+- Tidak Menyatakan Pendapat (TMP)
+E: Opini WTP menyatakan laporan keuangan disajikan wajar dalam semua hal yang material.
+## Tindak lanjut temuan | sulit
+Q: Pejabat wajib menindaklanjuti rekomendasi hasil pemeriksaan BPK dan memberikan jawaban atau penjelasan paling lambat ………
++ 60 hari setelah laporan hasil pemeriksaan diterima
+- 14 hari setelah pemeriksaan dimulai
+- 6 bulan setelah tahun anggaran berakhir
+- 1 tahun setelah laporan diterima
+E: UU 15/2004 Pasal 20 menetapkan batas 60 hari untuk menindaklanjuti rekomendasi BPK.
+## SPIP | sulit
+Q: Satker menemukan risiko keterlambatan penyerapan anggaran karena proses pengadaan sering terlambat. Langkah pengendalian yang paling tepat adalah ………
++ menyusun rencana penarikan dana dan jadwal pengadaan sejak awal tahun serta memantaunya secara berkala
+- menunda seluruh pengadaan ke akhir tahun
+- memindahkan seluruh anggaran ke belanja pegawai
+- mengabaikan risiko karena sudah biasa terjadi
+E: Perencanaan kas dan pemantauan berkala adalah respons risiko yang tepat atas keterlambatan penyerapan.
+## Tindak lanjut temuan | sedang
+Q: Kerugian negara akibat kelalaian bendahara yang telah dibuktikan diselesaikan melalui mekanisme ………
++ tuntutan perbendaharaan dan pengembalian kerugian negara
+- pemberian penghargaan
+- revisi DIPA
+- penghapusan utang
+E: Kerugian negara oleh bendahara diselesaikan melalui tuntutan perbendaharaan sesuai ketentuan.
+## SPIP | sedang
+Q: Aparat Pengawasan Intern Pemerintah (APIP) di lingkungan kementerian adalah ………
++ Inspektorat Jenderal
+- Badan Pemeriksa Keuangan
+- Direktorat Jenderal Perbendaharaan
+- Biro Keuangan
+E: Inspektorat Jenderal adalah APIP di kementerian; BPK adalah pemeriksa eksternal.

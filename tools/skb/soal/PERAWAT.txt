@@ -1,0 +1,678 @@
+#Konsep & Proses Keperawatan
+## Pengkajian & diagnosis (SDKI) | mudah
+Q: Urutan tahapan proses keperawatan yang benar adalah ………
++ pengkajian, diagnosis, perencanaan, implementasi, evaluasi
+- diagnosis, pengkajian, implementasi, perencanaan, evaluasi
+- perencanaan, pengkajian, diagnosis, evaluasi, implementasi
+- pengkajian, perencanaan, diagnosis, evaluasi, implementasi
+E: Proses keperawatan dimulai dari pengkajian dan diakhiri evaluasi.
+## Pengkajian & diagnosis (SDKI) | sedang
+Q: Standar diagnosis keperawatan yang digunakan secara nasional di Indonesia dan diterbitkan PPNI adalah ………
++ SDKI
+- NANDA-I versi asli
+- ICD-10
+- DSM-5
+E: PPNI menerbitkan SDKI (diagnosis), SLKI (luaran), dan SIKI (intervensi).
+## Pengkajian & diagnosis (SDKI) | sedang
+Q: Data "pasien mengatakan nyeri pada luka operasi dengan skala 6" termasuk data ………
++ subjektif
+- objektif
+- sekunder dari keluarga
+- penunjang laboratorium
+E: Data subjektif berasal dari pernyataan pasien.
+## Pengkajian & diagnosis (SDKI) | sedang
+Q: Hasil pengukuran tekanan darah 150/95 mmHg dan frekuensi napas 24 kali/menit termasuk data ………
++ objektif
+- subjektif
+- riwayat keluarga
+- psikososial
+E: Data objektif diperoleh dari observasi dan pengukuran.
+## Pengkajian & diagnosis (SDKI) | sulit
+Q: Rumusan diagnosis keperawatan aktual menurut format PES terdiri atas ………
++ masalah, penyebab, dan tanda/gejala
+- pengkajian, evaluasi, dan sasaran
+- penyakit medis, obat, dan dosis
+- prioritas, edukasi, dan sumber daya
+E: Diagnosis aktual disusun dengan Problem, Etiology, dan Sign/Symptom.
+## Luaran (SLKI) & intervensi (SIKI) | sedang
+Q: Kriteria hasil keperawatan yang baik harus bersifat ………
++ spesifik, dapat diukur, dapat dicapai, realistis, dan memiliki batas waktu
+- umum agar mudah tercapai
+- berdasarkan diagnosis medis saja
+- tanpa batas waktu
+E: Kriteria hasil disusun SMART agar dapat dievaluasi.
+## Luaran (SLKI) & intervensi (SIKI) | sedang
+Q: Intervensi keperawatan dalam SIKI terdiri atas tindakan ………
++ observasi, terapeutik, edukasi, dan kolaborasi
+- diagnosis, terapi, rehabilitasi, dan rujukan
+- pemeriksaan, operasi, dan resep
+- pengkajian, evaluasi, dan dokumentasi
+E: Setiap intervensi SIKI memuat tindakan observasi, terapeutik, edukasi, dan kolaborasi.
+## Dokumentasi asuhan | sedang
+Q: Format evaluasi keperawatan yang terdiri atas data subjektif, data objektif, analisis, dan perencanaan disebut ………
++ SOAP
+- SBAR
+- PES
+- ADPIE
+E: SOAP digunakan dalam catatan perkembangan pasien.
+## Dokumentasi asuhan | sedang
+Q: Teknik komunikasi terstruktur saat serah terima atau melapor kondisi pasien kepada dokter yang terdiri atas Situation, Background, Assessment, Recommendation disebut ………
++ SBAR
+- SOAP
+- TBAK
+- PQRST
+E: SBAR meningkatkan efektivitas komunikasi antarpetugas kesehatan.
+## Kebutuhan dasar manusia | mudah
+Q: Menurut hierarki Maslow, kebutuhan yang harus dipenuhi paling awal adalah kebutuhan ………
++ fisiologis
+- rasa aman
+- harga diri
+- aktualisasi diri
+E: Kebutuhan fisiologis seperti oksigen, cairan, dan nutrisi berada di dasar hierarki.
+## Kebutuhan dasar manusia | sulit
+Q: Pasien mengalami sesak napas, nyeri sedang, dan cemas menjelang operasi. Masalah keperawatan yang menjadi prioritas utama adalah ………
++ pola napas tidak efektif
+- ansietas
+- nyeri akut
+- defisit pengetahuan
+E: Gangguan jalan napas dan pernapasan menjadi prioritas karena mengancam nyawa.
+## Kebutuhan dasar manusia | sedang
+Q: Posisi yang paling tepat untuk pasien sesak napas yang sadar adalah ………
++ semi Fowler atau high Fowler
+- trendelenburg
+- prone
+- litotomi
+E: Posisi duduk setengah atau tegak membantu ekspansi paru.
+## Pengkajian & diagnosis (SDKI) | sedang
+Q: Metode pengkajian nyeri PQRST menilai ………
++ pemicu, kualitas, lokasi/penjalaran, skala, dan waktu nyeri
+- tekanan darah, nadi, napas, suhu, saturasi
+- riwayat penyakit keluarga
+- pola tidur dan istirahat
+E: PQRST: Provocative, Quality, Region/Radiation, Severity/Scale, Time.
+## Luaran (SLKI) & intervensi (SIKI) | sedang
+Q: Pada pasien dengan nyeri akut pascaoperasi, tindakan terapeutik nonfarmakologis yang tepat adalah ………
++ mengajarkan teknik relaksasi napas dalam dan distraksi
+- memberikan analgesik tanpa resep
+- membatasi seluruh aktivitas pasien selama seminggu
+- menyarankan pasien menahan nyeri
+E: Relaksasi dan distraksi adalah intervensi nonfarmakologis untuk mengurangi nyeri.
+## Dokumentasi asuhan | sedang
+Q: Prinsip dokumentasi keperawatan yang benar adalah ………
++ ditulis segera setelah tindakan, jelas, objektif, dan dibubuhi nama serta paraf perawat
+- ditulis di akhir sif berdasarkan ingatan
+- boleh dihapus dengan cairan koreksi bila salah
+- diisi oleh rekan yang tidak melakukan tindakan
+E: Dokumentasi harus akurat, tepat waktu, dan dapat dipertanggungjawabkan.
+#Keperawatan Medikal Bedah
+## Sistem kardiovaskular & respirasi | sedang
+Q: Tekanan darah yang dikategorikan sebagai hipertensi pada orang dewasa adalah ………
++ sistolik ≥ 140 mmHg dan/atau diastolik ≥ 90 mmHg
+- sistolik ≥ 120 mmHg dan diastolik ≥ 70 mmHg
+- sistolik ≥ 110 mmHg saja
+- diastolik ≥ 60 mmHg
+E: Hipertensi umumnya didefinisikan bila tekanan darah ≥ 140/90 mmHg.
+## Sistem kardiovaskular & respirasi | sedang
+Q: Keluhan khas pasien infark miokard akut adalah ………
++ nyeri dada seperti ditekan yang menjalar ke lengan kiri, lebih dari 20 menit, disertai keringat dingin
+- nyeri dada tajam saat ditekan dinding dada
+- nyeri perut kanan bawah
+- sakit kepala berdenyut sebelah
+E: Nyeri dada tipikal iskemia berlangsung lama, menjalar, dan disertai gejala otonom.
+## Sistem kardiovaskular & respirasi | sedang
+Q: Nilai saturasi oksigen normal pada orang dewasa sehat adalah ………
++ 95–100%
+- 85–90%
+- 75–85%
+- 60–70%
+E: SpO₂ normal umumnya 95–100%.
+## Sistem kardiovaskular & respirasi | sulit
+Q: Pasien PPOK dengan retensi CO₂ mendapat terapi oksigen. Hal yang perlu diperhatikan perawat adalah ………
++ memberikan oksigen konsentrasi rendah sesuai instruksi dan memantau tingkat kesadaran serta pernapasan
+- memberikan oksigen 15 liter/menit tanpa pemantauan
+- menghentikan oksigen bila pasien tampak tenang
+- membaringkan pasien datar
+E: Pada PPOK, oksigen diberikan terkontrol untuk mencegah depresi napas akibat retensi CO₂.
+## Sistem kardiovaskular & respirasi | sedang
+Q: Tindakan untuk membantu mengeluarkan sekret pada pasien dengan batuk tidak efektif adalah ………
++ fisioterapi dada, batuk efektif, dan pemberian cairan cukup
+- membatasi minum
+- posisi telentang datar terus-menerus
+- melarang pasien batuk
+E: Fisioterapi dada dan batuk efektif membantu mobilisasi sekret.
+## Sistem endokrin & perkemihan | sedang
+Q: Tanda dan gejala hipoglikemia pada pasien diabetes adalah ………
++ gemetar, keringat dingin, berdebar, dan bingung
+- poliuria, polidipsia, dan kulit kering
+- napas berbau aseton dan dalam
+- demam tinggi dan kaku kuduk
+E: Hipoglikemia memicu respons adrenergik dan gangguan fungsi otak.
+## Sistem endokrin & perkemihan | sedang
+Q: Tindakan pertama perawat pada pasien hipoglikemia yang masih sadar dan dapat menelan adalah ………
++ memberikan karbohidrat sederhana per oral, misalnya air gula atau jus, lalu memeriksa ulang gula darah
+- memberikan insulin tambahan
+- membiarkan pasien tidur
+- menunda makan pasien
+E: Pasien sadar diberi glukosa oral 15–20 gram lalu dievaluasi ulang.
+## Sistem endokrin & perkemihan | sulit
+Q: Edukasi perawatan kaki bagi pasien diabetes melitus yang benar adalah ………
++ memeriksa kaki setiap hari, menjaga kebersihan, dan memakai alas kaki yang sesuai
+- berjalan tanpa alas kaki agar sirkulasi lancar
+- merendam kaki dengan air panas setiap malam
+- memotong kuku hingga ke pangkal
+E: Neuropati diabetik membuat luka sering tidak dirasakan sehingga perawatan kaki harian penting.
+## Sistem endokrin & perkemihan | sedang
+Q: Prinsip pemasangan kateter urine untuk mencegah infeksi saluran kemih adalah ………
++ teknik aseptik, sistem drainase tertutup, dan kantong urine di bawah ketinggian kandung kemih
+- kantong urine diletakkan di atas perut pasien
+- membuka sambungan kateter setiap jam
+- kateter tidak perlu diganti selama berbulan-bulan tanpa evaluasi
+E: Teknik aseptik dan drainase tertutup mencegah infeksi terkait kateter.
+## Perawatan luka & perioperatif | sedang
+Q: Tujuan mobilisasi dini pada pasien pascaoperasi adalah ………
++ mencegah komplikasi seperti trombosis vena, pneumonia, dan ileus
+- mempercepat pemberian anestesi
+- menambah rasa nyeri
+- mengurangi kebutuhan nutrisi
+E: Mobilisasi dini memperbaiki sirkulasi, ventilasi, dan peristaltik usus.
+## Perawatan luka & perioperatif | sedang
+Q: Tanda infeksi pada luka operasi adalah ………
++ kemerahan, bengkak, panas, nyeri, dan keluar pus
+- luka kering dan tepi luka menyatu
+- jaringan granulasi merah segar
+- gatal ringan tanpa kemerahan
+E: Tanda radang dan pus menunjukkan infeksi luka.
+## Perawatan luka & perioperatif | sedang
+Q: Puasa sebelum operasi elektif dengan anestesi umum bertujuan untuk ………
++ mencegah aspirasi isi lambung
+- menurunkan berat badan
+- mempercepat penyembuhan luka
+- menghemat biaya perawatan
+E: Lambung kosong mengurangi risiko muntah dan aspirasi saat anestesi.
+## Perawatan luka & perioperatif | sulit
+Q: Dengan aturan rule of nines, pasien dewasa dengan luka bakar pada seluruh lengan kanan dan seluruh tungkai kanan memiliki luas luka bakar ………
++ 27%
+- 18%
+- 36%
+- 45%
+E: Satu lengan 9% dan satu tungkai 18%, sehingga totalnya 27%.
+## Pemberian obat & cairan | sedang
+Q: Prinsip "6 benar" pemberian obat meliputi benar pasien, obat, dosis, waktu, rute, dan ………
++ dokumentasi
+- harga
+- merek
+- warna kemasan
+E: Prinsip 6 benar mencakup dokumentasi sebagai bukti pemberian obat.
+## Pemberian obat & cairan | sedang
+Q: Penyuntikan obat intramuskular pada orang dewasa yang dianjurkan karena jauh dari saraf besar dan pembuluh darah adalah area ………
++ ventrogluteal
+- dorsogluteal pada kuadran bawah dalam
+- lipat siku
+- punggung tangan
+E: Area ventrogluteal aman untuk injeksi IM pada orang dewasa.
+## Pemberian obat & cairan | sulit
+Q: Tanda flebitis pada lokasi pemasangan infus adalah ………
++ kemerahan, nyeri, hangat, dan pengerasan sepanjang vena
+- tetesan infus lancar tanpa keluhan
+- kulit pucat dan dingin tanpa nyeri
+- urine output meningkat
+E: Flebitis adalah peradangan vena; bila muncul, infus dilepas dan dipindahkan lokasinya.
+## Pemberian obat & cairan | sedang
+Q: Obat dengan kewaspadaan tinggi (high alert), misalnya insulin dan kalium klorida pekat, harus ………
++ disimpan terpisah, diberi label khusus, dan diverifikasi ganda sebelum diberikan
+- disimpan bersama obat lain agar mudah diambil
+- diberikan tanpa pengecekan ulang
+- dicampur tanpa pengenceran
+E: Pengelolaan obat high alert merupakan bagian dari sasaran keselamatan pasien.
+## Sistem kardiovaskular & respirasi | sedang
+Q: Pasien gagal jantung disarankan membatasi asupan ………
++ garam dan cairan sesuai anjuran
+- protein sepenuhnya
+- seluruh jenis buah
+- oksigen
+E: Pembatasan natrium dan cairan mengurangi kongesti dan beban jantung.
+## Sistem endokrin & perkemihan | sedang
+Q: Tanda khas ketoasidosis diabetik adalah ………
++ napas cepat dan dalam (Kussmaul) berbau aseton disertai dehidrasi
+- gemetar dan keringat dingin akibat gula darah rendah
+- bradikardia dan hipertensi berat
+- ruam kulit kemerahan
+E: KAD ditandai hiperglikemia, ketosis, asidosis dengan napas Kussmaul dan dehidrasi.
+## Sistem kardiovaskular & respirasi | sedang
+Q: Edukasi utama bagi pasien hipertensi untuk mengendalikan tekanan darah adalah ………
++ minum obat teratur, diet rendah garam, aktivitas fisik, dan berhenti merokok
+- menghentikan obat bila sudah merasa sehat
+- memperbanyak makanan asin
+- beristirahat total tanpa aktivitas
+E: Pengendalian hipertensi memerlukan kepatuhan obat dan modifikasi gaya hidup.
+## Perawatan luka & perioperatif | sulit
+Q: Prinsip perawatan luka kronis yang mendukung penyembuhan menurut konsep moist wound healing adalah ………
++ menjaga lingkungan luka tetap lembap, bersih, dan terlindung dari infeksi
+- membiarkan luka kering dan terbuka di udara
+- membersihkan luka dengan cairan antiseptik keras setiap jam
+- menutup luka rapat tanpa pernah mengganti balutan
+E: Lingkungan lembap mendukung migrasi sel dan granulasi jaringan.
+#Keperawatan Maternitas & Anak
+## Kehamilan, persalinan, nifas | sedang
+Q: Hari pertama haid terakhir (HPHT) seorang ibu adalah 10 Februari 2026. Dengan rumus Naegele, taksiran persalinannya adalah ………
++ 17 November 2026
+- 10 November 2026
+- 17 Oktober 2026
+- 3 November 2026
+E: Rumus Naegele: tanggal + 7, bulan − 3, tahun + 1. Dari 10 Februari 2026 diperoleh 17 November 2026.
+## Kehamilan, persalinan, nifas | sedang
+Q: Tanda pasti kehamilan adalah ………
++ terdengar denyut jantung janin dan gerakan janin teraba oleh pemeriksa
+- terlambat haid dan mual muntah
+- pembesaran perut ibu
+- hasil tes urine positif saja
+E: Tanda pasti kehamilan berasal dari keberadaan janin yang dapat diperiksa.
+## Kehamilan, persalinan, nifas | sedang
+Q: Kala II persalinan dimulai sejak ………
++ pembukaan serviks lengkap sampai bayi lahir
+- kontraksi teratur pertama sampai pembukaan lengkap
+- bayi lahir sampai plasenta lahir
+- plasenta lahir sampai 2 jam setelahnya
+E: Kala II berlangsung dari pembukaan lengkap (10 cm) hingga bayi lahir.
+## Kehamilan, persalinan, nifas | sulit
+Q: Ibu nifas hari pertama mengalami perdarahan banyak dan uterus teraba lembek. Tindakan awal perawat yang paling tepat adalah ………
++ melakukan masase fundus uteri dan segera melapor untuk penanganan atonia uteri
+- menyarankan ibu tidur dan istirahat
+- memberikan minum hangat lalu menunggu
+- membatasi pemantauan agar ibu tenang
+E: Uterus lembek dengan perdarahan menunjukkan atonia; masase fundus merangsang kontraksi sambil mencari bantuan.
+## Kehamilan, persalinan, nifas | sedang
+Q: Lokia yang berwarna merah segar dan keluar pada 1–3 hari pertama masa nifas disebut lokia ………
++ rubra
+- sanguinolenta
+- serosa
+- alba
+E: Lokia rubra muncul pada hari-hari pertama nifas.
+## Bayi baru lahir | sedang
+Q: Inisiasi Menyusu Dini (IMD) dianjurkan dilakukan segera setelah lahir selama paling sedikit ………
++ 1 jam dengan kontak kulit ke kulit
+- 5 menit
+- 15 menit
+- 6 jam
+E: IMD dilakukan minimal satu jam melalui kontak kulit ibu dan bayi.
+## Bayi baru lahir | sedang
+Q: Komponen penilaian skor APGAR pada bayi baru lahir adalah ………
++ warna kulit, frekuensi jantung, refleks, tonus otot, dan usaha napas
+- berat badan, panjang badan, lingkar kepala, suhu, dan saturasi
+- tekanan darah, nadi, napas, suhu, dan nyeri
+- refleks hisap, menelan, rooting, moro, dan babinski
+E: APGAR menilai appearance, pulse, grimace, activity, dan respiration.
+## Bayi baru lahir | sedang
+Q: Pemberian injeksi vitamin K1 pada bayi baru lahir bertujuan untuk ………
++ mencegah perdarahan akibat defisiensi vitamin K
+- mencegah hepatitis B
+- meningkatkan berat badan
+- mencegah infeksi mata
+E: Vitamin K1 mencegah perdarahan pada bayi baru lahir.
+## Tumbuh kembang & imunisasi | sedang
+Q: Imunisasi hepatitis B dosis pertama (HB-0) diberikan pada bayi baru lahir paling lambat ………
++ 24 jam setelah lahir
+- 1 minggu setelah lahir
+- usia 1 bulan
+- usia 9 bulan
+E: HB-0 diberikan sedini mungkin, kurang dari 24 jam setelah lahir.
+## Tumbuh kembang & imunisasi | mudah
+Q: ASI eksklusif berarti bayi hanya diberi ASI tanpa makanan atau minuman lain selama ………
++ 6 bulan pertama
+- 3 bulan pertama
+- 12 bulan pertama
+- 2 tahun pertama
+E: ASI eksklusif dianjurkan selama 6 bulan pertama kehidupan.
+## Tumbuh kembang & imunisasi | sulit
+Q: Seorang ibu khawatir anaknya demam ringan setelah imunisasi DPT. Edukasi perawat yang paling tepat adalah ………
++ demam ringan merupakan reaksi yang umum; berikan ASI/cairan cukup, kompres hangat, dan segera ke fasilitas kesehatan bila demam tinggi atau kejang
+- hentikan seluruh imunisasi berikutnya
+- berikan antibiotik yang tersisa di rumah
+- mandikan anak dengan air es
+E: KIPI ringan umumnya sembuh sendiri; orang tua perlu tahu tanda bahaya yang memerlukan pertolongan.
+## MTBS | sedang
+Q: Pendekatan terpadu untuk menangani balita sakit di fasilitas kesehatan dasar dikenal dengan ………
++ Manajemen Terpadu Balita Sakit (MTBS)
+- Kartu Menuju Sehat saja
+- Program Indonesia Sehat
+- Pemantauan Wilayah Setempat
+E: MTBS mengklasifikasikan dan menangani penyakit balita secara terpadu.
+## MTBS | sedang
+Q: Penanganan awal yang dianjurkan untuk balita diare dengan dehidrasi ringan–sedang adalah ………
++ pemberian oralit, zinc selama 10 hari, dan melanjutkan ASI/makan
+- menghentikan semua asupan cairan
+- memberikan obat antidiare tanpa indikasi
+- puasa selama dua hari
+E: Tata laksana diare anak meliputi oralit, zinc, ASI/makan, dan edukasi tanda bahaya.
+## Tumbuh kembang & imunisasi | sedang
+Q: Alat yang digunakan untuk memantau pertumbuhan berat badan balita secara berkala di posyandu adalah ………
++ Kartu Menuju Sehat (KMS) atau grafik pertumbuhan di Buku KIA
+- termometer
+- tensimeter
+- buku register imunisasi saja
+E: KMS/Buku KIA digunakan untuk memantau pertumbuhan balita.
+## Kehamilan, persalinan, nifas | sedang
+Q: Tanda bahaya kehamilan yang mengharuskan ibu segera ke fasilitas kesehatan adalah ………
++ perdarahan dari jalan lahir, sakit kepala hebat, pandangan kabur, dan bengkak di wajah
+- mual ringan di pagi hari
+- sering buang air kecil pada trimester pertama
+- payudara terasa kencang
+E: Perdarahan dan gejala preeklamsia merupakan tanda bahaya kehamilan.
+#Keperawatan Gawat Darurat & Kritis
+## Triase | sedang
+Q: Dalam triase bencana metode START, korban yang masih dapat berjalan sendiri diberi label ………
++ hijau
+- merah
+- kuning
+- hitam
+E: Korban yang dapat berjalan dikategorikan hijau (minor).
+## Triase | sedang
+Q: Dalam triase START, korban dengan frekuensi napas lebih dari 30 kali per menit diberi label ………
++ merah
+- hijau
+- kuning
+- hitam
+E: Napas > 30 kali/menit menunjukkan kondisi gawat yang memerlukan penanganan segera.
+## Triase | sulit
+Q: Di IGD datang bersamaan: pasien A patah tulang tertutup dengan tanda vital stabil, pasien B sesak berat dengan sianosis, pasien C luka lecet ringan. Urutan prioritas penanganan adalah ………
++ B, A, C
+- A, B, C
+- C, A, B
+- A, C, B
+E: Gangguan napas (B) paling mengancam nyawa, disusul cedera tulang (A), lalu luka ringan (C).
+## Bantuan hidup dasar | sedang
+Q: Kecepatan kompresi dada pada RJP dewasa yang dianjurkan adalah ………
++ 100–120 kali per menit
+- 60–80 kali per menit
+- 80–100 kali per menit
+- 140–160 kali per menit
+E: Pedoman RJP menganjurkan kompresi 100–120 kali per menit.
+## Bantuan hidup dasar | sedang
+Q: Kedalaman kompresi dada pada RJP dewasa yang dianjurkan adalah ………
++ sekitar 5–6 cm
+- 1–2 cm
+- 3 cm
+- lebih dari 8 cm
+E: Kompresi dewasa dilakukan sedalam sekitar 5–6 cm dengan recoil penuh.
+## Bantuan hidup dasar | sedang
+Q: Rasio kompresi dan ventilasi RJP pada dewasa oleh satu atau dua penolong adalah ………
++ 30 : 2
+- 15 : 1
+- 5 : 1
+- 15 : 2
+E: Rasio 30:2 digunakan pada RJP dewasa.
+## Bantuan hidup dasar | sulit
+Q: Anda menemukan pria dewasa tergeletak tidak sadar di koridor rumah sakit. Setelah memastikan lingkungan aman, langkah berikutnya adalah ………
++ memeriksa respons, memanggil bantuan/tim kode biru, lalu memeriksa napas dan nadi
+- langsung memberikan napas buatan 10 kali
+- memindahkan pasien ke ruangan tanpa pemeriksaan
+- memberikan minum agar pasien sadar
+E: Urutan BHD: aman, cek respons, panggil bantuan, cek napas/nadi, lalu kompresi bila tidak ada nadi.
+## Syok & perdarahan | sedang
+Q: Tanda klinis syok hipovolemik adalah ………
++ nadi cepat dan lemah, akral dingin, tekanan darah turun, dan produksi urine menurun
+- nadi lambat, kulit hangat, dan urine meningkat
+- tekanan darah naik dan wajah kemerahan
+- demam tinggi dengan kulit kering hangat
+E: Kehilangan volume menyebabkan kompensasi takikardia, vasokonstriksi, dan penurunan perfusi ginjal.
+## Syok & perdarahan | sedang
+Q: Tindakan pertama untuk menghentikan perdarahan eksternal pada luka di lengan adalah ………
++ menekan langsung luka dengan kasa bersih
+- memasang torniket di leher
+- menyiram luka dengan air panas
+- membiarkan darah keluar agar kotoran terbuang
+E: Penekanan langsung adalah langkah pertama menghentikan perdarahan eksternal.
+## Penanganan trauma | sedang
+Q: Nilai Glasgow Coma Scale pasien yang membuka mata spontan, orientasi baik, dan mengikuti perintah adalah ………
++ 15
+- 13
+- 12
+- 8
+E: E4 + V5 + M6 = 15.
+## Penanganan trauma | sedang
+Q: Pada korban kecelakaan yang dicurigai cedera tulang leher, teknik membuka jalan napas yang tepat adalah ………
++ jaw thrust tanpa menggerakkan leher
+- head tilt–chin lift dengan menengadahkan kepala maksimal
+- memiringkan kepala ke samping dengan kuat
+- menekan perut korban
+E: Jaw thrust membuka jalan napas tanpa ekstensi leher.
+## Penanganan trauma | sulit
+Q: Pasien cedera kepala mengalami penurunan GCS dari 14 menjadi 10 dalam satu jam disertai pupil anisokor. Kondisi ini menunjukkan ………
++ kemungkinan peningkatan tekanan intrakranial yang memerlukan penanganan segera
+- perbaikan kondisi neurologis
+- efek samping obat analgesik yang wajar
+- kondisi stabil yang cukup diobservasi tiap 8 jam
+E: Penurunan GCS dan pupil tidak sama besar merupakan tanda bahaya peningkatan TIK.
+## Triase | sedang
+Q: Sistem triase berbasis lima tingkat yang banyak dipakai di instalasi gawat darurat rumah sakit, misalnya Emergency Severity Index, bertujuan ………
++ menentukan urutan penanganan berdasarkan tingkat kegawatan dan kebutuhan sumber daya
+- menentukan biaya perawatan pasien
+- memilih dokter berdasarkan permintaan pasien
+- mengurutkan pasien berdasarkan waktu kedatangan saja
+E: Triase memprioritaskan pasien menurut kegawatan, bukan urutan kedatangan.
+## Syok & perdarahan | sedang
+Q: Posisi korban syok yang sadar dan tidak ada cedera tulang belakang atau tungkai adalah ………
++ berbaring telentang dengan tungkai sedikit ditinggikan
+- duduk tegak dengan kepala menunduk
+- tengkurap
+- berdiri dan berjalan
+E: Meninggikan tungkai dapat membantu aliran balik vena pada syok tanpa kontraindikasi.
+## Bantuan hidup dasar | sedang
+Q: Penanganan tersedak benda asing pada orang dewasa sadar yang tidak dapat batuk atau berbicara adalah ………
++ hentakan perut (manuver Heimlich)
+- memberi minum air banyak
+- menepuk punggung sambil berbaring telentang
+- membiarkan sampai benda keluar sendiri
+E: Obstruksi total pada dewasa sadar ditangani dengan abdominal thrust.
+#Keperawatan Jiwa & Komunitas
+## Komunikasi terapeutik | sedang
+Q: Tahapan komunikasi terapeutik yang benar adalah ………
++ prainteraksi, orientasi, kerja, terminasi
+- orientasi, prainteraksi, terminasi, kerja
+- kerja, orientasi, prainteraksi, terminasi
+- terminasi, kerja, orientasi, prainteraksi
+E: Komunikasi terapeutik berlangsung dalam empat fase tersebut.
+## Gangguan jiwa | sedang
+Q: Pasien mendengar suara-suara yang tidak didengar orang lain. Masalah keperawatan yang paling tepat adalah ………
++ gangguan persepsi sensori: halusinasi pendengaran
+- waham kebesaran
+- isolasi sosial
+- harga diri rendah
+E: Persepsi tanpa stimulus nyata disebut halusinasi.
+## Gangguan jiwa | sedang
+Q: Sikap perawat yang tepat ketika pasien menyampaikan keyakinan wahamnya adalah ………
++ tidak membantah atau mendukung waham, dan mengalihkan pada realitas serta kebutuhan pasien
+- membantah keras agar pasien sadar
+- menyetujui waham agar pasien senang
+- menertawakan pernyataan pasien
+E: Perawat tidak berdebat tentang waham, tetapi membina hubungan dan orientasi realitas.
+## Gangguan jiwa | sulit
+Q: Pasien depresi mengatakan "Lebih baik saya tidak ada saja". Tindakan perawat yang paling prioritas adalah ………
++ mengkaji risiko bunuh diri dan memastikan keamanan pasien dengan pengawasan ketat
+- membiarkan pasien sendirian agar tenang
+- mengalihkan pembicaraan ke topik lain
+- memberi tahu pasien untuk berpikir positif saja
+E: Pernyataan tersebut merupakan isyarat bunuh diri sehingga keselamatan pasien menjadi prioritas.
+## Gangguan jiwa | sedang
+Q: Strategi pelaksanaan pertama untuk pasien halusinasi adalah mengajarkan cara mengontrol halusinasi dengan ………
++ menghardik halusinasi
+- tidur sepanjang hari
+- menyendiri di kamar
+- menghentikan obat
+E: SP 1 halusinasi mengajarkan teknik menghardik, dilanjutkan obat, bercakap-cakap, dan aktivitas terjadwal.
+## Keperawatan keluarga | sedang
+Q: Tugas kesehatan keluarga menurut Friedman antara lain ………
++ mengenal masalah kesehatan, mengambil keputusan, merawat anggota keluarga, memodifikasi lingkungan, dan memanfaatkan fasilitas kesehatan
+- membiayai seluruh perawatan rumah sakit
+- menggantikan peran tenaga kesehatan
+- melarang anggota keluarga berobat
+E: Lima tugas kesehatan keluarga menjadi dasar pengkajian keperawatan keluarga.
+## Promosi kesehatan | sedang
+Q: Imunisasi dan penyuluhan gizi termasuk tingkat pencegahan ………
++ primer
+- sekunder
+- tersier
+- rehabilitatif
+E: Pencegahan primer dilakukan sebelum penyakit terjadi.
+## Promosi kesehatan | sedang
+Q: Skrining tekanan darah dan gula darah di posbindu termasuk tingkat pencegahan ………
++ sekunder
+- primer
+- tersier
+- promotif murni
+E: Pencegahan sekunder berupa deteksi dini dan pengobatan segera.
+## Promosi kesehatan | sedang
+Q: Program rehabilitasi pasien pascastroke agar dapat kembali beraktivitas termasuk tingkat pencegahan ………
++ tersier
+- primer
+- sekunder
+- promotif
+E: Pencegahan tersier mencegah kecacatan lebih lanjut dan memulihkan fungsi.
+## Keperawatan gerontik | sedang
+Q: Upaya pencegahan jatuh pada lansia di rumah antara lain ………
++ penerangan cukup, lantai tidak licin, pegangan di kamar mandi, dan alas kaki antiselip
+- lantai dipel basah setiap saat
+- penggunaan karpet yang mudah tergelincir
+- mengurangi penerangan malam hari
+E: Modifikasi lingkungan mengurangi risiko jatuh pada lansia.
+## Keperawatan gerontik | sulit
+Q: Lansia yang tinggal sendiri menunjukkan penurunan berat badan, kebersihan diri buruk, dan menarik diri. Pendekatan keperawatan komunitas yang paling tepat adalah ………
++ kunjungan rumah untuk pengkajian menyeluruh dan melibatkan keluarga, kader, serta layanan sosial
+- menunggu lansia datang ke puskesmas
+- langsung merujuk ke rumah sakit jiwa
+- memberikan vitamin tanpa pengkajian
+E: Masalah lansia bersifat multidimensi sehingga perlu pengkajian di rumah dan dukungan lintas sektor.
+## Komunikasi terapeutik | sedang
+Q: Teknik komunikasi terapeutik dengan mengulang kembali pokok pikiran pasien menggunakan kata-kata perawat disebut ………
++ restating/klarifikasi
+- memberi nasihat
+- menyangkal
+- mengalihkan topik
+E: Restating menunjukkan perawat mendengarkan dan memastikan pemahaman.
+## Promosi kesehatan | sedang
+Q: Indikator Perilaku Hidup Bersih dan Sehat (PHBS) di rumah tangga antara lain ………
++ mencuci tangan dengan sabun, menggunakan jamban sehat, dan tidak merokok di dalam rumah
+- memiliki televisi dan kulkas
+- tinggal di perkotaan
+- memiliki kendaraan pribadi
+E: PHBS rumah tangga mencakup perilaku kebersihan dan kesehatan sehari-hari.
+## Keperawatan keluarga | sedang
+Q: Tahap perkembangan keluarga dengan anak pertama usia 0–30 bulan disebut keluarga ………
++ dengan kelahiran anak pertama (childbearing)
+- dengan anak remaja
+- dengan anak dewasa (pelepasan)
+- usia lanjut
+E: Tahap childbearing dimulai dari kelahiran anak pertama hingga usia sekitar 30 bulan.
+## Gangguan jiwa | sedang
+Q: Pasien yang menghindari interaksi, lebih banyak diam, dan merasa tidak nyaman bersama orang lain mengalami masalah keperawatan ………
++ isolasi sosial
+- halusinasi
+- perilaku kekerasan
+- waham
+E: Isolasi sosial ditandai menarik diri dari interaksi.
+#Etika, Keselamatan Pasien & Regulasi
+## Prinsip etik keperawatan | sedang
+Q: Prinsip etik yang menghormati hak pasien untuk menentukan pilihan tindakan bagi dirinya sendiri adalah ………
++ autonomy
+- beneficence
+- justice
+- fidelity
+E: Autonomy menghormati hak pasien mengambil keputusan.
+## Prinsip etik keperawatan | sedang
+Q: Prinsip etik yang mewajibkan perawat tidak menimbulkan bahaya atau cedera pada pasien adalah ………
++ nonmaleficence
+- beneficence
+- veracity
+- confidentiality
+E: Nonmaleficence berarti tidak merugikan atau mencederai pasien.
+## Prinsip etik keperawatan | sedang
+Q: Perawat memberikan pelayanan yang sama kepada semua pasien tanpa membedakan status sosial. Hal ini sesuai prinsip ………
++ justice
+- autonomy
+- fidelity
+- veracity
+E: Justice menuntut keadilan dalam pelayanan.
+## Prinsip etik keperawatan | sulit
+Q: Keluarga meminta perawat tidak memberi tahu pasien dewasa yang sadar penuh tentang diagnosisnya. Sikap perawat yang paling sesuai prinsip etik adalah ………
++ berdiskusi dengan tim dan keluarga, karena pasien berhak atas informasi kesehatannya sendiri
+- menuruti keluarga sepenuhnya tanpa diskusi
+- memberi tahu diagnosis kepada pengunjung lain
+- berbohong kepada pasien bahwa ia sehat
+E: Pasien yang kompeten berhak mengetahui kondisinya (autonomy dan veracity); penyampaian dilakukan dengan bijak bersama tim.
+## Prinsip etik keperawatan | sedang
+Q: Persetujuan pasien atau keluarganya atas tindakan medis setelah mendapat penjelasan lengkap disebut ………
++ informed consent
+- rekam medis
+- surat rujukan
+- resume medis
+E: Informed consent diberikan setelah pasien memperoleh penjelasan memadai.
+## Sasaran keselamatan pasien | mudah
+Q: Sasaran keselamatan pasien pertama adalah ………
++ mengidentifikasi pasien dengan benar
+- mengurangi risiko jatuh
+- meningkatkan keamanan obat high alert
+- mengurangi risiko infeksi
+E: Identifikasi pasien dengan benar menjadi sasaran pertama keselamatan pasien.
+## Sasaran keselamatan pasien | sedang
+Q: Identifikasi pasien sebelum memberikan obat dilakukan dengan minimal ………
++ dua identitas, misalnya nama lengkap dan tanggal lahir atau nomor rekam medis
+- nomor kamar pasien
+- melihat wajah pasien saja
+- menanyakan diagnosis
+E: Identifikasi minimal dua penanda dan tidak menggunakan nomor kamar.
+## Sasaran keselamatan pasien | sedang
+Q: Perintah lisan dokter melalui telepon harus dilakukan dengan prosedur ………
++ tulis, baca kembali, dan konfirmasi (TBaK)
+- langsung dilaksanakan tanpa dicatat
+- dicatat setelah sif berakhir
+- dilaksanakan oleh rekan yang tidak menerima telepon
+E: TBaK merupakan bagian dari sasaran komunikasi efektif.
+## Pencegahan infeksi | sedang
+Q: Menurut WHO, lima momen kebersihan tangan meliputi sebelum kontak pasien, sebelum tindakan aseptik, setelah terpapar cairan tubuh, setelah kontak pasien, dan ………
++ setelah kontak dengan lingkungan sekitar pasien
+- sebelum makan siang
+- setelah mengisi rekam medis
+- sebelum pulang kerja saja
+E: Momen kelima adalah setelah menyentuh lingkungan sekitar pasien.
+## Pencegahan infeksi | sedang
+Q: Jarum suntik bekas harus dibuang ke ………
++ wadah tahan tusuk (safety box) tanpa menutup kembali jarum
+- kantong plastik hitam bersama sampah umum
+- tempat sampah infeksius biasa setelah ditutup kembali
+- wastafel
+E: Jarum tidak ditutup kembali (no recapping) dan dibuang ke safety box untuk mencegah tertusuk.
+## Pencegahan infeksi | sulit
+Q: Alat pelindung diri yang tepat saat merawat pasien dengan infeksi yang menular melalui airborne, misalnya TB paru aktif, adalah ………
++ respirator N95 di ruang isolasi bertekanan negatif atau berventilasi baik
+- masker kain biasa
+- sarung tangan saja
+- tidak memerlukan APD khusus
+E: Kewaspadaan airborne memerlukan respirator partikulat dan ruangan isolasi.
+## UU 17/2023 tentang Kesehatan | sedang
+Q: Undang-undang yang saat ini menjadi dasar pengaturan tenaga kesehatan, termasuk perawat, adalah ………
++ Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+- Undang-Undang Nomor 38 Tahun 2014 tentang Keperawatan yang masih berlaku penuh
+- Undang-Undang Nomor 36 Tahun 2009 saja
+- Undang-Undang Nomor 29 Tahun 2004 tentang Praktik Kedokteran
+E: UU 17/2023 mengatur kesehatan secara omnibus dan mencabut antara lain UU Keperawatan.
+## UU 17/2023 tentang Kesehatan | sedang
+Q: Perawat yang akan menjalankan praktik keprofesian wajib memiliki ………
++ STR dan SIP
+- SIM dan KTP
+- NPWP saja
+- sertifikat pelatihan BHD saja
+E: Praktik tenaga kesehatan mensyaratkan Surat Tanda Registrasi dan Surat Izin Praktik.
+## Sasaran keselamatan pasien | sedang
+Q: Upaya pengurangan risiko pasien jatuh di ruang rawat antara lain ………
++ pengkajian risiko jatuh, pemasangan pengaman tempat tidur, dan penanda risiko jatuh
+- membiarkan pasien berjalan sendiri pada malam hari
+- menurunkan penerangan ruangan
+- memberikan obat penenang kepada semua pasien
+E: Pengkajian risiko dan tindakan pencegahan mengurangi kejadian jatuh.
+## Prinsip etik keperawatan | sedang
+Q: Perawat menolak memberikan informasi diagnosis pasien kepada wartawan. Tindakan ini sesuai prinsip ………
++ kerahasiaan (confidentiality)
+- autonomy
+- beneficence
+- justice
+E: Informasi kesehatan pasien bersifat rahasia.

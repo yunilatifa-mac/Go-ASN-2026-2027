@@ -112,7 +112,9 @@ export function PackageForm({ pkg, cats, rules, onClose, onSaved }: {
     duration_netra_minutes: pkg?.duration_netra_minutes ?? ruleOf("SKD")?.duration_netra_minutes ?? 130,
     skb_question_count: pkg?.skb_question_count ?? 100, apply_tpk_bonus: pkg?.apply_tpk_bonus ?? false,
     shuffle_questions: pkg?.shuffle_questions ?? true, show_review: pkg?.show_review ?? true,
+    jabatan_kode: (pkg as { jabatan_kode?: string | null } | null)?.jabatan_kode ?? "",
   });
+  const { data: jabatanList } = useAsync(async () => unwrap(await supabase.from("skb_jabatan").select("kode, nama, jumlah_soal").order("urutan")) as { kode: string; nama: string; jumlah_soal: number }[], []);
   const [saving, setSaving] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setF((s) => ({ ...s, [k]: v }));
@@ -135,6 +137,7 @@ export function PackageForm({ pkg, cats, rules, onClose, onSaved }: {
     const row = {
       ...f, title: f.title.trim(), description: f.description || null, category_id: f.category_id || null,
       skb_question_count: f.exam_kind === "SKB" ? f.skb_question_count : null,
+      jabatan_kode: f.exam_kind === "SKB" && f.jabatan_kode ? f.jabatan_kode : null,
       duration_netra_minutes: f.duration_netra_minutes || null,
     };
     try {
@@ -179,6 +182,17 @@ export function PackageForm({ pkg, cats, rules, onClose, onSaved }: {
             <Select value={f.skb_question_count} onChange={(e) => set("skb_question_count", Number(e.target.value) as 80 | 100)}>
               <option value={80}>80 soal – materi dominan operasi perhitungan (maks. 400)</option>
               <option value={100}>100 soal – tidak dominan perhitungan (maks. 500)</option>
+            </Select>
+          </Field>
+        )}
+        {f.exam_kind === "SKB" && (
+          <Field label="Jabatan sasaran" hint="Paket ini ditampilkan di Peta SKB peserta yang mengincar jabatan tersebut.">
+            <Select value={f.jabatan_kode} onChange={(e) => {
+              const j = jabatanList?.find((x) => x.kode === e.target.value);
+              setF((s) => ({ ...s, jabatan_kode: e.target.value, skb_question_count: (j?.jumlah_soal as 80 | 100) ?? s.skb_question_count }));
+            }}>
+              <option value="">— Umum / tanpa jabatan —</option>
+              {(jabatanList ?? []).map((j) => <option key={j.kode} value={j.kode}>{j.nama}</option>)}
             </Select>
           </Field>
         )}

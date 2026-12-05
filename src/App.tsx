@@ -10,6 +10,7 @@ import Login from "@/pages/Login";
 const PesertaDashboard = lazy(() => import("@/pages/peserta/Dashboard"));
 const PesertaPackages = lazy(() => import("@/pages/peserta/Packages"));
 const PesertaHistory = lazy(() => import("@/pages/peserta/History"));
+const TargetSkb = lazy(() => import("@/pages/peserta/TargetSkb"));
 const Exam = lazy(() => import("@/pages/peserta/Exam"));
 const RankingPage = lazy(() => import("@/pages/shared/RankingPage"));
 const ResultPage = lazy(() => import("@/pages/shared/ResultPage"));
@@ -97,6 +98,7 @@ export default function App() {
 
         <Route element={<RequireRole roles={["peserta"]}><AppLayout /></RequireRole>}>
           <Route path="/peserta" element={page(<PesertaDashboard />)} />
+          <Route path="/peserta/target" element={page(<TargetSkb />)} />
           <Route path="/peserta/paket" element={page(<PesertaPackages />)} />
           <Route path="/peserta/riwayat" element={page(<PesertaHistory />)} />
           <Route path="/peserta/ranking" element={page(<RankingPage />)} />

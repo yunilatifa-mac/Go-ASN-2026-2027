@@ -1,0 +1,439 @@
+#Standar & Kode Etik Audit Intern
+## Jenis pengawasan intern | mudah
+Q: Menurut PP 60/2008, pengawasan intern atas penyelenggaraan tugas dan fungsi instansi pemerintah dilakukan oleh ………
++ Aparat Pengawasan Intern Pemerintah (APIP)
+- Badan Pemeriksa Keuangan
+- Dewan Perwakilan Rakyat
+- Komisi Pemberantasan Korupsi
+E: Pengawasan intern dilakukan oleh APIP, yaitu BPKP, inspektorat jenderal, dan inspektorat daerah.
+## Jenis pengawasan intern | sedang
+Q: Kegiatan pengawasan intern menurut PP 60/2008 meliputi ………
++ audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya
+- perencanaan, penganggaran, dan pelaksanaan
+- penyidikan, penuntutan, dan peradilan
+- sosialisasi, pelatihan, dan sertifikasi saja
+E: PP 60/2008 Pasal 48 menyebut audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lain.
+## Jenis pengawasan intern | sedang
+Q: Penelaahan ulang bukti suatu kegiatan untuk memastikan kegiatan telah dilaksanakan sesuai ketentuan, dengan keyakinan terbatas, disebut ………
++ reviu
+- audit
+- investigasi
+- pemantauan
+E: Reviu memberikan keyakinan terbatas, sedangkan audit memberikan keyakinan memadai.
+## Jenis pengawasan intern | sulit
+Q: Tingkat keyakinan yang diberikan auditor dalam audit atas laporan keuangan adalah ………
++ keyakinan memadai (reasonable assurance)
+- keyakinan mutlak
+- keyakinan terbatas
+- tanpa keyakinan
+E: Audit memberikan keyakinan memadai, bukan mutlak, karena keterbatasan inheren audit.
+## Standar Audit Intern Pemerintah Indonesia | sedang
+Q: Organisasi profesi yang menerbitkan Kode Etik dan Standar Audit Intern Pemerintah Indonesia adalah ………
++ Asosiasi Auditor Intern Pemerintah Indonesia (AAIPI)
+- Ikatan Akuntan Indonesia
+- Institut Akuntan Publik Indonesia
+- Badan Pemeriksa Keuangan
+E: AAIPI menerbitkan Kode Etik dan Standar Audit Intern Pemerintah Indonesia.
+## Standar Audit Intern Pemerintah Indonesia | sedang
+Q: Standar audit yang mengharuskan auditor merencanakan penugasan dengan menetapkan tujuan, ruang lingkup, metodologi, dan sumber daya termasuk standar ………
++ pelaksanaan audit intern
+- atribut
+- komunikasi hasil saja
+- kode etik
+E: Perencanaan penugasan termasuk standar pelaksanaan audit intern.
+## Standar Audit Intern Pemerintah Indonesia | sedang
+Q: Kecermatan profesional (due professional care) berarti auditor ………
++ menggunakan kehati-hatian, keahlian, dan pertimbangan sebagaimana auditor yang berhati-hati dan kompeten
+- harus menemukan semua kesalahan tanpa kecuali
+- bekerja secepat mungkin tanpa dokumentasi
+- mengikuti keinginan pihak yang diaudit
+E: Kecermatan profesional menuntut kehati-hatian yang wajar, bukan kesempurnaan mutlak.
+## Independensi & objektivitas | sedang
+Q: Seorang auditor ditugaskan mengaudit unit tempat ia bekerja sebagai bendahara satu tahun lalu. Hal ini berpotensi mengganggu ………
++ objektivitas auditor
+- kompetensi auditor
+- kerahasiaan auditor
+- akuntabilitas auditee
+E: Mengaudit kegiatan yang pernah menjadi tanggung jawabnya menimbulkan gangguan objektivitas (self-review).
+## Independensi & objektivitas | sulit
+Q: Jika auditor mengetahui adanya gangguan independensi sebelum penugasan dimulai, tindakan yang tepat adalah ………
++ mengungkapkan gangguan tersebut kepada pimpinan agar dapat diganti atau dicari solusi
+- tetap melaksanakan audit tanpa memberi tahu siapa pun
+- menyerahkan penugasan kepada auditee
+- membatalkan audit tanpa penjelasan
+E: Gangguan independensi wajib diungkapkan kepada pihak yang berwenang.
+## Kode etik AAIPI | sedang
+Q: Prinsip kode etik auditor intern yang mengharuskan auditor tidak mengungkapkan informasi yang diperoleh selama audit tanpa kewenangan adalah ………
++ kerahasiaan
+- integritas
+- objektivitas
+- kompetensi
+E: Prinsip kerahasiaan menghormati nilai dan kepemilikan informasi yang diterima.
+## Kode etik AAIPI | sedang
+Q: Auditor menerima hadiah dari pihak yang diaudit setelah penugasan selesai. Hal ini melanggar prinsip ………
++ integritas dan objektivitas
+- kompetensi
+- kecermatan teknis
+- efisiensi
+E: Menerima pemberian dari auditee dapat memengaruhi atau terlihat memengaruhi pertimbangan auditor.
+## Kode etik AAIPI | sedang
+Q: Kewajiban auditor untuk terus meningkatkan keahlian melalui pendidikan dan pelatihan berkelanjutan berkaitan dengan prinsip ………
++ kompetensi
+- kerahasiaan
+- independensi
+- objektivitas
+E: Kompetensi dipelihara melalui pengembangan profesional berkelanjutan.
+## Jenis pengawasan intern | sedang
+Q: Peran APIP sebagai konsultan (consulting activity) antara lain berupa ………
++ memberikan saran perbaikan tata kelola dan pengendalian atas permintaan manajemen
+- mengambil alih keputusan manajemen
+- melaksanakan kegiatan operasional unit
+- menandatangani dokumen pembayaran
+E: Dalam jasa konsultansi, APIP memberi saran tanpa mengambil alih tanggung jawab manajemen.
+## Jenis pengawasan intern | sulit
+Q: Dalam model tiga lini (three lines model), fungsi audit intern berada pada ………
++ lini ketiga yang memberikan keyakinan independen
+- lini pertama sebagai pemilik risiko operasional
+- lini kedua sebagai fungsi kepatuhan dan manajemen risiko
+- di luar organisasi sebagai regulator
+E: Lini pertama adalah manajemen operasional, lini kedua fungsi pendukung risiko/kepatuhan, lini ketiga audit intern.
+## Standar Audit Intern Pemerintah Indonesia | sedang
+Q: Dokumen yang memuat catatan prosedur audit yang dilakukan, bukti yang diperoleh, dan simpulan auditor disebut ………
++ kertas kerja audit
+- laporan hasil audit
+- surat tugas
+- program kerja tahunan
+E: Kertas kerja audit mendokumentasikan pekerjaan dan bukti yang mendukung simpulan.
+#SPIP & Manajemen Risiko
+## Lima unsur SPIP | mudah
+Q: Unsur SPIP yang menjadi fondasi dan mencakup penegakan integritas, kepemimpinan yang kondusif, dan struktur organisasi adalah ………
++ lingkungan pengendalian
+- kegiatan pengendalian
+- pemantauan
+- informasi dan komunikasi
+E: Lingkungan pengendalian menciptakan suasana yang mendukung penerapan SPIP.
+## Lima unsur SPIP | sedang
+Q: Identifikasi dan analisis peristiwa yang dapat menghambat pencapaian tujuan organisasi merupakan unsur SPIP ………
++ penilaian risiko
+- lingkungan pengendalian
+- kegiatan pengendalian
+- pemantauan
+E: Penilaian risiko terdiri atas identifikasi dan analisis risiko.
+## Lima unsur SPIP | sedang
+Q: Rekonsiliasi bank, otorisasi transaksi, dan pengamanan aset fisik termasuk unsur SPIP ………
++ kegiatan pengendalian
+- penilaian risiko
+- lingkungan pengendalian
+- informasi dan komunikasi
+E: Kegiatan pengendalian adalah tindakan untuk mengatasi risiko.
+## Lima unsur SPIP | sedang
+Q: Evaluasi berkelanjutan dan evaluasi terpisah atas efektivitas pengendalian termasuk unsur SPIP ………
++ pemantauan pengendalian intern
+- lingkungan pengendalian
+- penilaian risiko
+- kegiatan pengendalian
+E: Pemantauan menilai kualitas kinerja SPIP dari waktu ke waktu.
+## Lima unsur SPIP | sulit
+Q: Penyelenggaraan SPIP di lingkungan pemerintah dibina oleh ………
++ BPKP
+- BPK
+- KPK
+- Kementerian Dalam Negeri saja
+E: PP 60/2008 menetapkan BPKP sebagai pembina penyelenggaraan SPIP.
+## Penilaian risiko | sedang
+Q: Tingkat risiko umumnya ditentukan dengan mengombinasikan ………
++ kemungkinan terjadinya dan dampaknya
+- jumlah pegawai dan anggaran
+- lama kegiatan dan lokasi
+- jumlah temuan tahun lalu saja
+E: Risiko dinilai dari kemungkinan (likelihood) dan dampak (impact).
+## Penilaian risiko | sedang
+Q: Respons risiko dengan mengalihkan sebagian risiko kepada pihak lain, misalnya melalui asuransi aset, disebut ………
++ transfer/berbagi risiko
+- menghindari risiko
+- menerima risiko
+- mengurangi risiko
+E: Asuransi adalah contoh pemindahan atau berbagi risiko.
+## Penilaian risiko | sulit
+Q: Risiko yang tersisa setelah pengendalian diterapkan disebut ………
++ risiko residual
+- risiko inheren
+- risiko deteksi
+- risiko bawaan
+E: Risiko inheren adalah risiko sebelum pengendalian; risiko residual adalah sisa setelah pengendalian.
+## Kegiatan pengendalian | sedang
+Q: Pegawai yang memesan barang tidak boleh sekaligus menerima barang dan mencatat pembayarannya. Pengendalian ini disebut ………
++ pemisahan fungsi
+- otorisasi berjenjang
+- rotasi pegawai
+- reviu kinerja
+E: Pemisahan fungsi mencegah satu orang menguasai seluruh siklus transaksi.
+## Kegiatan pengendalian | sedang
+Q: Pembatasan akses ke ruang server dan gudang hanya untuk pegawai berwenang termasuk pengendalian ………
++ pengendalian fisik atas aset
+- informasi dan komunikasi
+- pemantauan
+- penilaian risiko
+E: Pembatasan akses fisik melindungi aset dari kehilangan dan penyalahgunaan.
+## Maturitas SPIP | sedang
+Q: Penilaian maturitas penyelenggaraan SPIP bertujuan untuk ………
++ mengukur tingkat kematangan penerapan SPIP dan menentukan area perbaikan
+- menghitung jumlah pegawai
+- menetapkan opini laporan keuangan
+- menentukan besaran tunjangan
+E: Maturitas SPIP mengukur kematangan penerapan pengendalian intern.
+## Maturitas SPIP | sulit
+Q: Instansi yang telah menerapkan SPIP secara memadai, terdokumentasi, tetapi evaluasi efektivitasnya belum dilakukan secara berkala umumnya berada pada tingkat maturitas ………
++ terdefinisi (level 3)
+- rintisan (level 1)
+- optimum (level 5)
+- belum ada (level 0)
+E: Level terdefinisi menunjukkan praktik pengendalian telah dilaksanakan dan didokumentasikan, tetapi belum terukur dan terkelola penuh.
+## Informasi dan komunikasi | sedang
+Q: Penyediaan saluran pengaduan (whistleblowing system) bagi pegawai untuk melaporkan pelanggaran termasuk unsur SPIP ………
++ informasi dan komunikasi
+- penilaian risiko
+- pemantauan
+- lingkungan pengendalian semata
+E: Saluran komunikasi yang efektif memungkinkan informasi pelanggaran sampai ke pihak berwenang.
+## Penilaian risiko | sedang
+Q: Daftar risiko yang memuat penyebab, dampak, tingkat risiko, dan rencana tindak pengendaliannya disebut ………
++ register risiko
+- laporan realisasi anggaran
+- program kerja pengawasan tahunan
+- daftar inventaris
+E: Register risiko mendokumentasikan hasil identifikasi, analisis, dan respons risiko.
+## Lingkungan pengendalian | sedang
+Q: Penerapan kode etik pegawai dan sanksi tegas atas pelanggarannya merupakan sub-unsur lingkungan pengendalian berupa ………
++ penegakan integritas dan nilai etika
+- delegasi wewenang
+- struktur organisasi
+- pemantauan berkelanjutan
+E: Penegakan integritas dan nilai etika adalah sub-unsur pertama lingkungan pengendalian.
+#Akuntansi & Analisis Keuangan
+## Persamaan akuntansi & jurnal | sedang
+Q: Pembelian peralatan secara tunai berpengaruh terhadap persamaan akuntansi berupa ………
++ aset tetap bertambah dan kas berkurang dalam jumlah yang sama
+- aset bertambah dan kewajiban bertambah
+- aset berkurang dan ekuitas berkurang
+- kewajiban berkurang dan ekuitas bertambah
+E: Terjadi pertukaran antaraset: peralatan naik dan kas turun, total aset tetap.
+## Persamaan akuntansi & jurnal | sedang
+Q: Dalam sistem pembukuan berpasangan, jurnal atas pembayaran utang usaha secara tunai adalah ………
++ debit utang usaha, kredit kas
+- debit kas, kredit utang usaha
+- debit beban, kredit kas
+- debit kas, kredit pendapatan
+E: Pelunasan utang mengurangi utang (debit) dan mengurangi kas (kredit).
+## Laporan keuangan pemerintah | sedang
+Q: Opini BPK "Tidak Menyatakan Pendapat" (disclaimer) diberikan apabila ………
++ pemeriksa tidak dapat memperoleh bukti yang cukup untuk menyatakan opini
+- laporan keuangan disajikan wajar seluruhnya
+- terdapat sedikit salah saji yang tidak material
+- entitas tidak memiliki anggaran
+E: Disclaimer diberikan karena pembatasan lingkup yang sangat material.
+## Laporan keuangan pemerintah | sedang
+Q: Salah saji dianggap material apabila ………
++ dapat memengaruhi keputusan pengguna laporan keuangan
+- nilainya lebih dari satu rupiah
+- ditemukan oleh auditor eksternal
+- terjadi pada akhir tahun
+E: Materialitas berkaitan dengan pengaruhnya terhadap keputusan pengguna.
+## Rasio keuangan | sedang
+Q: Rasio yang mengukur kemampuan entitas memenuhi kewajiban jangka pendeknya disebut rasio ………
++ likuiditas
+- solvabilitas
+- profitabilitas
+- aktivitas
+E: Rasio likuiditas, misalnya rasio lancar, mengukur kemampuan membayar kewajiban jangka pendek.
+## Rasio keuangan | sulit
+Q: Rasio lancar sebuah BUMD naik tajam, tetapi sebagian besar aset lancarnya berupa piutang yang sudah lama tidak tertagih. Simpulan auditor yang paling tepat adalah ………
++ likuiditas sebenarnya perlu diuji lebih lanjut karena kualitas piutang meragukan
+- likuiditas BUMD sangat baik tanpa perlu pengujian
+- BUMD pasti bangkrut tahun depan
+- rasio lancar tidak relevan dalam audit
+E: Rasio harus dibaca bersama kualitas komponennya; piutang macet menurunkan likuiditas riil.
+## Penyusutan | sedang
+Q: Metode penyusutan yang membebankan nilai yang sama setiap periode selama masa manfaat aset disebut metode ………
++ garis lurus
+- saldo menurun
+- jumlah angka tahun
+- unit produksi
+E: Metode garis lurus membagi nilai yang dapat disusutkan secara merata.
+## Laporan keuangan pemerintah | sedang
+Q: Laporan keuangan pemerintah daerah yang diaudit BPK disusun berdasarkan ………
++ Standar Akuntansi Pemerintahan
+- Standar Akuntansi Keuangan Entitas Tanpa Akuntabilitas Publik
+- International Financial Reporting Standards secara langsung
+- standar akuntansi pajak
+E: Laporan keuangan pemerintah disusun berdasarkan SAP (PP 71/2010).
+#Teknik Audit, Bukti & Sampling
+## Bukti audit | sedang
+Q: Bukti audit yang umumnya paling andal adalah ………
++ bukti yang diperoleh langsung dari pihak eksternal independen, misalnya konfirmasi bank
+- keterangan lisan pegawai yang diaudit
+- dokumen internal yang dibuat auditee tanpa pengendalian
+- fotokopi dokumen tanpa pembanding
+E: Bukti dari sumber independen di luar auditee lebih andal daripada bukti internal.
+## Prosedur & teknik audit | sedang
+Q: Teknik audit untuk memastikan keberadaan aset tetap dengan melihat langsung fisiknya disebut ………
++ inspeksi fisik
+- konfirmasi
+- wawancara
+- analisis tren
+E: Inspeksi fisik memberikan bukti keberadaan aset.
+## Prosedur & teknik audit | sedang
+Q: Permintaan keterangan tertulis langsung kepada pihak ketiga tentang saldo atau transaksi disebut ………
++ konfirmasi
+- vouching
+- rekalkulasi
+- observasi
+E: Konfirmasi adalah perolehan jawaban langsung dari pihak ketiga.
+## Prosedur & teknik audit | sulit
+Q: Auditor menelusuri transaksi dari catatan pembukuan ke dokumen sumbernya untuk menguji bahwa transaksi yang dicatat benar-benar terjadi. Teknik ini disebut ………
++ vouching
+- tracing
+- footing
+- cross-footing
+E: Vouching (dari catatan ke dokumen) menguji keterjadian; tracing (dari dokumen ke catatan) menguji kelengkapan.
+## Prosedur & teknik audit | sedang
+Q: Menghitung ulang perhitungan penyusutan yang dibuat auditee untuk menguji ketepatannya disebut ………
++ rekalkulasi
+- konfirmasi
+- inspeksi
+- observasi
+E: Rekalkulasi memeriksa ketelitian matematis dokumen atau catatan.
+## Sampling audit & materialitas | sedang
+Q: Pemilihan sampel audit berdasarkan pertimbangan auditor terhadap item yang dianggap berisiko tinggi tanpa perhitungan statistik disebut ………
++ sampling nonstatistik (judgmental)
+- sampling acak sederhana
+- sampling unit moneter
+- sampling sistematik statistik
+E: Sampling nonstatistik mengandalkan pertimbangan profesional auditor.
+## Sampling audit & materialitas | sulit
+Q: Risiko bahwa auditor menyimpulkan pengendalian efektif padahal sebenarnya tidak efektif disebut ………
++ risiko penilaian risiko pengendalian terlalu rendah (risiko sampling yang berbahaya bagi efektivitas audit)
+- risiko penolakan yang salah
+- risiko inheren
+- risiko bisnis entitas
+E: Risiko ini membuat auditor terlalu mengandalkan pengendalian sehingga pengujian substantif kurang memadai.
+## Kertas kerja | sedang
+Q: Kertas kerja audit yang baik harus memenuhi syarat ………
++ lengkap, akurat, jelas, dan dapat dipahami auditor lain yang tidak terlibat
+- hanya dipahami oleh auditor penyusunnya
+- berisi simpulan tanpa bukti pendukung
+- dibuat setelah laporan diterbitkan
+E: Kertas kerja harus memungkinkan auditor berpengalaman lain memahami prosedur, bukti, dan simpulannya.
+## Bukti audit | sedang
+Q: Dua kriteria utama bukti audit yang memadai adalah ………
++ cukup (kuantitas) dan tepat (relevan dan andal)
+- murah dan cepat
+- tertulis dan berwarna
+- banyak dan rahasia
+E: Bukti harus cukup jumlahnya dan tepat kualitasnya.
+## Prosedur & teknik audit | sedang
+Q: Membandingkan anggaran dengan realisasi dan tren tahun lalu untuk menemukan fluktuasi tidak wajar disebut ………
++ prosedur analitis
+- konfirmasi
+- inspeksi fisik
+- vouching
+E: Prosedur analitis mengevaluasi hubungan antardata untuk mengidentifikasi anomali.
+## Kertas kerja | sedang
+Q: Hasil audit yang memuat kondisi, kriteria, sebab, akibat, dan rekomendasi disebut ………
++ temuan audit
+- program audit
+- surat tugas
+- risk register
+E: Temuan audit disusun dengan unsur kondisi, kriteria, sebab, akibat, dan rekomendasi.
+#Audit Kinerja, PBJ & Investigatif
+## Audit 3E | sedang
+Q: Dalam audit kinerja, aspek yang menilai perolehan sumber daya dengan kualitas dan kuantitas tepat pada harga terendah disebut ………
++ ekonomis
+- efisien
+- efektif
+- kepatuhan
+E: Ekonomis berkaitan dengan meminimalkan biaya input tanpa mengurangi kualitas.
+## Audit 3E | sedang
+Q: Aspek kinerja yang membandingkan output yang dihasilkan dengan input yang digunakan disebut ………
++ efisiensi
+- efektivitas
+- ekonomi
+- keadilan
+E: Efisiensi adalah hubungan terbaik antara output dan input.
+## Audit 3E | sedang
+Q: Aspek kinerja yang menilai sejauh mana program mencapai tujuan atau hasil yang diharapkan disebut ………
++ efektivitas
+- efisiensi
+- ekonomis
+- akuntabilitas keuangan
+E: Efektivitas membandingkan hasil dengan tujuan.
+## Audit 3E | sulit
+Q: Program pelatihan UMKM menghasilkan 500 peserta terlatih sesuai target, tetapi hanya 5% peserta yang usahanya meningkat. Simpulan audit kinerja yang paling tepat adalah ………
++ output tercapai, tetapi efektivitas program dalam mencapai outcome rendah
+- program sangat efektif karena target peserta tercapai
+- program tidak efisien karena jumlah peserta terlalu banyak
+- program ekonomis karena biayanya rendah
+E: Pencapaian output tidak menjamin outcome; efektivitas diukur dari hasil yang diharapkan.
+## Audit pengadaan barang/jasa | sedang
+Q: Indikasi persekongkolan tender antarpeserta dapat terlihat dari ………
++ dokumen penawaran yang memiliki kesamaan kesalahan ketik dan format serta harga yang berpola
+- jumlah peserta tender yang banyak
+- penawaran yang diunggah tepat waktu
+- harga penawaran yang bervariasi wajar
+E: Kesamaan dokumen dan pola harga merupakan indikator umum persekongkolan.
+## Audit pengadaan barang/jasa | sedang
+Q: Pekerjaan konstruksi dinyatakan selesai 100% dalam berita acara, tetapi pemeriksaan fisik menunjukkan volume pekerjaan kurang. Temuan ini merupakan ………
++ kekurangan volume pekerjaan yang berindikasi kelebihan pembayaran
+- kelebihan volume pekerjaan
+- keterlambatan administrasi semata
+- penghematan anggaran
+E: Pembayaran 100% atas volume yang kurang berarti terjadi kelebihan pembayaran.
+## Audit pengadaan barang/jasa | sulit
+Q: Pemecahan paket pengadaan bernilai besar menjadi beberapa paket kecil agar dapat dilakukan pengadaan langsung merupakan ………
++ pelanggaran yang bertujuan menghindari tender dan berisiko merugikan negara
+- strategi efisiensi yang dianjurkan
+- kebijakan wajib untuk mendukung UMK
+- prosedur normal dalam swakelola
+E: Memecah paket untuk menghindari tender dilarang dalam ketentuan pengadaan barang/jasa.
+## Indikasi fraud | sedang
+Q: Tiga faktor pendorong kecurangan dalam teori segitiga kecurangan (fraud triangle) adalah ………
++ tekanan, kesempatan, dan rasionalisasi
+- niat, alat, dan waktu
+- gaji, jabatan, dan masa kerja
+- perencanaan, pelaksanaan, dan pelaporan
+E: Fraud triangle: pressure, opportunity, dan rationalization.
+## Indikasi fraud | sedang
+Q: Unsur dalam segitiga kecurangan yang paling dapat dikendalikan oleh organisasi melalui pengendalian intern adalah ………
++ kesempatan
+- tekanan pribadi
+- rasionalisasi
+- gaya hidup
+E: Pengendalian intern yang baik mengurangi kesempatan untuk berbuat curang.
+## Indikasi fraud | sulit
+Q: Gaya hidup pegawai bagian keuangan yang tidak sebanding dengan penghasilannya merupakan ………
++ red flag yang perlu didalami, bukan bukti kecurangan dengan sendirinya
+- bukti langsung terjadinya korupsi
+- hal yang tidak perlu diperhatikan auditor
+- dasar untuk langsung memberhentikan pegawai
+E: Red flag menjadi petunjuk awal yang harus didukung bukti lebih lanjut.
+## Penghitungan kerugian negara | sedang
+Q: Audit yang dilakukan untuk mengungkap adanya indikasi kerugian keuangan negara dan pihak yang bertanggung jawab, biasanya atas permintaan penyidik, disebut ………
++ audit investigatif
+- audit kinerja
+- audit keuangan
+- reviu laporan keuangan
+E: Audit investigatif mengungkap kecurangan dan menghitung kerugian negara.
+## Penghitungan kerugian negara | sedang
+Q: Menurut UU Perbendaharaan Negara, kerugian negara adalah ………
++ kekurangan uang, surat berharga, dan barang yang nyata dan pasti jumlahnya akibat perbuatan melawan hukum baik sengaja maupun lalai
+- setiap selisih anggaran dan realisasi
+- potensi pendapatan yang belum tertagih
+- semua belanja yang tidak terserap
+E: UU 1/2004 mendefinisikan kerugian negara sebagai kekurangan yang nyata dan pasti jumlahnya.
+## Audit pengadaan barang/jasa | sedang
+Q: Dalam audit pengadaan, harga satuan barang yang jauh di atas harga katalog elektronik untuk spesifikasi sama mengindikasikan ………
++ kemahalan harga yang perlu ditelusuri
+- penghematan anggaran
+- kepatuhan terhadap HPS
+- pengadaan darurat yang sah
+E: Perbandingan dengan harga pembanding yang sah dapat mengungkap kemahalan harga.

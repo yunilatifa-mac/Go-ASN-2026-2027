@@ -151,3 +151,18 @@ dan 45 TKP (Pelayanan Publik 8, Sosial Budaya 7, Jejaring Kerja 8, Adaptasi TIK 
 - Bangun ulang: `python3 tools/paket_tambahan/build.py` → menghasilkan `supabase/tempel_di_sql_editor/4_paket_02.sql` … `4_paket_10.sql`
   dan `seed/questions_paket_02_10.json`. Posisi kunci jawaban diratakan A–E di setiap paket.
 - Memasang ke Supabase: buka SQL Editor, tempel isi satu berkas `4_paket_NN.sql`, klik Run. Ulangi untuk setiap paket. Aman dijalankan ulang.
+
+## 13. Target Formasi & Peta SKB (12 jabatan)
+
+Peserta memilih **instansi**, **jabatan/formasi**, dan rincian formasi di menu **Target & Peta SKB**. Aplikasi lalu menampilkan:
+
+- **Jenis tes SKB** sesuai KepmenPANRB 674/2026 Lampiran I huruf G: CAT BKN, 80 soal (materi dominan perhitungan) atau 100 soal, 90 menit (120 menit bagi disabilitas netra pada kebutuhan khusus disabilitas), benar 5 / salah 0, penambahan nilai TPK bagi peserta KDKMP/KNMP, dan instansi pembina penyusun materi.
+- **Fokus materi** dengan porsi soal per materi. Setelah peserta mengerjakan simulasi SKB jabatan tersebut, urutan prioritas dihitung dari nilai per materinya.
+- **Strategi belajar** dan tombol langsung ke **paket simulasi SKB** jabatan tersebut (1 paket penuh per jabatan, dengan pembahasan).
+
+Jabatan: Pranata Komputer, Analis SDM Aparatur, Analis Pengelolaan Keuangan APBN (80), Perawat, Guru, Penyuluh Pertanian, Statistisi (80), Arsiparis, Auditor (80), Analis Kebijakan, Pengelola PBJ, Analis Hukum — seluruhnya jenjang Ahli Pertama, total 1.140 soal (4 pilihan A–D).
+
+- Katalog & sebaran materi: `tools/skb/jabatan.json`; soal: `tools/skb/soal/KODE.txt`; soal hitungan berkunci program: `tools/skb/gen.py`.
+- Bangun ulang: `python3 tools/skb/build.py` → `supabase/tempel_di_sql_editor/5_skb_0_struktur.sql` (tabel + katalog) dan `5_skb_KODE.sql` (paket per jabatan).
+- Pasang: jalankan `5_skb_0_struktur.sql` sekali, lalu setiap `5_skb_KODE.sql`. Semua aman dijalankan ulang.
+- Catatan: materi SKB resmi disusun instansi pembina masing-masing jabatan; kisi-kisi di aplikasi ini disusun dari standar kompetensi dan uraian tugas jabatan sebagai bahan latihan.

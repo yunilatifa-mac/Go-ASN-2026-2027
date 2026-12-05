@@ -1,4 +1,4 @@
-import { Award, BarChart3, ClipboardCheck, Medal, Target, TrendingUp } from "lucide-react";
+import { Award, BarChart3, ClipboardCheck, Crosshair, Medal, Target, TrendingUp } from "lucide-react";
 import { Link } from "react-router-dom";
 import { CompetencyChart, ScoreTrendChart, SubtestCompareChart } from "@/components/charts";
 import { Badge, Button, Card, EmptyState, ErrorState, Loading, PageHeader, StatCard } from "@/components/ui";
@@ -11,21 +11,23 @@ import { unwrap, useAsync } from "@/lib/useAsync";
 import { PassBadge } from "@/pages/shared/ResultPage";
 
 type ResultRow = ExamResult & { exam_packages: { title: string } | null };
+type TargetRow = { target_instansi: string | null; target_formasi: string | null; target_updated_at: string | null; skb_jabatan: { nama: string } | null };
 
 export default function PesertaDashboard() {
   const { account } = useAuth();
   const { data, loading, error, reload } = useAsync(async () => {
-    const [results, ranking, passing] = await Promise.all([
+    const [results, ranking, passing, target] = await Promise.all([
       supabase.from("exam_results").select("*, exam_packages(title)").order("finished_at", { ascending: true }).then(unwrap),
       rpc<LeaderboardRow[]>("get_leaderboard", {}),
       supabase.from("passing_grade_settings").select("*").eq("need_type", "umum").maybeSingle().then(unwrap),
+      supabase.from("students").select("target_instansi, target_formasi, target_updated_at, skb_jabatan(nama)").maybeSingle().then(unwrap),
     ]);
-    return { results: results as ResultRow[], ranking, passing: passing as PassingGrade | null };
+    return { results: results as ResultRow[], ranking, passing: passing as PassingGrade | null, target: target as unknown as TargetRow | null };
   }, []);
 
   if (loading) return <Loading />;
   if (error) return <ErrorState message={error} onRetry={reload} />;
-  const { results, ranking, passing } = data!;
+  const { results, ranking, passing, target } = data!;
   const skd = results.filter((r) => r.exam_kind === "SKD" && r.mode === "simulasi");
   const last = skd[skd.length - 1];
   const best = skd.reduce<ResultRow | null>((b, r) => (!b || r.total_score > b.total_score ? r : b), null);
@@ -54,6 +56,25 @@ export default function PesertaDashboard() {
         <StatCard label="Nilai terakhir" value={last ? last.total_score : "–"} hint={last ? fmtDate(last.finished_at) : "Belum ada"} icon={<Target className="h-5 w-5" />} tone="green" />
         <StatCard label="Ranking" value={me ? `#${me.rank}` : "–"} hint={me ? `dari ${ranking.length} peserta` : "Selesaikan simulasi SKD"} icon={<Medal className="h-5 w-5" />} tone="navy" />
       </div>
+
+      <Card className="mt-6 flex flex-wrap items-center justify-between gap-4 border-gold/40 bg-gradient-to-r from-gold-50 to-white">
+        <div className="flex items-start gap-3">
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-navy text-gold"><Crosshair className="h-5 w-5" /></span>
+          {target?.target_updated_at ? (
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Target formasi</p>
+              <p className="font-bold text-navy">{target.skb_jabatan?.nama ?? "Jabatan lain"}</p>
+              <p className="text-sm text-slate-600">{target.target_instansi}{target.target_formasi ? ` · ${target.target_formasi}` : ""}</p>
+            </div>
+          ) : (
+            <div>
+              <p className="font-bold text-navy">Tentukan instansi & jabatan yang Anda incar</p>
+              <p className="text-sm text-slate-600">Kami petakan jenis tes SKB dan materi yang paling relevan untuk Anda.</p>
+            </div>
+          )}
+        </div>
+        <Link to="/peserta/target"><Button variant={target?.target_updated_at ? "outline" : "gold"}>{target?.target_updated_at ? "Lihat peta SKB" : "Pilih target formasi"}</Button></Link>
+      </Card>
 
       {skd.length === 0 ? (
         <div className="mt-6">
