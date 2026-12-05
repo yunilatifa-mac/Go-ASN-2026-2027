@@ -1,4 +1,4 @@
-import { BadgeCheck, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
+import { BadgeCheck, BookOpenCheck, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Logo } from "@/components/AppLayout";
@@ -62,12 +62,13 @@ export default function Login() {
           </h1>
           <p className="mt-4 max-w-md text-white/75">
             Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas sesuai
-            KepmenPANRB Nomor 674 Tahun 2026.
+            KepmenPANRB Nomor 674 Tahun 2026, <span className="font-semibold text-gold">disertai pembahasan dan analisis kemampuan</span>.
           </p>
           <ul className="mt-6 space-y-3 text-sm text-white/85">
             <li className="flex items-center gap-3"><Timer className="h-5 w-5 text-gold" /> 110 soal SKD · 100 menit · nilai maksimal 550</li>
             <li className="flex items-center gap-3"><ShieldCheck className="h-5 w-5 text-gold" /> Penilaian otomatis di server, kunci jawaban aman</li>
             <li className="flex items-center gap-3"><BadgeCheck className="h-5 w-5 text-gold" /> Ambang batas umum & kebutuhan khusus</li>
+            <li className="flex items-center gap-3"><BookOpenCheck className="h-5 w-5 text-gold" /> Disertai pembahasan soal & analisis kemampuan per materi</li>
           </ul>
         </div>
         <p className="relative text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi sesuai kisi-kisi terbaru 2026.</p>
@@ -83,6 +84,9 @@ export default function Login() {
           </div>
           <h2 className="text-2xl font-bold text-navy">Masuk ke GO ASN 2026</h2>
           <p className="mt-1 text-sm text-slate-500">Pilih jenis akun Anda.</p>
+          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-gold/15 px-3 py-1 text-xs font-semibold text-navy lg:hidden">
+            <BookOpenCheck className="h-4 w-4 text-gold" /> Disertai pembahasan & analisis kemampuan
+          </p>
 
           <div className="mt-6">
             <Tabs<Mode> value={mode} onChange={(m) => { setMode(m); setError(null); setTouched(false); }}
