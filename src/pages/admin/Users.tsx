@@ -9,6 +9,7 @@ import { downloadCsv, parseCsvFile, today } from "@/lib/csv";
 import { fmtDate, fmtDateTime } from "@/lib/format";
 import { adminUsers, errorMessage, supabase } from "@/lib/supabase";
 import { unwrap, useAsync } from "@/lib/useAsync";
+import { SharedCodesPanel, type SharedCode } from "./SharedCodes";
 
 interface TeacherRow {
   id: string; user_id: string; institution: string | null; specialty: string | null;
@@ -19,9 +20,10 @@ interface StudentRow {
   is_netra: boolean; is_kdkmp_knmp: boolean; tpk_score: number | null; created_at: string;
   profiles: { full_name: string; phone: string | null } | null;
   access_codes: { code: string; is_active: boolean; expires_at: string | null; last_used_at: string | null } | null;
+  registration_code_id: string | null;
 }
 
-type TabKey = "peserta" | "guru";
+type TabKey = "peserta" | "guru" | "bersama";
 
 export default function AdminUsers() {
   const toast = useToast();
@@ -36,13 +38,15 @@ export default function AdminUsers() {
   const [newCode, setNewCode] = useState<{ name: string; code: string } | null>(null);
 
   const { data, loading, error, reload } = useAsync(async () => {
-    const [teachers, students] = await Promise.all([
+    const [teachers, students, regcodes] = await Promise.all([
       supabase.from("teachers").select("id, user_id, institution, specialty, profiles(full_name, email, phone)").then(unwrap),
-      supabase.from("students").select("id, user_id, teacher_id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, created_at, profiles(full_name, phone), access_codes(code, is_active, expires_at, last_used_at)").order("created_at", { ascending: false }).then(unwrap),
+      supabase.from("students").select("id, user_id, teacher_id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, created_at, registration_code_id, profiles(full_name, phone), access_codes(code, is_active, expires_at, last_used_at)").order("created_at", { ascending: false }).then(unwrap),
+      supabase.from("registration_codes").select("*").order("created_at", { ascending: false }).then(unwrap),
     ]);
-    return { teachers: teachers as unknown as TeacherRow[], students: students as unknown as StudentRow[] };
+    return { teachers: teachers as unknown as TeacherRow[], students: students as unknown as StudentRow[], regcodes: regcodes as SharedCode[] };
   }, []);
 
+  const sharedCode = (id: string | null) => (id ? data?.regcodes.find((c) => c.id === id)?.code ?? null : null);
   const teacherName = (id: string | null) => data?.teachers.find((t) => t.id === id)?.profiles?.full_name ?? "–";
   const students = useMemo(() => (data?.students ?? []).filter((s) => {
     const q = search.toLowerCase();
@@ -70,11 +74,12 @@ export default function AdminUsers() {
           <Button variant="outline" icon={<Download className="h-4 w-4" />} onClick={exportCodes} disabled={!students.length}>Unduh kode akses</Button>
           <Button variant="outline" icon={<Upload className="h-4 w-4" />} onClick={() => setBulkOpen(true)}>Impor peserta</Button>
           <Button icon={<Plus className="h-4 w-4" />} onClick={() => setEditStudent("new")}>Tambah peserta</Button>
-        </> : <Button icon={<Plus className="h-4 w-4" />} onClick={() => setEditTeacher("new")}>Tambah guru</Button>} />
+        </> : tab === "guru" ? <Button icon={<Plus className="h-4 w-4" />} onClick={() => setEditTeacher("new")}>Tambah guru</Button> : null} />
 
       <div className="mb-4 flex flex-wrap items-center gap-3">
         <Tabs<TabKey> value={tab} onChange={setTab} items={[
           { value: "peserta", label: `Peserta (${data?.students.length ?? 0})` }, { value: "guru", label: `Guru (${data?.teachers.length ?? 0})` },
+          { value: "bersama", label: `Kode bersama (${data?.regcodes.length ?? 0})` },
         ]} />
         <div className="relative w-full max-w-xs">
           <Search className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-slate-400" />
@@ -89,7 +94,9 @@ export default function AdminUsers() {
         )}
       </div>
 
-      {loading ? <Loading /> : error ? <ErrorState message={error} onRetry={reload} /> : tab === "peserta" ? (
+      {loading ? <Loading /> : error ? <ErrorState message={error} onRetry={reload} /> : tab === "bersama" ? (
+        <SharedCodesPanel codes={data!.regcodes} teachers={data!.teachers} students={data!.students} onChanged={reload} />
+      ) : tab === "peserta" ? (
         students.length === 0 ? <EmptyState title="Belum ada peserta" description="Tambahkan peserta satu per satu atau impor dari CSV. Setiap peserta otomatis mendapat kode akses." action={<Button onClick={() => setEditStudent("new")}>Tambah peserta</Button>} /> : (
           <Table>
             <thead><tr><Th>Nama</Th><Th>No. / Kelompok</Th><Th>Guru</Th><Th>Kode akses</Th><Th>Aktif</Th><Th>Terakhir masuk</Th><Th>Aksi</Th></tr></thead>
@@ -101,12 +108,15 @@ export default function AdminUsers() {
                     <div className="mt-0.5 flex gap-1">
                       {s.is_netra && <Badge tone="blue">Netra</Badge>}
                       {s.is_kdkmp_knmp && <Badge tone="gold">KDKMP/KNMP · TPK {s.tpk_score ?? "–"}</Badge>}
+                      {s.registration_code_id && <Badge tone="navy">Daftar sendiri</Badge>}
                     </div>
                   </Td>
                   <Td className="text-xs">{s.participant_number ?? "–"}<br /><span className="text-slate-500">{s.study_group ?? ""}</span></Td>
                   <Td className="text-sm">{teacherName(s.teacher_id)}</Td>
                   <Td>
-                    {s.access_codes ? (
+                    {s.registration_code_id && sharedCode(s.registration_code_id) ? (
+                      <div className="text-xs"><span className="font-mono font-bold tracking-wider">{sharedCode(s.registration_code_id)}</span><div className="text-slate-500">kode bersama</div></div>
+                    ) : s.access_codes ? (
                       <button className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-2 py-1 font-mono text-sm font-bold tracking-wider hover:bg-slate-200"
                         onClick={() => { navigator.clipboard?.writeText(s.access_codes!.code); toast("Kode akses disalin"); }} title="Salin kode">
                         {s.access_codes.code} <Copy className="h-3.5 w-3.5 text-slate-500" />

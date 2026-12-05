@@ -17,12 +17,13 @@ OUT.mkdir(exist_ok=True)
 schema, funcs, rls, storage = [(M / f).read_text() for f in [
     "20261204000001_schema.sql", "20261204000002_functions.sql",
     "20261204000003_rls_and_config.sql", "20261204000004_storage.sql"]]
-fn_names = sorted(set(re.findall(r"create or replace function public\.(\w+)", schema + funcs)))
+shared = (M / "20261205000005_shared_codes.sql").read_text()
+fn_names = sorted(set(re.findall(r"create or replace function public\.(\w+)", schema + funcs + shared)))
 
 reset = ["-- Bersihkan sisa percobaan sebelumnya (aman untuk proyek baru).",
          *[f'drop policy if exists "{n}" on storage.objects;' for n in re.findall(r'create policy "([^"]+)"', storage)],
          *[f"drop table if exists public.{t} cascade;" for t in [
-             "leaderboard", "exam_results", "student_answers", "exam_sessions", "package_questions", "explanations",
+             "registration_codes", "leaderboard", "exam_results", "student_answers", "exam_sessions", "package_questions", "explanations",
              "answer_options", "questions", "question_banks", "exam_packages", "exam_categories", "access_codes",
              "students", "teachers", "user_roles", "profiles", "score_settings", "exam_rules", "passing_grade_settings"]],
          *[f"drop function if exists public.{f} cascade;" for f in fn_names],
@@ -41,9 +42,9 @@ def write(name, title, parts):
 
 
 a = write("1_struktur.sql", "BAGIAN 1 dari 3: struktur dan fungsi", reset + ["", schema, funcs])
-b = write("2_keamanan.sql", "BAGIAN 2 dari 3: keamanan, aturan Kepmen 674/2026, penyimpanan gambar", [rls, storage])
+b = write("2_keamanan.sql", "BAGIAN 2 dari 3: keamanan, aturan Kepmen 674/2026, penyimpanan gambar", [rls, storage, shared])
 c = write("3_soal.sql", "BAGIAN 3 dari 3: 110 soal dan paket", [seed])
 (ROOT / "supabase" / "goasn_semua_dalam_satu.sql").write_text(
-    "\n".join(["-- GO ASN 2026 – SEMUA DALAM SATU FILE", "begin;", *reset, schema, funcs, rls, storage, seed, "commit;", ""]))
+    "\n".join(["-- GO ASN 2026 – SEMUA DALAM SATU FILE", "begin;", *reset, schema, funcs, rls, storage, shared, seed, "commit;", ""]))
 for n, t in (("1_struktur.sql", a), ("2_keamanan.sql", b), ("3_soal.sql", c)):
     print(f"{n}: {len(t) // 1024} KB, {t.count(chr(10))} baris")

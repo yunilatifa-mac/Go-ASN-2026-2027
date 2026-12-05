@@ -14,3 +14,6 @@ enable_confirmations = false
 
 [functions.admin-users]
 verify_jwt = true
+
+[functions.participant-login]
+verify_jwt = false

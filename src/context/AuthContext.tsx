@@ -72,12 +72,32 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const signInParticipant = useCallback(async (fullName: string, code: string) => {
     const cleanCode = code.trim().toUpperCase();
+    // 1) kode akses pribadi (dibuat admin per peserta)
     const email = await rpc<string | null>("participant_login_email", { p_full_name: fullName, p_code: cleanCode });
-    if (!email) throw new Error("Nama lengkap atau kode akses tidak sesuai, atau kode akses sudah tidak aktif.");
-    const { data, error: err } = await supabase.auth.signInWithPassword({ email, password: cleanCode });
-    if (err) throw new Error(/banned/i.test(err.message) ? "Kode akses Anda sedang dinonaktifkan. Hubungi admin." : "Gagal masuk. Hubungi admin untuk memeriksa kode akses Anda.");
+    if (email) {
+      const { data, error: err } = await supabase.auth.signInWithPassword({ email, password: cleanCode });
+      if (err) throw new Error(/banned/i.test(err.message) ? "Kode akses Anda sedang dinonaktifkan. Hubungi admin." : "Gagal masuk. Hubungi admin untuk memeriksa kode akses Anda.");
+      const acc = await rpc<Account>("get_my_account");
+      setSession(data.session);
+      setAccount(acc);
+      return;
+    }
+    // 2) kode bersama: akun dibuat otomatis bila nama belum terdaftar
+    const { data: fn, error: fnErr } = await supabase.functions.invoke("participant-login", {
+      body: { full_name: fullName, code: cleanCode },
+    });
+    if (fnErr || !fn?.access_token) {
+      let msg = fn?.error as string | undefined;
+      const ctx = (fnErr as { context?: Response } | null)?.context;
+      if (!msg && ctx && typeof ctx.json === "function") {
+        try { msg = (await ctx.json())?.error; } catch { /* abaikan */ }
+      }
+      throw new Error(msg || "Nama lengkap atau kode akses tidak sesuai, atau kode akses sudah tidak aktif.");
+    }
+    const { data: s2, error: sErr } = await supabase.auth.setSession({ access_token: fn.access_token, refresh_token: fn.refresh_token });
+    if (sErr) throw new Error("Gagal masuk. Coba lagi.");
     const acc = await rpc<Account>("get_my_account");
-    setSession(data.session);
+    setSession(s2.session);
     setAccount(acc);
   }, []);
 

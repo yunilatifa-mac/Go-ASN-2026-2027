@@ -127,3 +127,15 @@ Bank soal awal dibangun ulang dengan `npm run seed:build`.
 - Ini platform simulasi, bukan sistem resmi BKN. Fakta pada soal TWK (pasal, undang-undang) sebaiknya ditinjau ulang oleh tim materi sebelum dipakai luas.
 - Fitur pembayaran belum termasuk; struktur paket dan kode akses (masa berlaku) sudah siap dijadikan dasar produk berbayar.
 - Uji Edge Function `admin-users` memerlukan proyek Supabase sungguhan (tidak tercakup uji lokal).
+
+## 11. Kode akses bersama (peserta mendaftar sendiri)
+
+Menu **Pengguna & Kode Akses → Kode bersama** membuat satu kode (misalnya `GOASN2026`) untuk banyak peserta.
+Peserta membuka tab **Peserta**, mengetik nama lengkap + kode bersama; bila nama itu belum terdaftar pada kode tersebut,
+akun dibuat otomatis oleh Edge Function `participant-login` (deploy dengan *Verify JWT* nonaktif). Masuk berikutnya cukup
+dengan nama yang sama. Kode bersama dapat diberi kelompok belajar, guru, batas jumlah peserta, dan tanggal kedaluwarsa,
+serta dinonaktifkan kapan saja. Catatan: siapa pun yang tahu kode bersama dan nama seorang peserta dapat masuk sebagai
+peserta itu. Untuk kerahasiaan penuh, gunakan kode pribadi per peserta.
+
+Pemasangan pada proyek yang sudah berjalan: jalankan `supabase/migrations/20261205000005_shared_codes.sql` di SQL Editor,
+lalu `supabase functions deploy participant-login --no-verify-jwt`.
