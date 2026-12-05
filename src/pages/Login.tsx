@@ -1,4 +1,4 @@
-import { BadgeCheck, BookOpenCheck, Library, Sparkles, Trophy, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
+import { BadgeCheck, BookOpenCheck, Library, Trophy, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Logo } from "@/components/AppLayout";
@@ -51,22 +51,16 @@ export default function Login() {
 
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
-      <section className="relative hidden overflow-hidden bg-gradient-to-br from-navy via-[#13306b] to-royal p-12 text-white lg:flex lg:flex-col lg:justify-between">
-        <div className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:linear-gradient(white_1px,transparent_1px),linear-gradient(90deg,white_1px,transparent_1px)] [background-size:40px_40px]" />
-        <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-gold/25 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-40 -left-24 h-[28rem] w-[28rem] rounded-full bg-royal/40 blur-3xl" />
+      <section className="relative hidden overflow-hidden bg-navy p-12 text-white lg:flex lg:flex-col lg:justify-between">
+        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-royal/30 blur-3xl" />
+        <div className="absolute -bottom-32 -left-16 h-96 w-96 rounded-full bg-gold/20 blur-3xl" />
         <Logo light />
         <div className="relative">
-          <BrandWordmark light size="lg" className="mb-3 block" />
-          <div />
-          <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold">
-            <Sparkles className="h-3.5 w-3.5" /> Kisi-kisi terbaru · KepmenPANRB 674/2026
-          </span>
-          <h1 className="mt-4 text-[2.6rem] font-extrabold leading-[1.1] tracking-tight">
+          <h1 className="text-[2.6rem] font-extrabold leading-[1.1] tracking-tight">
             Persiapkan Dirimu,<br /><span className="bg-gradient-to-r from-gold to-amber-200 bg-clip-text text-transparent">Raih Karier ASN Impianmu!</span>
           </h1>
           <p className="mt-4 max-w-md text-white/75">
-            Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas yang sama seperti ujian sesungguhnya.
+            Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas sesuai kisi-kisi terbaru KepmenPANRB Nomor 674 Tahun 2026.
           </p>
 
           <div className="mt-7 grid max-w-lg grid-cols-3 gap-3">
