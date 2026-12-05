@@ -70,7 +70,7 @@ export default function Login() {
             <li className="flex items-center gap-3"><BadgeCheck className="h-5 w-5 text-gold" /> Ambang batas umum & kebutuhan khusus</li>
           </ul>
         </div>
-        <p className="relative text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi, bukan sistem resmi BKN.</p>
+        <p className="relative text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi sesuai kisi-kisi terbaru 2026.</p>
       </section>
 
       <section className="flex items-center justify-center px-5 py-10">
