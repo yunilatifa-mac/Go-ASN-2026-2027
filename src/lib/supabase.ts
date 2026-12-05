@@ -1,11 +1,26 @@
 import { createClient } from "@supabase/supabase-js";
 
-const url = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+// Alamat proyek dan kunci publik (publishable/anon) Supabase GO ASN.
+// Keduanya memang dirancang untuk dipasang di website; data tetap dijaga RLS.
+// Variabel lingkungan VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY (bila diisi dengan benar) akan dipakai lebih dulu.
+const DEFAULT_URL = "https://qhhtvpzkrdjqgmqlebmh.supabase.co";
+const DEFAULT_PUBLIC_KEY = "sb_publishable_YI3ukaxZG_FXikhTljTzVg_FqRZNUjV";
+
+function cleanUrl(v: string | undefined): string | undefined {
+  const t = v?.trim().replace(/\/rest\/v1\/?$/, "").replace(/\/+$/, "");
+  return t && /^https?:\/\/[^\s]+$/.test(t) ? t : undefined;
+}
+function cleanKey(v: string | undefined): string | undefined {
+  const t = v?.trim();
+  return t && t.length > 20 && !/\s/.test(t) ? t : undefined;
+}
+
+const url = cleanUrl(import.meta.env.VITE_SUPABASE_URL as string | undefined) ?? DEFAULT_URL;
+const anonKey = cleanKey(import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined) ?? DEFAULT_PUBLIC_KEY;
 
 export const isConfigured = Boolean(url && anonKey);
 
-export const supabase = createClient(url ?? "http://localhost:54321", anonKey ?? "public-anon-key", {
+export const supabase = createClient(url, anonKey, {
   auth: { persistSession: true, autoRefreshToken: true, storageKey: "goasn-auth" },
 });
 
