@@ -23,7 +23,7 @@ export default function AdminResults() {
   const [exporting, setExporting] = useState(false);
   useEffect(() => setPage(0), [f]);
 
-  const pkgs = useAsync(async () => unwrap(await supabase.from("exam_packages").select("id, title").order("title")) as { id: string; title: string }[], []);
+  const pkgs = useAsync(async () => (unwrap(await supabase.from("exam_packages").select("id, title").order("title")) as { id: string; title: string }[]).sort((a, b) => a.title.localeCompare(b.title, "id", { numeric: true })), []);
 
   function build(range?: [number, number]) {
     let q = supabase.from("exam_results")

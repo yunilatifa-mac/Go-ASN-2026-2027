@@ -20,7 +20,7 @@ export default function PesertaPackages() {
 
   const list = useMemo(() => (data ?? []).filter((p) =>
     filter === "skb" ? p.exam_kind === "SKB" : filter === "latihan" ? p.exam_kind === "SKD" && p.mode === "latihan" : p.exam_kind === "SKD" && p.mode === "simulasi",
-  ), [data, filter]);
+  ).sort((a, b) => a.title.localeCompare(b.title, "id", { numeric: true })), [data, filter]);
 
   async function start(p: StudentPackage) {
     setStarting(true);

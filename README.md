@@ -139,3 +139,15 @@ peserta itu. Untuk kerahasiaan penuh, gunakan kode pribadi per peserta.
 
 Pemasangan pada proyek yang sudah berjalan: jalankan `supabase/migrations/20261205000005_shared_codes.sql` di SQL Editor,
 lalu `supabase functions deploy participant-login --no-verify-jwt`.
+
+## 12. Paket Simulasi SKD 2–10
+
+Selain Paket 1, tersedia 9 paket simulasi tambahan (Paket 2–10), masing-masing 110 soal baru sesuai kisi-kisi KepmenPANRB 674/2026:
+30 TWK (Nasionalisme 6, Bela Negara 6, Integritas 6, Empat Konsensus 7, Bahasa Indonesia 5), 35 TIU (verbal 12, numerik 15, figural 8),
+dan 45 TKP (Pelayanan Publik 8, Sosial Budaya 7, Jejaring Kerja 8, Adaptasi TIK 7, Antiradikalisme 7, Profesionalisme 8). Semua soal dilengkapi pembahasan.
+
+- Sumber soal: `tools/paket_tambahan/soal/pNN.txt` (TWK, TIU induktif & silogisme, TKP), `analitis.py` (soal urutan/posisi, kunci diverifikasi brute force),
+  `numerik.py` (kunci dihitung program), `figural.py` (gambar dibuat program; disimpan di `public/soal/pNN_*.png`).
+- Bangun ulang: `python3 tools/paket_tambahan/build.py` → menghasilkan `supabase/tempel_di_sql_editor/4_paket_02.sql` … `4_paket_10.sql`
+  dan `seed/questions_paket_02_10.json`. Posisi kunci jawaban diratakan A–E di setiap paket.
+- Memasang ke Supabase: buka SQL Editor, tempel isi satu berkas `4_paket_NN.sql`, klik Run. Ulangi untuk setiap paket. Aman dijalankan ulang.
