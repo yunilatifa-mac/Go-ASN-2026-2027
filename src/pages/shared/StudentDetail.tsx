@@ -18,17 +18,19 @@ export default function StudentDetail() {
   const { account } = useAuth();
   const base = account?.role === "guru" ? "/guru" : "/admin";
   const { data, loading, error, reload } = useAsync(async () => {
-    const [student, results] = await Promise.all([
-      supabase.from("students").select("id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, target_instansi, target_formasi, target_updated_at, profiles(full_name), skb_jabatan(nama)").eq("id", studentId).maybeSingle().then(unwrap),
+    const [student, results, target] = await Promise.all([
+      supabase.from("students").select("id, participant_number, study_group, is_netra, is_kdkmp_knmp, tpk_score, profiles(full_name)").eq("id", studentId).maybeSingle().then(unwrap),
       supabase.from("exam_results").select("*, exam_packages(title)").eq("student_id", studentId).order("finished_at", { ascending: true }).then(unwrap),
+      Promise.resolve(supabase.from("students").select("target_instansi, target_formasi, target_updated_at, skb_jabatan(nama)").eq("id", studentId).maybeSingle())
+        .then((r) => (r.error ? null : r.data)).catch(() => null),
     ]);
-    return { student: student as unknown as { id: string; participant_number: string | null; study_group: string | null; profiles: { full_name: string } | null } | null, results: results as Row[] };
+    return { target: target as unknown as { target_instansi: string | null; target_formasi: string | null; target_updated_at: string | null; skb_jabatan: { nama: string } | null } | null, student: student as unknown as { id: string; participant_number: string | null; study_group: string | null; profiles: { full_name: string } | null } | null, results: results as Row[] };
   }, [studentId]);
 
   if (loading) return <Loading />;
   if (error) return <ErrorState message={error} onRetry={reload} />;
   if (!data?.student) return <EmptyState title="Peserta tidak ditemukan" description="Peserta ini bukan bimbingan Anda atau sudah dihapus." />;
-  const { student, results } = data;
+  const { student, results, target } = data;
   const skd = results.filter((r) => r.exam_kind === "SKD" && r.mode === "simulasi");
   const comp = aggregateCompetency(results.filter((r) => r.exam_kind === "SKD"));
   const { weakest, strongest } = strongestWeakest(comp);
@@ -51,8 +53,8 @@ export default function StudentDetail() {
         subtitle={[student.participant_number && `No. ${student.participant_number}`, student.study_group && `Kelompok ${student.study_group}`].filter(Boolean).join(" · ") || "Detail perkembangan peserta"}
         actions={<Button variant="outline" icon={<Download className="h-4 w-4" />} onClick={exportCsv} disabled={!results.length}>Unduh rekap</Button>} />
 
-      {(student as unknown as { target_updated_at: string | null }).target_updated_at && (() => {
-        const t = student as unknown as { target_instansi: string | null; target_formasi: string | null; skb_jabatan: { nama: string } | null };
+      {target?.target_updated_at && (() => {
+        const t = target;
         return (
           <Card className="mb-4 flex items-center gap-3 border-gold/40 bg-gold-50/40">
             <Badge tone="gold">Target formasi</Badge>

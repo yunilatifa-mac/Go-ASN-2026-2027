@@ -20,7 +20,9 @@ export default function PesertaDashboard() {
       supabase.from("exam_results").select("*, exam_packages(title)").order("finished_at", { ascending: true }).then(unwrap),
       rpc<LeaderboardRow[]>("get_leaderboard", {}),
       supabase.from("passing_grade_settings").select("*").eq("need_type", "umum").maybeSingle().then(unwrap),
-      supabase.from("students").select("target_instansi, target_formasi, target_updated_at, skb_jabatan(nama)").maybeSingle().then(unwrap),
+      // aman bila migrasi target SKB belum dipasang di database
+      Promise.resolve(supabase.from("students").select("target_instansi, target_formasi, target_updated_at, skb_jabatan(nama)").maybeSingle())
+        .then((r) => (r.error ? null : r.data)).catch(() => null),
     ]);
     return { results: results as ResultRow[], ranking, passing: passing as PassingGrade | null, target: target as unknown as TargetRow | null };
   }, []);
