@@ -57,7 +57,7 @@ export default function Exam() {
       const d = await rpc<SessionData>("get_exam_session", { p_session_id: sessionId });
       localStorage.removeItem(pendingKey(sessionId));
       localStorage.removeItem(posKey(sessionId));
-      if (d.result_id) navigate(`/peserta/hasil/${d.result_id}`, { replace: true });
+      if (d.result_id) navigate(`/peserta/hasil/${d.result_id}?selesai=1`, { replace: true });
       else navigate("/peserta/riwayat", { replace: true });
     } catch {
       navigate("/peserta/riwayat", { replace: true });
@@ -160,7 +160,7 @@ export default function Exam() {
       const rid = await rpc<string>("finish_exam", { p_session_id: sessionId });
       localStorage.removeItem(pendingKey(sessionId));
       localStorage.removeItem(posKey(sessionId));
-      navigate(`/peserta/hasil/${rid}`, { replace: true });
+      navigate(`/peserta/hasil/${rid}?selesai=1`, { replace: true });
     } catch (e) {
       if (isFinishedError(e)) { await goToResult(); return; }
       finishingRef.current = false;

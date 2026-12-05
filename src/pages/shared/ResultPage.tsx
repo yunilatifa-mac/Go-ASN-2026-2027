@@ -1,7 +1,7 @@
 import clsx from "clsx";
-import { ArrowLeft, CheckCircle2, CircleSlash, Lightbulb, Printer, XCircle } from "lucide-react";
+import { ArrowLeft, BookOpenCheck, CheckCircle2, CircleSlash, Lightbulb, PartyPopper, Printer, Target, XCircle } from "lucide-react";
 import { useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { CompetencyChart, ScoreRing, SubtestCompareChart } from "@/components/charts";
 import { Markdown, QuestionImage } from "@/components/Markdown";
 import { Alert, Badge, Button, Card, ErrorState, Loading, PageHeader, ProgressBar, Table, Tabs, Td, Th } from "@/components/ui";
@@ -19,6 +19,7 @@ export function PassBadge({ passed, compact }: { passed: boolean | null | undefi
 }
 
 type ReviewFilter = "semua" | "benar" | "salah" | "kosong" | "ragu";
+type ResultView = "ringkasan" | "analisis" | "pembahasan";
 
 function questionStatus(q: ReviewQuestion): "benar" | "salah" | "kosong" | "tkp" {
   if (!q.chosen_option_id) return "kosong";
@@ -33,6 +34,16 @@ export default function ResultPage() {
   const { account } = useAuth();
   const [filter, setFilter] = useState<ReviewFilter>("semua");
   const [subtest, setSubtest] = useState<Subtest | "ALL">("ALL");
+  const [params, setParams] = useSearchParams();
+  const view = (params.get("tab") as ResultView) || "ringkasan";
+  const justFinished = params.get("selesai") === "1";
+  const setView = (v: ResultView) => {
+    const next = new URLSearchParams(params);
+    next.set("tab", v);
+    next.delete("selesai");
+    setParams(next, { replace: true });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
   const { data, loading, error, reload } = useAsync(() => rpc<ResultReview>("get_result_review", { p_result_id: resultId }), [resultId]);
 
   const filtered = useMemo(() => (data?.review ?? []).filter((q) => {
@@ -95,6 +106,25 @@ export default function ResultPage() {
         </div>
       </Card>
 
+      {justFinished && (
+        <Alert tone="success" className="no-print mt-4 flex flex-wrap items-center justify-between gap-3">
+          <span className="flex items-center gap-2 font-semibold"><PartyPopper className="h-5 w-5" /> Ujian selesai dan nilai sudah dihitung. Pelajari pembahasan dan analisis kemampuan Anda.</span>
+          <span className="flex gap-2">
+            <Button size="sm" variant="outline" icon={<Target className="h-4 w-4" />} onClick={() => setView("analisis")}>Analisis kemampuan</Button>
+            <Button size="sm" icon={<BookOpenCheck className="h-4 w-4" />} onClick={() => setView("pembahasan")}>Lihat pembahasan</Button>
+          </span>
+        </Alert>
+      )}
+
+      <div className="no-print sticky top-0 z-20 -mx-1 mt-6 bg-canvas/95 px-1 py-2 backdrop-blur lg:top-0">
+        <Tabs<ResultView> value={view} onChange={setView} items={[
+          { value: "ringkasan", label: "Ringkasan nilai" },
+          { value: "analisis", label: "Analisis kemampuan" },
+          { value: "pembahasan", label: `Pembahasan soal${data!.review ? ` (${data!.review.length})` : ""}` },
+        ]} />
+      </div>
+
+      {view === "ringkasan" && (<>
       {isSkd ? (
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {subtests.map((s) => {
@@ -173,11 +203,18 @@ export default function ResultPage() {
           </Card>
         )}
         <Card className={clsx(!(isSkd && subtests.length) && "lg:col-span-2")}>
-          <h3 className="mb-2 font-bold text-navy">Analisis per kompetensi</h3>
+          <h3 className="mb-2 font-bold text-navy">Capaian per materi</h3>
           <CompetencyChart items={comp} />
         </Card>
       </div>
+      <div className="no-print mt-6 flex flex-wrap justify-center gap-3">
+        <Button variant="outline" icon={<Target className="h-4 w-4" />} onClick={() => setView("analisis")}>Lanjut ke analisis kemampuan</Button>
+        <Button icon={<BookOpenCheck className="h-4 w-4" />} onClick={() => setView("pembahasan")}>Lihat pembahasan soal</Button>
+      </div>
+      </>)}
 
+      {view === "analisis" && (<>
+      <AbilityAnalysis review={data!.review} comp={comp} />
       <Card className="mt-6">
         <h3 className="flex items-center gap-2 font-bold text-navy"><Lightbulb className="h-5 w-5 text-gold" /> Rekomendasi latihan berikutnya</h3>
         {recs.length === 0 ? <p className="mt-2 text-sm text-slate-600">Capaian Anda sudah baik di semua materi (≥ 80%). Pertahankan dengan simulasi rutin.</p> : (
@@ -191,9 +228,13 @@ export default function ResultPage() {
           </ul>
         )}
       </Card>
+      <div className="no-print mt-6 flex justify-center">
+        <Button icon={<BookOpenCheck className="h-4 w-4" />} onClick={() => setView("pembahasan")}>Pelajari pembahasan soal</Button>
+      </div>
+      </>)}
 
-      <div className="mt-8">
-        <h2 className="mb-3 text-xl font-bold text-navy">Pembahasan soal</h2>
+      {view === "pembahasan" && (
+      <div className="mt-4">
         {!data!.review ? (
           <Alert tone="info">Pembahasan untuk paket ini tidak ditampilkan kepada peserta.</Alert>
         ) : (
@@ -209,6 +250,10 @@ export default function ResultPage() {
                 ]} />
               )}
             </div>
+            <NumberGrid review={data!.review} onJump={(n) => {
+              setFilter("semua"); setSubtest("ALL");
+              setTimeout(() => document.getElementById(`soal-${n}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+            }} />
             <div className="space-y-4">
               {filtered.length === 0 && <p className="text-sm text-slate-500">Tidak ada soal pada filter ini.</p>}
               {filtered.map((q) => <ReviewCard key={q.id} q={q} />)}
@@ -216,7 +261,164 @@ export default function ResultPage() {
           </>
         )}
       </div>
+      )}
     </div>
+  );
+}
+
+const LEVELS = [
+  { min: 80, label: "Sangat baik", tone: "green" as const, text: "Sudah dikuasai. Pertahankan dengan latihan rutin." },
+  { min: 65, label: "Baik", tone: "blue" as const, text: "Sudah cukup kuat. Latih soal yang lebih sulit." },
+  { min: 50, label: "Cukup", tone: "amber" as const, text: "Masih perlu penguatan. Pelajari pembahasan soal yang salah." },
+  { min: -1, label: "Perlu latihan", tone: "red" as const, text: "Prioritas belajar. Ulangi konsep dasarnya lalu kerjakan latihan." },
+];
+const levelOf = (p: number) => LEVELS.find((l) => p >= l.min)!;
+
+interface AbilityRow { subtest: Subtest; materi: string; submateri: string; n: number; correct: number; score: number; max: number; pct: number }
+
+/** Analisis kemampuan rinci sampai submateri, dihitung dari jawaban dan kunci. */
+function AbilityAnalysis({ review, comp }: { review: ReviewQuestion[] | null; comp: ReturnType<typeof aggregateCompetency> }) {
+  const rows = useMemo<AbilityRow[]>(() => {
+    if (!review) return [];
+    const map = new Map<string, AbilityRow>();
+    for (const q of review) {
+      const key = `${q.subtest}|${q.materi}|${q.submateri}`;
+      const row = map.get(key) ?? { subtest: q.subtest, materi: q.materi, submateri: q.submateri, n: 0, correct: 0, score: 0, max: 0, pct: 0 };
+      const chosen = q.options.find((o) => o.id === q.chosen_option_id);
+      const st = questionStatus(q);
+      row.n += 1;
+      row.max += 5;
+      if (q.subtest === "TKP") row.score += chosen?.weight ?? 0;
+      else if (st === "benar") { row.score += 5; row.correct += 1; }
+      map.set(key, row);
+    }
+    const order: Subtest[] = ["TWK", "TIU", "TKP", "SKB"];
+    return [...map.values()].map((x) => ({ ...x, pct: x.max ? Math.round((x.score / x.max) * 100) : 0 }))
+      .sort((a, b) => order.indexOf(a.subtest) - order.indexOf(b.subtest) || a.materi.localeCompare(b.materi) || a.submateri.localeCompare(b.submateri));
+  }, [review]);
+
+  if (!review) {
+    return (
+      <Card className="mt-4">
+        <h3 className="mb-2 font-bold text-navy">Analisis kemampuan per materi</h3>
+        <CompetencyChart items={comp} />
+      </Card>
+    );
+  }
+
+  const bySubtest = (["TWK", "TIU", "TKP", "SKB"] as Subtest[]).map((s) => {
+    const rs = rows.filter((x) => x.subtest === s);
+    const score = rs.reduce((a, x) => a + x.score, 0), max = rs.reduce((a, x) => a + x.max, 0);
+    return { s, rs, pct: max ? Math.round((score / max) * 100) : 0, n: rs.reduce((a, x) => a + x.n, 0), correct: rs.reduce((a, x) => a + x.correct, 0), score };
+  }).filter((x) => x.rs.length);
+  const ranked = [...rows].sort((a, b) => b.pct - a.pct || b.n - a.n);
+  const strong = ranked.filter((x) => x.pct >= 65).slice(0, 4);
+  const weak = [...ranked].reverse().filter((x) => x.pct < 65).slice(0, 4);
+
+  return (
+    <div className="mt-4 space-y-6">
+      <div className="grid gap-4 md:grid-cols-3">
+        {bySubtest.map((b) => {
+          const lv = levelOf(b.pct);
+          return (
+            <Card key={b.s}>
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold text-slate-500">{SUBTEST_LABELS[b.s]}</span>
+                <Badge tone={lv.tone}>{lv.label}</Badge>
+              </div>
+              <div className="mt-1 text-2xl font-extrabold text-navy">{b.pct}%</div>
+              <div className="text-xs text-slate-500">
+                {b.s === "TKP" ? `Rata-rata skor ${(b.score / Math.max(1, b.n)).toFixed(1)} dari 5 per soal` : `${b.correct} benar dari ${b.n} soal`}
+              </div>
+              <div className="mt-3"><ProgressBar value={b.pct} max={100} tone={lv.tone === "green" ? "green" : lv.tone === "red" ? "red" : lv.tone === "amber" ? "gold" : "blue"} /></div>
+              <p className="mt-2 text-xs text-slate-600">{lv.text}</p>
+            </Card>
+          );
+        })}
+      </div>
+
+      <div className="grid items-start gap-6 lg:grid-cols-2">
+        <Card>
+          <h3 className="flex items-center gap-2 font-bold text-navy"><CheckCircle2 className="h-5 w-5 text-emerald-600" /> Kekuatan Anda</h3>
+          {strong.length === 0 ? <p className="mt-2 text-sm text-slate-500">Belum ada submateri dengan capaian ≥ 65%. Terus berlatih!</p> : (
+            <ul className="mt-3 space-y-2">{strong.map((x) => (
+              <li key={x.subtest + x.submateri} className="flex items-center justify-between gap-2 text-sm">
+                <span>{x.submateri} <span className="text-xs text-slate-400">({x.subtest} · {x.materi})</span></span><Badge tone="green">{x.pct}%</Badge>
+              </li>))}</ul>
+          )}
+        </Card>
+        <Card>
+          <h3 className="flex items-center gap-2 font-bold text-navy"><Target className="h-5 w-5 text-red-600" /> Perlu ditingkatkan</h3>
+          {weak.length === 0 ? <p className="mt-2 text-sm text-slate-500">Semua submateri sudah di atas 65%. Hebat!</p> : (
+            <ul className="mt-3 space-y-2">{weak.map((x) => (
+              <li key={x.subtest + x.submateri} className="flex items-center justify-between gap-2 text-sm">
+                <span>{x.submateri} <span className="text-xs text-slate-400">({x.subtest} · {x.materi})</span></span><Badge tone={levelOf(x.pct).tone}>{x.pct}%</Badge>
+              </li>))}</ul>
+          )}
+        </Card>
+      </div>
+
+      <Card>
+        <h3 className="mb-1 font-bold text-navy">Rincian kemampuan per submateri</h3>
+        <p className="mb-3 text-xs text-slate-500">Level: Sangat baik ≥ 80% · Baik 65–79% · Cukup 50–64% · Perlu latihan &lt; 50%.</p>
+        <Table className="shadow-none">
+          <thead><tr><Th>Subtes</Th><Th>Materi</Th><Th>Submateri</Th><Th>Soal</Th><Th>Hasil</Th><Th>Capaian</Th><Th>Level</Th></tr></thead>
+          <tbody>
+            {rows.map((x) => {
+              const lv = levelOf(x.pct);
+              return (
+                <tr key={x.subtest + x.materi + x.submateri}>
+                  <Td><Badge tone="blue">{x.subtest}</Badge></Td>
+                  <Td className="text-xs">{x.materi}</Td>
+                  <Td className="text-sm font-semibold">{x.submateri}</Td>
+                  <Td>{x.n}</Td>
+                  <Td className="text-xs">{x.subtest === "TKP" ? `skor ${x.score}/${x.max}` : `${x.correct} benar`}</Td>
+                  <Td className="w-40"><div className="flex items-center gap-2"><div className="flex-1"><ProgressBar value={x.pct} max={100} tone={lv.tone === "green" ? "green" : lv.tone === "red" ? "red" : lv.tone === "amber" ? "gold" : "blue"} /></div><span className="w-10 text-right text-xs font-bold">{x.pct}%</span></div></Td>
+                  <Td><Badge tone={lv.tone}>{lv.label}</Badge></Td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </Table>
+      </Card>
+
+      <Card>
+        <h3 className="mb-2 font-bold text-navy">Capaian per materi</h3>
+        <CompetencyChart items={comp} />
+      </Card>
+    </div>
+  );
+}
+
+/** Kotak nomor soal berwarna untuk melompat ke pembahasan. */
+function NumberGrid({ review, onJump }: { review: ReviewQuestion[]; onJump: (n: number) => void }) {
+  return (
+    <Card className="no-print mb-4">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <span className="text-sm font-bold text-navy">Lompat ke soal</span>
+        <span className="flex flex-wrap gap-3 text-[11px] text-slate-500">
+          <span className="flex items-center gap-1"><span className="h-3 w-3 rounded bg-emerald-500" /> Benar / skor 5</span>
+          <span className="flex items-center gap-1"><span className="h-3 w-3 rounded bg-gold" /> TKP skor 1–4</span>
+          <span className="flex items-center gap-1"><span className="h-3 w-3 rounded bg-red-500" /> Salah</span>
+          <span className="flex items-center gap-1"><span className="h-3 w-3 rounded border border-slate-300 bg-white" /> Kosong</span>
+        </span>
+      </div>
+      <div className="grid grid-cols-10 gap-1.5 sm:grid-cols-[repeat(20,minmax(0,1fr))]">
+        {review.map((q) => {
+          const st = questionStatus(q);
+          const w = q.options.find((o) => o.id === q.chosen_option_id)?.weight;
+          return (
+            <button key={q.id} onClick={() => onJump(q.number)} title={`Soal ${q.number} (${q.subtest})`}
+              className={clsx("h-8 rounded-md text-xs font-bold transition hover:scale-105",
+                st === "benar" || (st === "tkp" && w === 5) ? "bg-emerald-500 text-white"
+                  : st === "tkp" ? "bg-gold text-navy"
+                  : st === "salah" ? "bg-red-500 text-white" : "border border-slate-300 bg-white text-slate-500")}>
+              {q.number}
+            </button>
+          );
+        })}
+      </div>
+    </Card>
   );
 }
 
@@ -224,7 +426,7 @@ function ReviewCard({ q }: { q: ReviewQuestion }) {
   const st = questionStatus(q);
   const chosen = q.options.find((o) => o.id === q.chosen_option_id);
   return (
-    <Card className="break-inside-avoid">
+    <Card className="break-inside-avoid scroll-mt-24" id={`soal-${q.number}`}>
       <div className="mb-3 flex flex-wrap items-center gap-2">
         <span className="rounded-lg bg-navy px-2.5 py-0.5 text-sm font-bold text-white">{q.number}</span>
         <Badge tone="blue">{q.subtest}</Badge>
