@@ -1345,6 +1345,19 @@ revoke execute on function public.shared_code_lookup(text), public.shared_code_f
 grant execute on function public.shared_code_lookup(text), public.shared_code_find_student(uuid, text),
   public.shared_code_claim(uuid) to service_role;
 
+-- =====================================================================
+-- GO ASN 2026 – Migrasi 6: izin service role
+-- Proyek Supabase baru tidak lagi otomatis memberi izin tabel ke service_role.
+-- Edge function admin-users dan participant-login membutuhkannya.
+-- =====================================================================
+grant usage on schema public to service_role;
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
+grant execute on all functions in schema public to service_role;
+alter default privileges in schema public grant all on tables to service_role;
+alter default privileges in schema public grant all on sequences to service_role;
+alter default privileges in schema public grant execute on functions to service_role;
+
 -- Bank soal awal GO ASN 2026 (110 soal SKD, kisi-kisi KepmenPANRB 674/2026)
 -- Dibuat otomatis oleh tools/build_seed.py. Aman dijalankan ulang (on conflict do nothing).
 insert into public.question_banks (id, name, exam_kind, category_id, description) values ('a38c55f6-192e-5b8d-8251-d86d5af287bd', 'Bank Soal SKD 2026 – Paket Awal', 'SKD', (select id from public.exam_categories where code = 'SKD'), '110 soal awal sesuai kisi-kisi KepmenPANRB 674/2026') on conflict (id) do nothing;

@@ -17,7 +17,7 @@ OUT.mkdir(exist_ok=True)
 schema, funcs, rls, storage = [(M / f).read_text() for f in [
     "20261204000001_schema.sql", "20261204000002_functions.sql",
     "20261204000003_rls_and_config.sql", "20261204000004_storage.sql"]]
-shared = (M / "20261205000005_shared_codes.sql").read_text()
+shared = (M / "20261205000005_shared_codes.sql").read_text() + "\n" + (M / "20261205000006_service_role_grants.sql").read_text()
 fn_names = sorted(set(re.findall(r"create or replace function public\.(\w+)", schema + funcs + shared)))
 
 reset = ["-- Bersihkan sisa percobaan sebelumnya (aman untuk proyek baru).",
