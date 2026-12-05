@@ -2,7 +2,7 @@ import { BadgeCheck, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-reac
 import { useState, type FormEvent } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Logo } from "@/components/AppLayout";
-import { BrandWordmark, HeroIllustration } from "@/components/Brand";
+import { BrandWordmark } from "@/components/Brand";
 import { Alert, Button, Field, Input, Tabs } from "@/components/ui";
 import { homePath, useAuth } from "@/context/AuthContext";
 
@@ -56,7 +56,6 @@ export default function Login() {
         <div className="absolute -bottom-32 -left-16 h-96 w-96 rounded-full bg-gold/20 blur-3xl" />
         <Logo light />
         <div className="relative">
-          <HeroIllustration className="mb-4 w-full max-w-md" />
           <BrandWordmark light size="lg" className="mb-3" />
           <h1 className="text-4xl font-extrabold leading-tight">
             Persiapkan Dirimu,<br /><span className="text-gold">Raih Karier ASN Impianmu!</span>
@@ -80,9 +79,6 @@ export default function Login() {
             <div className="flex items-center justify-between gap-3">
               <Logo />
               <BrandWordmark size="sm" />
-            </div>
-            <div className="mt-5 rounded-2xl bg-navy px-4 pt-4">
-              <HeroIllustration className="mx-auto w-full max-w-xs" />
             </div>
           </div>
           <h2 className="text-2xl font-bold text-navy">Masuk ke GO ASN 2026</h2>
