@@ -1,0 +1,16 @@
+project_id = "go-asn-2026"
+
+[api]
+schemas = ["public"]
+
+[auth]
+site_url = "http://localhost:5173"
+enable_signup = false          # akun hanya dibuat oleh super admin
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = false
+enable_confirmations = false
+
+[functions.admin-users]
+verify_jwt = true

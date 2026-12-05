@@ -70,8 +70,8 @@ tools/          generator seed, generator gambar figural, uji otomatis
 1. **Buat proyek** di <https://supabase.com> lalu catat *Project URL*, *anon key*, dan *project ref*.
 2. **Jalankan migrasi.** Pilih salah satu:
    - Supabase CLI: `npm i -g supabase`, `supabase login`, `supabase link --project-ref <ref>`, lalu `supabase db push`.
-   - Atau buka **SQL Editor** dan jalankan isi keempat file di `supabase/migrations/` secara berurutan.
-3. **Isi bank soal awal**: jalankan isi `supabase/seed.sql` di SQL Editor (aman dijalankan ulang).
+   - Atau buka **SQL Editor** dan jalankan tiga file di `supabase/tempel_di_sql_editor/` berurutan: `1_struktur.sql`, `2_keamanan.sql`, `3_soal.sql` (masing-masing di *New query* yang kosong). Bila salah satu gagal, ulangi dari file 1.
+3. **Bank soal awal** sudah ikut di `3_soal.sql`. (Bila memakai CLI, jalankan `supabase/seed.sql`.)
 4. **Deploy Edge Function**: `supabase functions deploy admin-users`.
    Opsional: `supabase secrets set PARTICIPANT_EMAIL_DOMAIN=peserta.domainanda.id` (domain email teknis akun peserta; tidak ada email yang dikirim).
 5. **Matikan pendaftaran mandiri**: Authentication → Providers → Email → nonaktifkan *Allow new users to sign up*.
