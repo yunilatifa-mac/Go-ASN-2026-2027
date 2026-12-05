@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-canvas font-sans text-navy antialiased; }
+}
+
+.prose-goasn { @apply text-[15px] leading-relaxed text-navy; }
+.prose-goasn p { @apply my-2; }
+.prose-goasn ol { @apply my-2 list-decimal pl-6; }
+.prose-goasn ul { @apply my-2 list-disc pl-6; }
+.prose-goasn li { @apply my-0.5; }
+.prose-goasn strong { @apply font-bold; }
+.prose-goasn table { @apply my-3 w-full border-collapse text-sm; }
+.prose-goasn th, .prose-goasn td { @apply border border-slate-200 px-2 py-1; }
+.prose-goasn a { @apply text-royal underline; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
