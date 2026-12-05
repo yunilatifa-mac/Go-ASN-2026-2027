@@ -2,6 +2,7 @@ import { BadgeCheck, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-reac
 import { useState, type FormEvent } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Logo } from "@/components/AppLayout";
+import { BrandWordmark, HeroIllustration } from "@/components/Brand";
 import { Alert, Button, Field, Input, Tabs } from "@/components/ui";
 import { homePath, useAuth } from "@/context/AuthContext";
 
@@ -55,6 +56,8 @@ export default function Login() {
         <div className="absolute -bottom-32 -left-16 h-96 w-96 rounded-full bg-gold/20 blur-3xl" />
         <Logo light />
         <div className="relative">
+          <HeroIllustration className="mb-4 w-full max-w-md" />
+          <BrandWordmark light size="lg" className="mb-3" />
           <h1 className="text-4xl font-extrabold leading-tight">
             Persiapkan Dirimu,<br /><span className="text-gold">Raih Karier ASN Impianmu!</span>
           </h1>
@@ -62,18 +65,26 @@ export default function Login() {
             Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas sesuai
             KepmenPANRB Nomor 674 Tahun 2026.
           </p>
-          <ul className="mt-8 space-y-3 text-sm text-white/85">
+          <ul className="mt-6 space-y-3 text-sm text-white/85">
             <li className="flex items-center gap-3"><Timer className="h-5 w-5 text-gold" /> 110 soal SKD · 100 menit · nilai maksimal 550</li>
             <li className="flex items-center gap-3"><ShieldCheck className="h-5 w-5 text-gold" /> Penilaian otomatis di server, kunci jawaban aman</li>
             <li className="flex items-center gap-3"><BadgeCheck className="h-5 w-5 text-gold" /> Ambang batas umum & kebutuhan khusus</li>
           </ul>
         </div>
-        <p className="relative text-xs text-white/50">© 2026 GO ASN · Platform simulasi, bukan sistem resmi BKN.</p>
+        <p className="relative text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi, bukan sistem resmi BKN.</p>
       </section>
 
       <section className="flex items-center justify-center px-5 py-10">
         <div className="w-full max-w-md">
-          <div className="mb-8 lg:hidden"><Logo /></div>
+          <div className="mb-6 lg:hidden">
+            <div className="flex items-center justify-between gap-3">
+              <Logo />
+              <BrandWordmark size="sm" />
+            </div>
+            <div className="mt-5 rounded-2xl bg-navy px-4 pt-4">
+              <HeroIllustration className="mx-auto w-full max-w-xs" />
+            </div>
+          </div>
           <h2 className="text-2xl font-bold text-navy">Masuk ke GO ASN 2026</h2>
           <p className="mt-1 text-sm text-slate-500">Pilih jenis akun Anda.</p>
 

@@ -46,7 +46,7 @@ export function Logo({ light = false }: { light?: boolean }) {
       </svg>
       <div className="leading-tight">
         <div className={clsx("text-base font-extrabold tracking-tight", light ? "text-white" : "text-navy")}>GO ASN <span className="text-gold">2026</span></div>
-        <div className={clsx("text-[11px] font-medium", light ? "text-white/70" : "text-slate-500")}>Simulasi CAT CPNS</div>
+        <div className={clsx("text-[11px] font-medium", light ? "text-white/70" : "text-slate-500")}>Simulasi CAT CPNS · by <span className="font-bold tracking-wider text-gold">BUNIEDU</span></div>
       </div>
     </div>
   );
