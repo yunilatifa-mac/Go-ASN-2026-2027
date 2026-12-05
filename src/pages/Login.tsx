@@ -1,4 +1,4 @@
-import { BadgeCheck, BookOpenCheck, Library, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
+import { BadgeCheck, BookOpenCheck, Library, Sparkles, Trophy, KeyRound, ShieldCheck, Timer, UserRound } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Logo } from "@/components/AppLayout";
@@ -51,30 +51,53 @@ export default function Login() {
 
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
-      <section className="relative hidden overflow-hidden bg-navy p-12 text-white lg:flex lg:flex-col lg:justify-between">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-royal/30 blur-3xl" />
-        <div className="absolute -bottom-32 -left-16 h-96 w-96 rounded-full bg-gold/20 blur-3xl" />
+      <section className="relative hidden overflow-hidden bg-gradient-to-br from-navy via-[#13306b] to-royal p-12 text-white lg:flex lg:flex-col lg:justify-between">
+        <div className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:linear-gradient(white_1px,transparent_1px),linear-gradient(90deg,white_1px,transparent_1px)] [background-size:40px_40px]" />
+        <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-gold/25 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-40 -left-24 h-[28rem] w-[28rem] rounded-full bg-royal/40 blur-3xl" />
         <Logo light />
         <div className="relative">
-          <BrandWordmark light size="lg" className="mb-3" />
-          <h1 className="text-4xl font-extrabold leading-tight">
-            Persiapkan Dirimu,<br /><span className="text-gold">Raih Karier ASN Impianmu!</span>
+          <BrandWordmark light size="lg" className="mb-3 block" />
+          <div />
+          <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold">
+            <Sparkles className="h-3.5 w-3.5" /> Kisi-kisi terbaru · KepmenPANRB 674/2026
+          </span>
+          <h1 className="mt-4 text-[2.6rem] font-extrabold leading-[1.1] tracking-tight">
+            Persiapkan Dirimu,<br /><span className="bg-gradient-to-r from-gold to-amber-200 bg-clip-text text-transparent">Raih Karier ASN Impianmu!</span>
           </h1>
           <p className="mt-4 max-w-md text-white/75">
-            Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas sesuai
-            KepmenPANRB Nomor 674 Tahun 2026, <span className="font-semibold text-gold">disertai pembahasan dan analisis kemampuan</span>.
+            Simulasi CAT SKD dan SKB dengan jumlah soal, durasi, pembobotan, dan nilai ambang batas yang sama seperti ujian sesungguhnya.
           </p>
-          <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-gold px-4 py-1.5 text-sm font-bold text-navy shadow">
-            <Library className="h-4 w-4" /> 1.100 soal SKD sesuai kisi-kisi terbaru
-          </p>
-          <ul className="mt-6 space-y-3 text-sm text-white/85">
-            <li className="flex items-center gap-3"><Timer className="h-5 w-5 text-gold" /> 10 paket simulasi · 110 soal per paket · 100 menit · nilai maksimal 550</li>
-            <li className="flex items-center gap-3"><ShieldCheck className="h-5 w-5 text-gold" /> Penilaian otomatis di server, kunci jawaban aman</li>
-            <li className="flex items-center gap-3"><BadgeCheck className="h-5 w-5 text-gold" /> Ambang batas umum & kebutuhan khusus</li>
-            <li className="flex items-center gap-3"><BookOpenCheck className="h-5 w-5 text-gold" /> Disertai pembahasan soal & analisis kemampuan per materi</li>
+
+          <div className="mt-7 grid max-w-lg grid-cols-3 gap-3">
+            {[
+              { n: "1.100", l: "soal SKD" },
+              { n: "10", l: "paket simulasi" },
+              { n: "100", l: "menit per paket" },
+            ].map((x) => (
+              <div key={x.l} className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+                <div className="text-3xl font-extrabold text-gold">{x.n}</div>
+                <div className="text-xs font-medium text-white/80">{x.l}</div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-4 flex max-w-lg items-center gap-3 rounded-2xl bg-gold px-4 py-3 text-navy shadow-lg shadow-black/20">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-navy text-gold"><BookOpenCheck className="h-5 w-5" /></span>
+            <div>
+              <div className="font-bold">Disertai pembahasan &amp; analisis kemampuan</div>
+              <div className="text-xs font-medium text-navy/75">Lihat kunci, penjelasan, dan kekuatan–kelemahan per materi setelah selesai.</div>
+            </div>
+          </div>
+
+          <ul className="mt-5 grid max-w-lg grid-cols-2 gap-x-4 gap-y-3 text-sm text-white/85">
+            <li className="flex items-center gap-2"><Timer className="h-4 w-4 shrink-0 text-gold" /> Nilai maksimal 550</li>
+            <li className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 shrink-0 text-gold" /> Kunci jawaban aman di server</li>
+            <li className="flex items-center gap-2"><BadgeCheck className="h-4 w-4 shrink-0 text-gold" /> Ambang batas umum &amp; khusus</li>
+            <li className="flex items-center gap-2"><Trophy className="h-4 w-4 shrink-0 text-gold" /> Ranking antarpeserta</li>
           </ul>
         </div>
-        <p className="relative text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi sesuai kisi-kisi terbaru 2026.</p>
+        <p className="relative mt-6 text-xs text-white/50">© 2026 BUNIEDU · GO ASN 2026 · Platform simulasi sesuai kisi-kisi terbaru 2026.</p>
       </section>
 
       <section className="flex items-center justify-center px-5 py-10">
