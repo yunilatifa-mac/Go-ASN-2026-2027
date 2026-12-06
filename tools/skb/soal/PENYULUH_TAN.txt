@@ -11,7 +11,7 @@ Q: Menurut UU 16/2006, penyuluhan adalah proses pembelajaran bagi pelaku utama d
 + mau dan mampu menolong serta mengorganisasikan dirinya untuk meningkatkan produktivitas, efisiensi usaha, pendapatan, dan kesejahteraan
 - selalu bergantung pada bantuan pemerintah
 - mengikuti perintah penyuluh tanpa pertimbangan
-- menjual hasil panen kepada pemerintah
+- menerima paket teknologi dari pemerintah apa adanya sehingga seluruh keputusan usaha tani ditentukan oleh penyuluh dan dinas pertanian setempat
 E: Penyuluhan bertujuan memberdayakan petani agar mandiri.
 ## UU 16/2006 tentang Sistem Penyuluhan | sedang
 Q: Kelembagaan penyuluhan pemerintah di tingkat kecamatan adalah ………
@@ -24,13 +24,13 @@ E: Balai Penyuluhan berada di tingkat kecamatan sebagai tempat pertemuan penyulu
 Q: Metode penyuluhan dengan mendatangi petani secara langsung di rumah atau lahannya disebut ………
 + kunjungan (pendekatan perorangan)
 - kampanye massal
-- pameran
+- temu karya (pertemuan kelompok besar)
 - siaran radio
 E: Kunjungan rumah/lahan adalah metode pendekatan perorangan.
 ## Metode penyuluhan | sedang
 Q: Metode penyuluhan yang memperlihatkan secara nyata cara atau hasil penerapan teknologi di lahan petani disebut ………
 + demonstrasi (demplot/demfarm)
-- ceramah
+- kursus tani (pelatihan di kelas)
 - leaflet
 - surat kabar
 E: Demonstrasi meyakinkan petani melalui bukti nyata di lapangan.
@@ -39,14 +39,14 @@ Q: Penyuluh ingin memperkenalkan varietas baru kepada ribuan petani di satu kabu
 + pendekatan massal melalui media seperti radio, media sosial, dan pameran
 - kunjungan perorangan ke setiap petani
 - diskusi kelompok kecil di satu desa saja
-- magang di lembaga penelitian
+- kunjungan perorangan dari rumah ke rumah oleh penyuluh di setiap desa binaan
 E: Pendekatan massal menjangkau banyak sasaran untuk tahap pengenalan inovasi.
 ## Metode penyuluhan | sedang
 Q: Sekolah Lapang merupakan metode penyuluhan yang menekankan ………
 + belajar dari pengalaman langsung di lahan dengan petani sebagai pelaku utama
 - ceramah di ruang kelas tanpa praktik
 - pembagian bantuan alat pertanian
-- ujian tertulis bagi petani
+- pembagian paket sarana produksi gratis disertai kewajiban petani menghadiri seminar di kota
 E: Sekolah Lapang menggunakan pendekatan pendidikan orang dewasa berbasis praktik di lapangan.
 ## Adopsi inovasi | sedang
 Q: Menurut Rogers, kelompok petani yang paling awal menerima dan mencoba inovasi baru disebut ………
@@ -66,7 +66,7 @@ E: Petani melewati lima tahap mulai dari mengetahui inovasi hingga mengonfirmasi
 Q: Petani enggan beralih ke varietas baru meskipun hasilnya lebih tinggi karena rasanya kurang disukai konsumen setempat. Sifat inovasi yang menghambat adopsi adalah ………
 + kesesuaian (compatibility) dengan kebutuhan dan nilai setempat
 - keunggulan relatif
-- kemudahan dicoba
+- ketidakrumitan (complexity) teknologi baru bagi petani yang belum pernah mencobanya
 - kemudahan diamati
 E: Inovasi yang tidak sesuai preferensi atau nilai setempat cenderung lambat diadopsi.
 ## Adopsi inovasi | sedang
@@ -87,7 +87,7 @@ E: Leaflet adalah media cetak ringkas yang mudah dibawa petani.
 Q: Prinsip pemilihan media penyuluhan yang tepat adalah ………
 + sesuai karakteristik sasaran, materi, dan ketersediaan sarana setempat
 - selalu menggunakan media digital terbaru
-- memakai media paling mahal
+- disesuaikan dengan selera penyuluh agar penyampaian materi terasa mudah baginya
 - menggunakan istilah ilmiah agar terlihat profesional
 E: Media efektif menyesuaikan sasaran dan konteks.
 ## Komunikasi pertanian | sedang
@@ -95,14 +95,14 @@ Q: Prinsip penyuluhan "belajar sambil berbuat" sesuai dengan karakteristik …�
 + pendidikan orang dewasa yang belajar dari pengalaman
 - pendidikan anak usia dini
 - pembelajaran hafalan
-- pelatihan militer
+- pendidikan formal di sekolah yang berbasis hafalan dan ujian tertulis
 E: Orang dewasa belajar efektif melalui pengalaman dan penerapan langsung.
 ## Komunikasi pertanian | sulit
 Q: Penyuluh menyampaikan teknologi pemupukan berimbang, tetapi petani tetap memakai urea berlebihan karena kebiasaan. Pendekatan yang paling efektif adalah ………
 + demplot pembanding bersama petani setempat dan analisis biaya–manfaat yang mudah dipahami
 - melarang petani membeli urea
 - memberikan sanksi kepada petani
-- hanya membagikan brosur
+- ceramah satu arah di balai desa tentang bahaya urea berlebih, lalu meminta kelompok menandatangani surat pernyataan
 E: Bukti langsung dan perhitungan ekonomi meyakinkan petani mengubah kebiasaan.
 ## Metode penyuluhan | sedang
 Q: Kegiatan studi banding petani ke lokasi petani lain yang berhasil menerapkan teknologi disebut ………
@@ -136,7 +136,7 @@ E: Penyuluh menyebarkan inovasi dan memfasilitasi proses belajar petani.
 Q: Pemanfaatan grup pesan instan dan video pendek oleh penyuluh untuk menyebarkan informasi teknologi kepada petani termasuk penyuluhan ………
 + berbasis media digital (cyber extension)
 - tatap muka perorangan
-- kampanye baliho
+- penyuluhan massal melalui baliho dan spanduk di jalan desa
 - magang lapangan
 E: Cyber extension memanfaatkan teknologi informasi untuk menjangkau petani lebih luas dan cepat.
 #Budi Daya Tanaman
@@ -145,14 +145,14 @@ Q: Sistem tanam padi jajar legowo 2:1 bertujuan antara lain ………
 + menambah populasi tanaman dan memanfaatkan efek tanaman pinggir
 - mengurangi jumlah tanaman per hektare
 - menghilangkan kebutuhan pupuk
-- mempersulit pemeliharaan
+- mengurangi populasi tanaman agar kebutuhan pupuk per hektare lebih rendah
 E: Jajar legowo meningkatkan populasi dan efek tanaman pinggir sehingga hasil meningkat.
 ## Tanaman pangan | sedang
 Q: Umur bibit padi sawah yang umumnya dianjurkan untuk dipindahtanamkan agar pertumbuhan optimal adalah ………
 + bibit muda sekitar 15–21 hari setelah semai
 - 45–60 hari setelah semai
 - 7 hari setelah semai
-- lebih dari 2 bulan
+- bibit berumur lebih dari dua bulan agar akarnya sudah kuat
 E: Bibit muda beradaptasi lebih cepat dan anakan lebih banyak.
 ## Tanaman pangan | sulit
 Q: Pendekatan pengelolaan tanaman terpadu (PTT) padi menekankan ………
@@ -180,7 +180,7 @@ Q: Kelebihan menggunakan benih bersertifikat dibandingkan benih asalan adalah �
 + mutu genetik dan fisiologis terjamin sehingga pertumbuhan seragam dan daya tumbuh tinggi
 - harganya selalu paling murah
 - tidak memerlukan pemupukan
-- tahan terhadap semua hama
+- harganya lebih murah dan dapat ditanam ulang dari hasil panen sendiri selama beberapa musim tanpa penurunan mutu
 E: Benih bersertifikat telah melalui pengujian mutu.
 ## Benih & pembibitan | sedang
 Q: Perbanyakan tanaman hortikultura dengan menyambung batang atas dan batang bawah disebut ………
@@ -193,7 +193,7 @@ E: Grafting menggabungkan sifat unggul batang atas dan batang bawah.
 Q: Penggunaan mulsa plastik hitam perak pada budi daya cabai bermanfaat untuk ………
 + menekan gulma, menjaga kelembapan tanah, dan mengurangi serangan hama tertentu
 - meningkatkan suhu tanah secara ekstrem
-- mengganti kebutuhan pupuk
+- menggantikan seluruh kebutuhan penyiraman dan pemupukan susulan selama musim tanam
 - mempercepat panen dalam seminggu
 E: Mulsa menekan gulma, mengatur suhu dan kelembapan, serta memantulkan cahaya yang mengurangi hama.
 ## Hortikultura | sedang
@@ -208,13 +208,13 @@ Q: Petani bawang merah di dataran rendah sering gagal karena curah hujan tinggi.
 + mengatur waktu tanam pada musim kemarau, memperbaiki drainase bedengan, dan memilih varietas yang sesuai
 - menanam di musim hujan dengan bedengan rendah
 - menambah dosis pupuk nitrogen berlipat
-- menghentikan penyiraman sama sekali
+- menanam serentak pada puncak musim hujan agar kebutuhan air tercukupi tanpa perlu penyiraman maupun perbaikan saluran
 E: Bawang merah rentan genangan sehingga pengaturan waktu tanam dan drainase penting.
 ## Panen & pascapanen | sedang
 Q: Penanganan pascapanen sayuran yang tepat untuk mempertahankan kesegaran adalah ………
 + sortasi, pembersihan, pengemasan yang baik, dan penyimpanan pada suhu rendah
 - menumpuk sayuran di bawah sinar matahari
-- menyiram sayuran dengan air kotor
+- mencuci sayuran dengan air bekas lalu mengemasnya rapat ketika masih hangat dan lembap
 - mengemas rapat dalam keadaan basah dan panas
 E: Penanganan pascapanen yang baik menekan susut dan menjaga mutu.
 ## Panen & pascapanen | sedang
@@ -222,12 +222,12 @@ Q: Panen padi dianjurkan saat ………
 + sekitar 90–95% gabah pada malai telah menguning
 - seluruh daun masih hijau
 - gabah telah rontok sendiri
-- tanaman baru berbunga
+- tanaman baru berbunga dan sebagian besar malai masih berwarna hijau
 E: Panen tepat waktu mengurangi kehilangan hasil dan menjaga mutu gabah.
 ## Panen & pascapanen | sedang
 Q: Penggunaan mesin pemanen padi kombinasi (combine harvester) bermanfaat terutama untuk ………
 + mengurangi kehilangan hasil dan mempercepat panen
-- menambah jumlah anakan padi
+- meningkatkan populasi anakan dan mempercepat pengisian bulir padi
 - memperbaiki kesuburan tanah
 - menggantikan kebutuhan benih
 E: Mekanisasi panen menekan susut hasil dan waktu kerja.
@@ -241,21 +241,21 @@ E: Tumpang sari meningkatkan efisiensi lahan dan menekan risiko gagal panen.
 ## Tanaman pangan | sedang
 Q: Pergiliran tanaman (rotasi) padi dengan palawija bermanfaat untuk ………
 + memutus siklus hidup hama dan penyakit serta memperbaiki kesuburan tanah
-- menambah serangan hama
+- meningkatkan populasi hama karena tersedia inang sepanjang tahun di lahan yang sama
 - mengurangi pendapatan petani
 - membuat tanah menjadi masam
 E: Rotasi tanaman memutus siklus OPT dan memperbaiki sifat tanah.
 ## Hortikultura | sedang
 Q: Pemangkasan pada tanaman buah bertujuan antara lain ………
 + membentuk tajuk, merangsang pembungaan, dan mengurangi kelembapan yang memicu penyakit
-- mematikan tanaman tua
+- menghentikan seluruh pembentukan bunga baru agar energi tanaman terpusat pada pertumbuhan batang dan daun
 - menghentikan pertumbuhan buah
 - mengurangi kebutuhan cahaya
 E: Pemangkasan memperbaiki sirkulasi udara, cahaya, dan produktivitas.
 ## Benih & pembibitan | sedang
 Q: Perlakuan benih sebelum tanam (seed treatment) bertujuan untuk ………
 + melindungi benih dari hama dan penyakit awal serta meningkatkan daya tumbuh
-- mengganti pemupukan
+- mengganti kebutuhan pemupukan dasar sehingga tanaman tidak perlu dipupuk lagi
 - membuat benih cepat busuk
 - mengurangi jumlah benih yang tumbuh
 E: Perlakuan benih melindungi kecambah pada fase awal.
@@ -263,7 +263,7 @@ E: Perlakuan benih melindungi kecambah pada fase awal.
 Q: Metode intensifikasi padi SRI (System of Rice Intensification) dicirikan oleh ………
 + bibit muda ditanam satu per lubang dengan jarak lebar dan pengairan berselang (macak-macak)
 - bibit tua banyak per lubang dengan genangan terus-menerus
-- penanaman tanpa pengairan sama sekali
+- pemindahan bibit berumur tua secara berumpun, rapat, dan selalu digenangi air setinggi mungkin
 - penggunaan pestisida terjadwal setiap hari
 E: SRI menghemat air dan benih serta memaksimalkan pertumbuhan anakan.
 ## Benih & pembibitan | sedang
@@ -278,7 +278,7 @@ Q: Jarak tanam yang terlalu rapat pada tanaman jagung dapat menyebabkan ……�
 + persaingan cahaya dan hara sehingga tongkol kecil
 - tongkol menjadi lebih besar
 - kebutuhan pupuk menurun drastis
-- tanaman bebas penyakit
+- tanaman lebih tahan rebah sehingga hasil per batang meningkat
 E: Populasi berlebih meningkatkan persaingan antartanaman.
 #Tanah, Pupuk & Air
 ## Kesuburan tanah & pH | sedang
@@ -335,7 +335,7 @@ Q: Manfaat utama pupuk organik bagi tanah adalah ………
 + memperbaiki struktur tanah, meningkatkan kemampuan menahan air, dan aktivitas mikroba
 - langsung menyediakan hara dalam jumlah sangat tinggi
 - mematikan seluruh organisme tanah
-- membuat tanah menjadi padat
+- meningkatkan keasaman tanah secara cepat sehingga mikroba patogen ikut mati di lahan
 E: Bahan organik memperbaiki sifat fisik, kimia, dan biologi tanah.
 ## Pupuk organik | sedang
 Q: Proses penguraian bahan organik oleh mikroorganisme menjadi pupuk disebut ………
@@ -362,7 +362,7 @@ E: Terasering mengurangi erosi pada lahan berlereng.
 Q: Penyuluh menemukan petani di lahan berlereng mengolah tanah searah kemiringan. Saran yang paling tepat adalah ………
 + mengolah tanah dan menanam mengikuti garis kontur serta menanam tanaman penguat teras
 - terus mengolah searah lereng agar air cepat turun
-- membakar sisa tanaman setelah panen
+- membuat saluran air tegak lurus kontur agar air hujan cepat mengalir ke bawah lereng
 - membiarkan lahan terbuka tanpa tanaman penutup
 E: Pengolahan menurut kontur memperlambat aliran permukaan dan menekan erosi.
 ## Irigasi & konservasi | sedang
@@ -377,14 +377,14 @@ Q: Rencana Definitif Kebutuhan Kelompok (RDKK) dalam penyaluran pupuk bersubsidi
 + rencana kebutuhan pupuk dan sarana produksi anggota kelompok tani selama satu musim/tahun
 - daftar harga pupuk nonsubsidi
 - daftar pegawai dinas pertanian
-- jadwal panen nasional
+- jadwal penyaluran benih unggul dari pusat beserta nama pedagang yang ditunjuk untuk menjualnya
 E: RDKK disusun kelompok tani sebagai dasar alokasi pupuk bersubsidi.
 ## Pupuk organik | sedang
 Q: Pupuk hayati mengandung ………
 + mikroorganisme hidup yang membantu penyediaan hara bagi tanaman
 - bahan kimia sintetis konsentrasi tinggi
 - logam berat
-- pestisida
+- hormon sintetis dan zat perangsang buah yang disemprotkan ke daun tanaman
 E: Pupuk hayati berisi mikroba seperti penambat N atau pelarut P.
 #Perlindungan Tanaman
 ## Organisme pengganggu tumbuhan | sedang
@@ -405,13 +405,13 @@ E: Serangan penggerek batang pada fase generatif menimbulkan beluk.
 Q: Prinsip pengendalian hama terpadu (PHT) adalah ………
 + budi daya tanaman sehat, pelestarian musuh alami, pengamatan rutin, dan petani sebagai ahli PHT
 - penyemprotan pestisida terjadwal tanpa pengamatan
-- pemusnahan semua serangga di lahan
+- penanaman satu varietas secara terus-menerus dengan pemupukan nitrogen tinggi agar tanaman cepat tumbuh
 - penggunaan satu cara pengendalian saja
 E: PHT memadukan berbagai cara pengendalian berdasarkan pengamatan ekosistem.
 ## Pengendalian hama terpadu | sedang
 Q: Dalam PHT, pestisida kimia digunakan apabila ………
 + populasi hama melampaui ambang ekonomi dan cara lain tidak efektif
-- tanaman baru ditanam
+- tanaman baru ditanam sebagai langkah pencegahan meskipun belum ada hama terlihat
 - ada satu ekor hama terlihat
 - tetangga juga menyemprot
 E: Pestisida adalah pilihan terakhir setelah ambang ekonomi terlampaui.
@@ -426,7 +426,7 @@ E: Musuh alami membantu menekan populasi hama secara alami.
 Q: Pengamatan menunjukkan populasi wereng masih di bawah ambang ekonomi, tetapi musuh alami melimpah. Rekomendasi yang tepat adalah ………
 + belum perlu menyemprot insektisida dan terus memantau populasi
 - segera menyemprot insektisida spektrum luas
-- membakar tanaman
+- menambah dosis pupuk nitrogen agar tanaman cepat tumbuh melampaui serangan
 - memanen lebih awal
 E: Musuh alami dapat mengendalikan hama; penyemprotan justru mematikan musuh alami.
 ## Pengendalian hama terpadu | sedang
@@ -434,7 +434,7 @@ Q: Pengendalian tikus sawah secara serentak dengan gropyokan, pengemposan, dan s
 + terpadu secara mekanis dan kultur teknis berbasis kelompok
 - biologi dengan virus
 - kimia sistemik
-- genetik
+- pengendalian hayati menggunakan agens patogen yang disebarkan oleh petugas
 E: Pengendalian tikus efektif bila dilakukan serentak dalam hamparan.
 ## Pestisida yang bijak | sedang
 Q: Penggunaan pestisida yang bijaksana menerapkan prinsip "6 tepat", antara lain ………
@@ -453,7 +453,7 @@ E: Tekanan seleksi berulang memicu hama menjadi kebal.
 ## Pestisida yang bijak | sedang
 Q: Alat pelindung diri yang wajib digunakan saat menyemprot pestisida adalah ………
 + masker, sarung tangan, baju lengan panjang, dan sepatu bot
-- topi saja
+- topi lebar dan kacamata hitam saja karena penyemprotan dilakukan pagi hari
 - sandal dan kaos oblong
 - tidak perlu APD bila pagi hari
 E: APD melindungi penyemprot dari paparan bahan berbahaya.
@@ -468,21 +468,21 @@ E: Penyakit blas disebabkan jamur Pyricularia oryzae.
 Q: Strategi adaptasi petani menghadapi kemarau panjang akibat perubahan iklim adalah ………
 + menggunakan varietas tahan kekeringan, mengatur kalender tanam, dan memanen air hujan
 - menanam varietas yang butuh banyak air
-- membakar lahan sebelum tanam
+- mengganti seluruh tanaman pangan dengan tanaman tahunan yang membutuhkan pengairan rutin
 - menambah luas sawah tadah hujan tanpa pengairan
 E: Adaptasi meliputi varietas toleran, penyesuaian waktu tanam, dan konservasi air.
 ## Dampak perubahan iklim | sulit
 Q: Informasi yang membantu penyuluh dan petani menentukan awal musim tanam berdasarkan prakiraan iklim adalah ………
 + kalender tanam terpadu dan informasi prakiraan musim
 - daftar harga pasar
-- jadwal posyandu
+- daftar harga eceran tertinggi pupuk dan jadwal libur nasional
 - data jumlah penduduk
 E: Kalender tanam memadukan data iklim dan sumber daya untuk menentukan waktu tanam.
 ## Organisme pengganggu tumbuhan | sedang
 Q: Gulma merugikan tanaman budi daya terutama karena ………
 + bersaing dalam memperoleh air, hara, cahaya, dan ruang
 - menambah unsur hara tanah
-- menarik musuh alami
+- menghasilkan zat pengatur tumbuh yang mempercepat pembungaan tanaman
 - melindungi tanaman dari angin
 E: Gulma berkompetisi dengan tanaman utama.
 ## Pengendalian hama terpadu | sedang
@@ -504,13 +504,13 @@ E: Gapoktan menghimpun kelompok tani untuk kerja sama ekonomi.
 Q: Fungsi kelompok tani meliputi ………
 + kelas belajar, wahana kerja sama, dan unit produksi
 - lembaga penegak hukum
-- penyalur kredit bank
+- lembaga pengatur harga gabah dan penyalur kredit bank kepada petani
 - pengatur harga nasional
 E: Kelompok tani berfungsi sebagai kelas belajar, wahana kerja sama, dan unit produksi.
 ## Kelompok tani & gapoktan | sulit
 Q: Kelompok tani tidak aktif dan pertemuan jarang dilakukan. Langkah penyuluh yang paling tepat adalah ………
 + memfasilitasi musyawarah anggota untuk menyusun rencana kegiatan yang sesuai kebutuhan bersama
-- membubarkan kelompok tani
+- melaporkan kelompok kepada dinas agar bantuan dihentikan sampai pengurus diganti seluruhnya
 - mengambil alih kepengurusan kelompok
 - hanya berkunjung saat ada bantuan
 E: Penumbuhan kelompok dilakukan dengan partisipasi anggota berdasarkan kebutuhan nyata.
@@ -567,7 +567,7 @@ E: KUR membantu akses permodalan usaha mikro dan kecil termasuk petani.
 Q: Kelembagaan ekonomi petani yang berbadan hukum dan dibentuk untuk mengelola usaha secara lebih profesional, misalnya koperasi tani atau korporasi petani, bertujuan ………
 + meningkatkan posisi tawar dan skala usaha petani
 - mengurangi jumlah petani
-- membatasi akses pasar
+- menurunkan posisi tawar petani dan memperkecil skala usahanya
 - menggantikan peran penyuluh
 E: Kelembagaan ekonomi meningkatkan efisiensi dan posisi tawar petani.
 ## Pemasaran & kemitraan | sulit
@@ -575,7 +575,7 @@ Q: Harga cabai di tingkat petani anjlok saat panen raya. Strategi yang paling te
 + mengatur pola tanam antarwilayah, mengembangkan pengolahan, dan memperluas akses pasar
 - menghentikan budi daya cabai selamanya
 - menjual semua hasil sekaligus saat harga terendah
-- membuang hasil panen
+- menyimpan seluruh hasil panen di gudang terbuka sampai harga naik tanpa pengolahan
 E: Pengaturan pasokan dan diversifikasi produk mengurangi fluktuasi harga.
 ## Analisis usaha tani | sedang
 Q: Pendapatan bersih usaha tani dihitung dengan ………
@@ -589,7 +589,7 @@ Q: Peran penyuluh dalam program asuransi pertanian adalah ………
 + menyosialisasikan, membantu pendaftaran, dan memverifikasi kerusakan bersama petugas terkait
 - menetapkan besaran premi secara sepihak
 - membayar premi seluruh petani
-- menolak klaim petani
+- menetapkan besaran premi dan memutuskan sendiri klaim petani yang layak dibayar tanpa verifikasi lapangan
 E: Penyuluh memfasilitasi petani agar mengakses perlindungan asuransi.
 ## Kelompok tani & gapoktan | sedang
 Q: Kelas kemampuan kelompok tani dari terendah ke tertinggi adalah ………
@@ -610,7 +610,7 @@ E: Programa penyuluhan disusun setiap tahun di tingkat desa, kecamatan, kabupate
 Q: Penyusunan programa penyuluhan yang baik dilakukan secara ………
 + partisipatif bersama petani berdasarkan potensi dan masalah wilayah
 - sepihak oleh penyuluh di kantor
-- menyalin programa tahun lalu
+- meniru dokumen kabupaten lain agar cepat selesai tanpa musyawarah
 - mengikuti keinginan pedagang saprodi
 E: Partisipasi petani menjamin programa sesuai kebutuhan.
 ## Programa penyuluhan | sulit
@@ -618,7 +618,7 @@ Q: Langkah awal penyusunan programa penyuluhan adalah ………
 + mengumpulkan data keadaan wilayah dan menganalisis potensi serta masalahnya
 - menetapkan anggaran tanpa data
 - menyusun laporan akhir tahun
-- membagikan bantuan alat
+- menetapkan besaran anggaran dan jenis bantuan alat terlebih dahulu tanpa memerlukan data wilayah
 E: Programa disusun dari analisis keadaan, lalu tujuan, masalah, dan rencana kegiatan.
 ## Rencana kerja penyuluh | sedang
 Q: Jadwal kegiatan penyuluh yang disusun berdasarkan programa penyuluhan untuk satu tahun disebut ………
@@ -639,7 +639,7 @@ Q: Evaluasi penyuluhan bertujuan untuk ………
 + mengetahui tingkat keberhasilan kegiatan dan menjadi bahan perbaikan
 - mencari kesalahan petani
 - menentukan gaji penyuluh semata
-- menggantikan programa
+- menentukan peringkat penyuluh terbaik untuk diberikan hadiah oleh kepala dinas
 E: Evaluasi menilai capaian dan memberi umpan balik perbaikan.
 ## Monitoring & evaluasi | sedang
 Q: Perubahan perilaku petani yang diharapkan dari penyuluhan meliputi aspek ………
@@ -651,14 +651,14 @@ E: Penyuluhan bertujuan mengubah pengetahuan, sikap, dan keterampilan.
 ## Monitoring & evaluasi | sulit
 Q: Indikator dampak (outcome) yang paling tepat untuk menilai keberhasilan program penyuluhan pemupukan berimbang adalah ………
 + peningkatan produktivitas dan efisiensi biaya pupuk pada petani sasaran
-- jumlah leaflet yang dicetak
+- jumlah leaflet yang dicetak dan banyaknya undangan pertemuan yang dikirim kepada petani
 - jumlah pertemuan yang diadakan
 - jumlah undangan yang dikirim
 E: Outcome menunjukkan manfaat nyata bagi petani, bukan sekadar kegiatan.
 ## Data & pelaporan | sedang
 Q: Data luas tanam, luas panen, dan produktivitas yang dikumpulkan penyuluh bermanfaat untuk ………
 + perencanaan program dan pengambilan kebijakan pertanian
-- menentukan jumlah penduduk
+- kepentingan pribadi penyuluh untuk dipublikasikan di media sosial
 - keperluan pribadi penyuluh
 - dijual kepada pihak swasta
 E: Data lapangan yang akurat menjadi dasar perencanaan.
@@ -666,7 +666,7 @@ E: Data lapangan yang akurat menjadi dasar perencanaan.
 Q: Laporan kegiatan penyuluh yang baik harus ………
 + berdasarkan fakta lapangan, tepat waktu, dan disertai data pendukung
 - menyalin laporan bulan sebelumnya
-- melebih-lebihkan hasil
+- disusun dari ingatan penyuluh di akhir tahun dengan hasil yang dilebih-lebihkan
 - dibuat tanpa kunjungan lapangan
 E: Laporan yang akurat mendukung akuntabilitas penyuluhan.
 ## Programa penyuluhan | sedang
@@ -687,7 +687,7 @@ E: Data awal diperlukan sebagai pembanding hasil program.
 Q: Kunjungan penyuluh ke kelompok tani yang dijadwalkan secara teratur bertujuan ………
 + menjaga kesinambungan pembinaan dan pemecahan masalah petani
 - mengawasi pembayaran pajak
-- menagih utang petani
+- memastikan petani hanya membeli sarana produksi dari kios milik kenalan penyuluh
 - mencari tenaga kerja
 E: Kunjungan berkala memastikan pendampingan berkelanjutan.
 ## Programa penyuluhan | sedang
@@ -695,12 +695,12 @@ Q: Penyuluh swadaya berasal dari ………
 + petani atau warga masyarakat yang dengan kesadaran sendiri menjadi penyuluh
 - pegawai negeri dinas pertanian
 - pegawai perusahaan swasta
-- anggota TNI
+- pegawai pemerintah daerah yang diangkat khusus dan digaji melalui anggaran dinas pertanian
 E: Penyuluh swadaya adalah pelaku utama yang berhasil dan bersedia menyuluh.
 ## Data & pelaporan | sedang
 Q: Penyuluh menemukan serangan hama yang meluas di wilayah binaannya. Tindakan pelaporan yang tepat adalah ………
 + segera melaporkan kepada petugas pengendali OPT dan dinas terkait disertai data luas serangan
-- menunggu laporan bulanan berikutnya
+- menunggu laporan bulanan berikutnya agar data serangan terkumpul lengkap sebelum dilaporkan ke dinas
 - tidak melapor agar tidak dianggap gagal
 - hanya memberitahu petani yang terkena
 E: Pelaporan cepat memungkinkan pengendalian serentak sebelum meluas.

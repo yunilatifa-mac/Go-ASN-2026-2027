@@ -25,7 +25,7 @@ Q: Penggunaan pusat data nasional dan jaringan intra pemerintah secara bersama-s
 + mewujudkan efisiensi dan keterpaduan infrastruktur SPBE serta mengurangi duplikasi belanja TI
 - memberikan kebebasan setiap instansi membangun pusat data sendiri
 - menghapus kewajiban keamanan informasi di setiap instansi
-- memindahkan seluruh pegawai TI ke instansi pusat
+- mengalihkan pengelolaan seluruh aplikasi daerah kepada pihak swasta agar instansi tidak lagi menanggung biaya
 E: Infrastruktur SPBE nasional yang dipakai bersama mencegah duplikasi, menghemat anggaran, dan memudahkan integrasi layanan.
 ## Satu Data Indonesia | sedang
 Q: Kebijakan tata kelola data pemerintah untuk menghasilkan data yang akurat, mutakhir, terpadu, dapat dipertanggungjawabkan, dan mudah diakses dikenal dengan ………
@@ -94,7 +94,7 @@ E: SLA menetapkan target layanan yang terukur seperti ketersediaan dan waktu res
 Q: Gangguan aplikasi kepegawaian terjadi berulang setiap akhir bulan. Setelah layanan dipulihkan, langkah yang paling tepat adalah ………
 + melakukan problem management untuk menemukan dan menghilangkan akar penyebab gangguan
 - terus memulihkan layanan setiap kali gangguan terjadi
-- menghentikan layanan aplikasi pada akhir bulan
+- menambah kapasitas server setiap akhir bulan tanpa mencatat atau menganalisis insiden yang terjadi
 - mengganti seluruh perangkat server tanpa analisis
 E: Gangguan berulang menandakan adanya masalah mendasar yang harus dianalisis melalui problem management.
 ## Tata kelola TI | sedang
@@ -573,7 +573,7 @@ E: SQL injection memanfaatkan masukan yang tidak divalidasi untuk memanipulasi k
 ## Ancaman siber & malware | sedang
 Q: Cara pencegahan paling efektif terhadap SQL injection pada aplikasi web adalah ………
 + menggunakan parameterized query/prepared statement dan validasi masukan
-- memperbesar kapasitas server
+- mengenkripsi seluruh tampilan halaman dan mengganti nama tabel basis data secara berkala
 - menyembunyikan alamat URL aplikasi
 - mengganti warna tampilan formulir
 E: Prepared statement memisahkan data dari perintah SQL sehingga masukan tidak dieksekusi sebagai kode.
@@ -617,7 +617,7 @@ Q: Server instansi terindikasi terinfeksi ransomware. Langkah pertama yang palin
 + mengisolasi server dari jaringan lalu melaporkan kepada tim tanggap insiden
 - membayar tebusan agar data segera kembali
 - mematikan seluruh komputer kantor tanpa laporan
-- menghapus semua log agar tidak menyebar
+- menyalin seluruh data dari server terinfeksi ke komputer lain agar pekerjaan dapat dilanjutkan
 E: Isolasi mencegah penyebaran, lalu penanganan insiden dilakukan oleh tim yang berwenang dengan menjaga bukti.
 ## Penanganan insiden & cadangan data | sedang
 Q: Lembaga negara yang menjadi koordinator nasional di bidang keamanan siber dan sandi di Indonesia adalah ………
@@ -653,7 +653,7 @@ Q: Seorang pengguna tidak dapat mengakses internet, sedangkan rekan di ruangan y
 + memeriksa kabel/koneksi Wi-Fi dan konfigurasi IP pada komputer pengguna tersebut
 - mengganti router utama kantor
 - menghubungi penyedia internet
-- memformat ulang server
+- melaporkan gangguan jaringan seluruh gedung kepada penyedia internet dan meminta penggantian perangkat
 E: Karena gangguan hanya pada satu komputer, pemeriksaan dimulai dari perangkat dan konfigurasi pengguna.
 ## Helpdesk & troubleshooting | sedang
 Q: Komputer pengguna mendapat alamat IP 169.254.x.x. Hal ini paling mungkin menunjukkan ………
@@ -667,7 +667,7 @@ Q: Banyak tiket helpdesk melaporkan masalah yang sama tentang cara reset kata sa
 + menyediakan layanan reset mandiri dan basis pengetahuan untuk pengguna
 - menambah petugas helpdesk tanpa analisis
 - menolak tiket dengan masalah yang sama
-- menonaktifkan fitur kata sandi
+- meminta pengguna mencatat kata sandi di kertas agar tidak lupa lagi
 E: Layanan mandiri dan knowledge base mengurangi tiket berulang dan mempercepat penyelesaian.
 ## Helpdesk & troubleshooting | sedang
 Q: Tingkatan dukungan pertama yang menerima laporan pengguna dan menyelesaikan masalah sederhana disebut ………

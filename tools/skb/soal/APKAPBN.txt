@@ -16,7 +16,7 @@ E: Tahun anggaran APBN dimulai 1 Januari dan berakhir 31 Desember.
 ## Siklus APBN | sedang
 Q: Urutan siklus APBN yang tepat adalah ………
 + perencanaan dan penganggaran, penetapan, pelaksanaan, pelaporan, pemeriksaan dan pertanggungjawaban
-- pelaksanaan, perencanaan, penetapan, pemeriksaan, pelaporan
+- perencanaan, penetapan, penganggaran dan pelaksanaan, pemeriksaan, pelaporan dan pertanggungjawaban kepada DPR
 - penetapan, perencanaan, pelaporan, pelaksanaan, pemeriksaan
 - pemeriksaan, perencanaan, pelaksanaan, penetapan, pelaporan
 E: Siklus APBN berawal dari perencanaan dan penganggaran hingga pertanggungjawaban.
@@ -74,7 +74,7 @@ Q: Klasifikasi anggaran menurut organisasi, fungsi, dan jenis belanja (ekonomi) 
 + memudahkan pengendalian, analisis, dan pertanggungjawaban penggunaan anggaran
 - memperbesar jumlah anggaran setiap tahun
 - menghindari pemeriksaan oleh BPK
-- menggantikan fungsi DIPA
+- menyederhanakan pencatatan sehingga satker tidak lagi wajib menyusun laporan realisasi
 E: Klasifikasi anggaran memberikan informasi siapa yang menggunakan, untuk fungsi apa, dan jenis pengeluarannya.
 ## Klasifikasi anggaran | sedang
 Q: Pembayaran gaji dan tunjangan PNS di satuan kerja dibebankan pada ………
@@ -94,7 +94,7 @@ E: Perubahan rincian anggaran dilakukan melalui mekanisme revisi anggaran.
 Q: Pergeseran anggaran yang menambah atau mengurangi pagu total suatu program antarunit eselon I umumnya ………
 + memerlukan persetujuan pada tingkat kewenangan yang lebih tinggi dan dapat melibatkan DPR sesuai ketentuan
 - cukup ditetapkan bendahara pengeluaran
-- tidak memerlukan dokumen apa pun
+- cukup ditetapkan oleh bendahara pengeluaran dengan surat pernyataan tanggung jawab mutlak yang ditandatangani PPK satker
 - dapat dilakukan setelah tahun anggaran berakhir
 E: Revisi yang mengubah pagu program memiliki kewenangan dan persyaratan lebih ketat dibanding pergeseran dalam satu kegiatan.
 ## Siklus APBN | sedang
@@ -136,7 +136,7 @@ E: GUP (Ganti Uang Persediaan) mengisi kembali UP yang telah digunakan.
 ## UP/TUP & GUP | sulit
 Q: Satker membutuhkan dana untuk kegiatan mendesak yang melebihi sisa UP. Mekanisme yang tepat adalah ………
 + mengajukan Tambahan Uang Persediaan (TUP) yang harus dipertanggungjawabkan dalam batas waktu tertentu
-- meminjam uang pribadi pegawai
+- meminjam dana dari rekening penerimaan negara bukan pajak yang belum disetor, lalu menggantinya setelah UP diisi kembali
 - menunda pembayaran sampai tahun berikutnya
 - menggunakan dana titipan pihak ketiga
 E: TUP diberikan untuk kebutuhan mendesak melebihi UP dan wajib dipertanggungjawabkan paling lama satu bulan sesuai ketentuan.
@@ -200,7 +200,7 @@ E: PP 71/2010 menetapkan SAP berbasis akrual; PP 24/2005 adalah SAP berbasis kas
 ## SAP berbasis akrual | sedang
 Q: Laporan keuangan kementerian/lembaga berbasis akrual terdiri atas ………
 + Laporan Realisasi Anggaran, Neraca, Laporan Operasional, Laporan Perubahan Ekuitas, dan Catatan atas Laporan Keuangan
-- Laporan Arus Kas, Neraca, dan Laporan Laba Rugi
+- Laporan Laba Rugi, Laporan Arus Kas, Neraca, Laporan Perubahan Modal, serta laporan kinerja pegawai sebagai lampiran wajib
 - Laporan Realisasi Anggaran dan Laporan Kinerja saja
 - Neraca, Laporan Arus Kas, dan Laporan Perubahan SAL
 E: K/L menyusun LRA, Neraca, LO, LPE, dan CaLK; Laporan Arus Kas disusun oleh BUN.
@@ -251,7 +251,7 @@ Q: Penyusutan aset tetap selama satu tahun mempengaruhi laporan keuangan dengan 
 + menambah beban di Laporan Operasional dan mengurangi nilai aset tetap di neraca, tanpa memengaruhi LRA
 - menambah belanja modal di LRA
 - menambah pendapatan di Laporan Operasional
-- mengurangi kas di neraca
+- mengurangi kas dan menambah belanja barang di LRA sebesar nilai penyusutan pada tahun anggaran yang sama dengan pembeliannya
 E: Penyusutan adalah beban nonkas: dicatat di LO dan akumulasi penyusutan di neraca, tidak tercermin di LRA.
 ## Rekonsiliasi | sedang
 Q: Kegiatan mencocokkan data transaksi keuangan satker dengan data KPPN untuk memastikan kesamaan pencatatan disebut ………
@@ -271,7 +271,7 @@ E: SAKTI (Sistem Aplikasi Keuangan Tingkat Instansi) digunakan satker K/L.
 Q: Hasil rekonsiliasi menunjukkan realisasi belanja di SAKTI lebih kecil daripada data SP2D KPPN. Penyebab yang paling mungkin adalah ………
 + ada SP2D yang belum direkam atau belum di-posting dalam pembukuan satker
 - KPPN menerbitkan SP2D tanpa SPM
-- pagu DIPA belum disahkan
+- pagu DIPA satker belum disahkan sehingga realisasi belum dapat dicatat
 - pegawai tidak menerima gaji
 E: Perbedaan biasanya disebabkan transaksi yang belum dicatat di salah satu pihak, sehingga perlu ditelusuri dan dikoreksi.
 ## SAP berbasis akrual | sedang
@@ -284,7 +284,7 @@ E: Basis akrual mengakui transaksi saat hak atau kewajiban timbul.
 ## Jurnal & neraca | sedang
 Q: Catatan atas Laporan Keuangan berfungsi untuk ………
 + memberikan penjelasan naratif dan rincian angka yang disajikan dalam laporan keuangan
-- menggantikan neraca
+- mencatat seluruh transaksi harian satker secara kronologis sebagai pengganti buku kas umum bendahara
 - mencatat transaksi harian
 - menyajikan laporan kinerja pegawai
 E: CaLK menjelaskan kebijakan akuntansi dan rincian pos laporan keuangan.
@@ -350,7 +350,7 @@ E: SPIP diatur dalam PP 60/2008.
 Q: Lima unsur SPIP adalah ………
 + lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, pemantauan
 - perencanaan, pengorganisasian, pelaksanaan, pengawasan, evaluasi
-- input, proses, output, outcome, dampak
+- perencanaan strategis, pengorganisasian unit, pelaksanaan kegiatan, pengawasan melekat, dan evaluasi kinerja tahunan
 - kas, piutang, persediaan, aset tetap, kewajiban
 E: PP 60/2008 menetapkan lima unsur SPIP tersebut.
 ## SPIP | sedang
@@ -365,7 +365,7 @@ Q: Pemeriksaan kas bendahara pengeluaran secara berkala oleh KPA bertujuan untuk
 + memastikan saldo kas sesuai dengan pembukuan dan mencegah penyalahgunaan
 - menambah jumlah uang persediaan
 - menggantikan pemeriksaan BPK
-- menetapkan pagu anggaran
+- menetapkan pagu anggaran tahun berikutnya berdasarkan saldo kas akhir
 E: Pemeriksaan kas merupakan pengendalian atas pengelolaan uang di bendahara.
 ## Tindak lanjut temuan | sedang
 Q: Lembaga negara yang berwenang memeriksa pengelolaan dan tanggung jawab keuangan negara serta memberikan opini atas laporan keuangan pemerintah adalah ………
@@ -391,7 +391,7 @@ E: UU 15/2004 Pasal 20 menetapkan batas 60 hari untuk menindaklanjuti rekomendas
 ## SPIP | sulit
 Q: Satker menemukan risiko keterlambatan penyerapan anggaran karena proses pengadaan sering terlambat. Langkah pengendalian yang paling tepat adalah ………
 + menyusun rencana penarikan dana dan jadwal pengadaan sejak awal tahun serta memantaunya secara berkala
-- menunda seluruh pengadaan ke akhir tahun
+- memindahkan sisa anggaran pengadaan ke belanja perjalanan dinas agar persentase serapan tetap tinggi
 - memindahkan seluruh anggaran ke belanja pegawai
 - mengabaikan risiko karena sudah biasa terjadi
 E: Perencanaan kas dan pemantauan berkala adalah respons risiko yang tepat atas keterlambatan penyerapan.

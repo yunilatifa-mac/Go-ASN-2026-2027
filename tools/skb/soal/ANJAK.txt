@@ -11,7 +11,7 @@ Q: Keputusan pemerintah untuk tidak menaikkan tarif angkutan umum menjelang hari
 + keputusan untuk tidak bertindak juga merupakan pilihan kebijakan
 - semua keputusan presiden adalah kebijakan
 - tidak ada peraturan tertulis
-- hanya berlaku sementara
+- hanya keputusan yang dituangkan dalam peraturan tertulis yang dapat disebut kebijakan publik
 E: Tidak bertindak secara sadar merupakan bagian dari kebijakan.
 ## Siklus kebijakan | mudah
 Q: Urutan tahapan siklus kebijakan publik yang umum adalah ………
@@ -44,7 +44,7 @@ E: Aktor resmi memiliki kewenangan formal; media dan LSM termasuk aktor tidak re
 ## Aktor kebijakan | sedang
 Q: Peran organisasi masyarakat sipil dalam proses kebijakan antara lain ………
 + menyuarakan aspirasi, memberikan masukan berbasis bukti, dan mengawasi pelaksanaan kebijakan
-- menetapkan undang-undang
+- mengambil alih kewenangan pemerintah dalam menetapkan dan melaksanakan kebijakan publik apabila pemerintah dinilai lamban
 - mengesahkan anggaran negara
 - menjatuhkan sanksi pidana
 E: Masyarakat sipil berperan sebagai aktor tidak resmi yang memengaruhi kebijakan.
@@ -60,7 +60,7 @@ Q: Hierarki bukti dalam kebijakan publik menempatkan bukti yang paling kuat untu
 + evaluasi dengan kelompok pembanding yang sahih, misalnya uji acak terkontrol atau tinjauan sistematis
 - pendapat pribadi pejabat
 - satu testimoni penerima manfaat
-- berita di media sosial
+- pendapat para pejabat senior dan pengalaman pribadi pelaksana program yang telah bertugas lama di lapangan, karena mereka paling memahami kondisi
 E: Desain dengan pembanding yang kuat mampu memperkirakan dampak secara lebih meyakinkan.
 ## Model pengambilan keputusan | sedang
 Q: Model pengambilan keputusan kebijakan yang melakukan perubahan kecil secara bertahap dari kebijakan sebelumnya disebut model ………
@@ -74,7 +74,7 @@ Q: Model rasional komprehensif dalam pengambilan keputusan mengasumsikan bahwa p
 + mengetahui semua alternatif beserta konsekuensinya lalu memilih yang paling optimal
 - hanya mengubah sedikit kebijakan lama
 - mengikuti tekanan kelompok terkuat
-- memutuskan secara acak
+- cukup melakukan perubahan kecil dari kebijakan sebelumnya karena keterbatasan informasi, waktu, dan sumber daya
 E: Model rasional menuntut informasi lengkap tentang semua alternatif.
 ## Model pengambilan keputusan | sulit
 Q: Model yang memadukan peninjauan luas terhadap persoalan dengan analisis mendalam atas bagian-bagian tertentu dikemukakan oleh Amitai Etzioni dan disebut ………
@@ -87,7 +87,7 @@ E: Mixed scanning menggabungkan kelebihan model rasional dan inkremental.
 Q: Menurut teori multiple streams John Kingdon, peluang kebijakan (policy window) terbuka ketika ………
 + arus masalah, arus kebijakan, dan arus politik bertemu
 - anggaran negara surplus
-- pemilu baru selesai
+- seluruh pemangku kepentingan menyetujui usulan dan anggaran tahun berjalan masih tersedia
 - seluruh pemangku kepentingan setuju
 E: Policy window muncul saat ketiga arus bertemu pada waktu yang sama.
 ## Definisi kebijakan publik | sedang
@@ -115,7 +115,7 @@ E: LAN adalah instansi pembina JF Analis Kebijakan.
 Q: Peran analis kebijakan dalam organisasi pemerintah adalah ………
 + menyediakan analisis dan rekomendasi kebijakan bagi pengambil keputusan
 - menetapkan kebijakan secara final
-- melaksanakan pengadaan barang
+- menetapkan peraturan dan menandatangani keputusan atas nama pimpinan instansi pemerintah
 - mengelola keuangan satuan kerja
 E: Analis kebijakan memberi masukan analitis, keputusan tetap pada pejabat berwenang.
 ## Siklus kebijakan | sedang
@@ -130,7 +130,7 @@ Q: Analis mendapati data pendukung suatu usulan kebijakan lemah, tetapi pimpinan
 + menyampaikan analisis apa adanya, termasuk keterbatasan bukti dan risikonya, disertai alternatif
 - membuat rekomendasi sesuai keinginan pimpinan tanpa catatan
 - menyembunyikan data yang tidak mendukung
-- menolak membuat analisis apa pun
+- membuat rekomendasi sesuai keinginan pimpinan dan menghilangkan bagian data yang tidak mendukung usulan tersebut
 E: Integritas analis menuntut objektivitas dan transparansi atas kekuatan bukti.
 ## Model pengambilan keputusan | sedang
 Q: Teori elite memandang kebijakan publik terutama sebagai ………
@@ -143,7 +143,7 @@ E: Teori elite menekankan dominasi kelompok kecil dalam pembuatan kebijakan.
 ## Perumusan masalah | sedang
 Q: Menurut Dunn, kesalahan dalam merumuskan masalah sehingga solusi yang tepat diberikan untuk masalah yang salah disebut ………
 + error of the third type (galat tipe III)
-- galat tipe I
+- error of the first type (galat tipe I), yaitu menolak hipotesis yang sebenarnya benar
 - galat tipe II
 - bias seleksi
 E: Galat tipe III adalah memecahkan masalah yang keliru.
@@ -166,13 +166,13 @@ Q: Diagram tulang ikan (fishbone) digunakan untuk ………
 + mengidentifikasi berbagai kategori penyebab suatu masalah
 - menghitung biaya dan manfaat
 - memetakan jadwal kegiatan
-- menyusun anggaran
+- menghitung nilai sekarang bersih setiap alternatif kebijakan dalam satuan rupiah
 E: Diagram Ishikawa mengelompokkan penyebab ke dalam beberapa kategori.
 ## Analisis akar masalah | sulit
 Q: Angka putus sekolah di suatu kabupaten tinggi. Analisis menunjukkan penyebab utama adalah biaya transportasi dan jarak sekolah. Rumusan masalah kebijakan yang paling tepat adalah ………
 + keterbatasan akses fisik dan biaya menuju sekolah menyebabkan tingginya angka putus sekolah
 - masyarakat tidak menghargai pendidikan
-- jumlah guru terlalu banyak
+- masyarakat di kabupaten tersebut kurang menghargai pendidikan sehingga perlu kampanye kesadaran tanpa memperhatikan faktor biaya
 - sekolah harus dibangun di setiap rumah
 E: Rumusan masalah harus sesuai akar penyebab yang ditemukan dari bukti.
 ## Analisis akar masalah | sedang
@@ -180,13 +180,13 @@ Q: Teknik "5 Why" dalam analisis masalah digunakan untuk ………
 + menggali akar penyebab dengan bertanya "mengapa" secara berulang
 - menghitung lima alternatif kebijakan
 - menentukan lima pemangku kepentingan
-- membuat lima indikator kinerja
+- menentukan lima kriteria evaluasi alternatif dan bobot masing-masing secara bertahap
 E: Bertanya mengapa berulang kali membantu menemukan akar masalah.
 ## Agenda setting | sedang
 Q: Isu publik lebih mudah masuk agenda kebijakan pemerintah apabila ………
 + berdampak luas, mendapat perhatian publik, dan didukung data yang kuat
 - hanya dibicarakan oleh segelintir orang
-- tidak memiliki dampak nyata
+- diusulkan oleh pejabat tanpa didukung data maupun dampak nyata bagi masyarakat
 - bertentangan dengan seluruh kepentingan publik
 E: Visibilitas, skala dampak, dan bukti memperkuat posisi isu dalam agenda.
 ## Agenda setting | sedang
@@ -200,14 +200,14 @@ E: Agenda sistemik adalah isu yang menjadi perhatian publik; agenda institusiona
 Q: Peran media dalam penyusunan agenda kebijakan adalah ………
 + membingkai isu dan meningkatkan perhatian publik sehingga mendorong isu masuk agenda pemerintah
 - menetapkan kebijakan secara resmi
-- mengesahkan anggaran program
+- menggantikan peran lembaga legislatif dalam menetapkan prioritas kebijakan dan mengesahkan rancangan peraturan
 - melaksanakan kebijakan di lapangan
 E: Media memengaruhi persepsi publik dan prioritas isu.
 ## Perumusan masalah | sedang
 Q: Data yang paling tepat untuk memahami besaran masalah stunting di suatu daerah adalah ………
 + prevalensi stunting dari survei resmi dan data pengukuran balita
 - jumlah berita tentang stunting
-- pendapat satu pejabat
+- pendapat satu pejabat daerah yang menangani gizi serta laporan kegiatan sosialisasi
 - jumlah seminar yang diadakan
 E: Besaran masalah perlu diukur dengan data yang sahih.
 ## Perumusan masalah | sedang
@@ -222,13 +222,13 @@ Q: Untuk memahami masalah dari sudut pandang penerima manfaat, analis sebaiknya 
 + melakukan wawancara, diskusi kelompok terarah, dan observasi lapangan
 - hanya membaca laporan internal
 - menghindari bertemu masyarakat
-- mengandalkan asumsi pribadi
+- cukup membaca laporan internal instansi dan mengandalkan asumsi pribadi agar analisis lebih cepat selesai
 E: Metode kualitatif membantu memahami pengalaman dan kebutuhan sasaran.
 ## Pohon masalah | sulit
 Q: Hasil pohon masalah dapat diubah menjadi pohon tujuan dengan cara ………
 + mengubah pernyataan negatif (sebab–akibat) menjadi pernyataan positif (sarana–tujuan)
 - menghapus semua penyebab
-- menambah akibat baru
+- menghapus seluruh penyebab yang sulit diselesaikan dan menambahkan akibat baru yang lebih mudah ditangani
 - menggabungkan semua masalah menjadi satu kata
 E: Pohon tujuan memetakan kondisi yang diinginkan dari pohon masalah.
 ## Agenda setting | sedang
@@ -242,7 +242,7 @@ E: Focusing event mempercepat perhatian terhadap suatu masalah.
 Q: Pernyataan masalah kebijakan yang baik sebaiknya ………
 + spesifik, didukung data, dan tidak langsung menyebutkan solusi tertentu
 - berisi solusi yang diinginkan pimpinan
-- bersifat umum dan emosional
+- ditulis panjang dengan menonjolkan keberhasilan program yang telah dilaksanakan sebelumnya
 - tanpa menyebut siapa yang terdampak
 E: Masalah dirumuskan terpisah dari solusi agar analisis alternatif terbuka.
 #Metode Analisis Kebijakan
@@ -251,7 +251,7 @@ Q: Dalam analisis biaya–manfaat, suatu alternatif layak apabila ………
 + nilai sekarang bersih (NPV) positif atau rasio manfaat–biaya lebih dari 1
 - biayanya paling besar
 - manfaatnya tidak dapat diukur
-- NPV negatif
+- nilai sekarang bersih bernilai negatif tetapi total manfaatnya tetap lebih besar daripada total biaya nominal
 E: NPV > 0 atau BCR > 1 menunjukkan manfaat melebihi biaya.
 ## Analisis biaya–manfaat | sedang
 Q: Program A membutuhkan biaya Rp2 miliar dan menghasilkan manfaat bernilai Rp3 miliar (nilai sekarang). Rasio manfaat–biaya program A adalah ………
@@ -264,7 +264,7 @@ E: BCR = 3 : 2 = 1,5.
 Q: Diskonto (discounting) digunakan dalam analisis biaya–manfaat karena ………
 + nilai uang di masa depan lebih rendah daripada nilai uang saat ini
 - biaya selalu lebih kecil dari manfaat
-- inflasi tidak pernah terjadi
+- biaya program selalu lebih kecil daripada manfaat yang diterima masyarakat di masa depan
 - manfaat sosial tidak dapat dihitung
 E: Diskonto menyetarakan nilai biaya dan manfaat yang terjadi pada waktu berbeda.
 ## Analisis biaya–manfaat | sedang
@@ -292,7 +292,7 @@ E: Skor A = 0,5×8 + 0,5×6 = 7; skor B = 0,5×6 + 0,5×9 = 7,5.
 Q: Dalam pemetaan pemangku kepentingan berdasarkan kekuasaan dan kepentingan, kelompok dengan kekuasaan tinggi dan kepentingan tinggi sebaiknya ………
 + dikelola secara dekat dan dilibatkan aktif (manage closely)
 - cukup dipantau
-- diabaikan
+- dijaga agar tetap puas tanpa perlu dilibatkan dalam pembahasan substansi (keep satisfied)
 - hanya diberi informasi akhir
 E: Pemangku kepentingan kunci perlu dilibatkan secara intensif.
 ## Analisis pemangku kepentingan | sedang
@@ -300,27 +300,27 @@ Q: Pemangku kepentingan dengan kepentingan tinggi tetapi kekuasaan rendah, misal
 + dijaga tetap terinformasi dan diberi ruang menyampaikan aspirasi
 - diabaikan karena tidak berpengaruh
 - dijadikan pengambil keputusan akhir
-- dilarang terlibat
+- diberi kewenangan menetapkan keputusan akhir karena merekalah yang paling merasakan dampak kebijakan
 E: Kelompok ini perlu dilibatkan agar kebijakan inklusif.
 ## Analisis pemangku kepentingan | sulit
 Q: Tujuan utama analisis pemangku kepentingan dalam proses kebijakan adalah ………
 + memahami kepentingan, pengaruh, dan posisi para pihak untuk merancang strategi pelibatan
 - menentukan siapa yang harus dihukum
 - menghitung anggaran program
-- mengganti analisis masalah
+- menentukan pihak mana yang harus disalahkan atas munculnya masalah kebijakan dan memberi sanksi kepada pihak tersebut
 E: Pemahaman pemangku kepentingan membantu kelayakan politik dan implementasi kebijakan.
 ## RIA & analisis risiko | sedang
 Q: Regulatory Impact Analysis (RIA) digunakan untuk ………
 + menilai perlunya regulasi dan dampak berbagai alternatif sebelum regulasi ditetapkan
 - menghitung jumlah pasal dalam peraturan
 - menerjemahkan peraturan ke bahasa asing
-- menghapus semua regulasi lama
+- menghitung jumlah pasal dan bab dalam peraturan serta menyeragamkan format penulisan antarperaturan yang sudah berlaku
 E: RIA membantu memastikan regulasi diperlukan dan memberi manfaat melebihi biaya.
 ## RIA & analisis risiko | sedang
 Q: Dalam RIA, alternatif "tidak melakukan apa-apa" (do nothing) perlu dianalisis karena ………
 + menjadi pembanding dasar untuk menilai tambahan manfaat dan biaya alternatif lain
 - selalu menjadi pilihan terbaik
-- tidak ada biaya sama sekali
+- alternatif tersebut wajib dipilih apabila anggaran tidak tersedia sehingga tidak perlu dibandingkan
 - diwajibkan oleh semua instansi
 E: Baseline do nothing memperlihatkan dampak bersih intervensi.
 ## RIA & analisis risiko | sulit
@@ -382,7 +382,7 @@ E: Eksternalitas adalah dampak terhadap pihak ketiga yang tidak tercermin dalam 
 ## Analisis multikriteria | sedang
 Q: Kriteria "kelayakan administratif" dalam menilai alternatif kebijakan berkaitan dengan ………
 + kemampuan organisasi pelaksana menjalankan alternatif tersebut
-- dukungan partai politik
+- tingkat dukungan partai politik dan popularitas alternatif tersebut di media sosial
 - jumlah anggaran yang tersedia saja
 - popularitas di media sosial
 E: Kelayakan administratif menilai kapasitas kelembagaan untuk melaksanakan kebijakan.
@@ -392,12 +392,12 @@ Q: Alternatif kebijakan yang baik sebaiknya ………
 + beragam, realistis, dan dapat dibandingkan berdasarkan kriteria yang jelas
 - hanya satu agar tidak membingungkan
 - dipilih sebelum masalah dirumuskan
-- semuanya identik
+- hanya satu alternatif yang sudah dipilih pimpinan agar pembahasan tidak berlarut-larut dan membingungkan
 E: Alternatif yang beragam memungkinkan pembandingan yang bermakna.
 ## Kriteria evaluasi alternatif | sedang
 Q: Kriteria "keadilan (equity)" dalam menilai alternatif kebijakan berkaitan dengan ………
 + distribusi manfaat dan beban kebijakan di antara kelompok masyarakat
-- kecepatan pelaksanaan
+- kecepatan pelaksanaan kebijakan dan banyaknya instansi yang terlibat dalam implementasinya
 - jumlah pasal regulasi
 - teknologi yang digunakan
 E: Equity menilai apakah manfaat dan beban terdistribusi adil.
@@ -419,13 +419,13 @@ E: Policy brief ditulis singkat dan langsung pada rekomendasi.
 Q: Perbedaan utama policy paper dibandingkan policy brief adalah ………
 + policy paper lebih panjang dan memuat analisis serta metodologi yang lebih lengkap
 - policy paper hanya berisi satu paragraf
-- policy paper tidak memuat rekomendasi
+- policy paper hanya berisi rekomendasi singkat tanpa analisis, sedangkan policy brief memuat metodologi lengkap
 - policy paper ditujukan untuk anak sekolah
 E: Policy paper menyajikan analisis mendalam, sedangkan brief merangkum pesan kunci.
 ## Policy brief & policy paper | sulit
 Q: Bagian policy brief yang paling penting diletakkan di awal agar pengambil keputusan yang sibuk segera memahami pesan utama adalah ………
 + ringkasan eksekutif/pesan kunci beserta rekomendasi
-- daftar pustaka
+- daftar pustaka dan metodologi lengkap agar pembaca yakin pada kualitas kajian yang dilakukan
 - lampiran data mentah
 - riwayat penulis
 E: Pembaca sasaran membutuhkan pesan utama secepatnya.
@@ -434,26 +434,26 @@ Q: Rekomendasi kebijakan yang baik harus ………
 + spesifik, dapat dilaksanakan, menyebut pelaksana, dan didukung bukti
 - umum agar fleksibel tanpa pelaksana jelas
 - bersifat normatif tanpa langkah konkret
-- disusun tanpa memperhatikan anggaran
+- umum dan normatif agar fleksibel dilaksanakan tanpa harus menyebut pelaksana dan anggaran
 E: Rekomendasi yang operasional lebih mudah diadopsi dan dilaksanakan.
 ## Rekomendasi yang dapat dilaksanakan | sulit
 Q: Analis merekomendasikan program baru yang efektif, tetapi membutuhkan anggaran tiga kali lipat dari kemampuan daerah. Perbaikan rekomendasi yang paling tepat adalah ………
 + menyusun alternatif bertahap atau skema pembiayaan lain dan menyesuaikan target dengan kapasitas fiskal
 - tetap merekomendasikan tanpa perubahan
-- membatalkan seluruh analisis
+- tetap merekomendasikan program tersebut sesuai rancangan awal karena efektivitas lebih penting daripada keterbatasan anggaran daerah
 - menyembunyikan informasi kebutuhan anggaran
 E: Rekomendasi harus layak secara fiskal agar dapat diimplementasikan.
 ## Alternatif kebijakan | sedang
 Q: Sumber alternatif kebijakan dapat berasal dari ………
 + praktik baik daerah atau negara lain, kajian ilmiah, dan masukan pemangku kepentingan
 - keinginan pribadi analis saja
-- satu berita viral
+- keinginan pribadi analis dan preferensi pimpinan unit tanpa perlu dibandingkan dengan bukti atau praktik di tempat lain
 - kebijakan lama tanpa evaluasi
 E: Alternatif diperkaya dari berbagai sumber yang dapat dipertanggungjawabkan.
 ## Alternatif kebijakan | sedang
 Q: Mengadopsi kebijakan negara lain tanpa memperhatikan perbedaan konteks berisiko menimbulkan ………
 + kegagalan transfer kebijakan karena tidak sesuai kondisi lokal
-- keberhasilan otomatis
+- keberhasilan yang otomatis karena kebijakan tersebut sudah terbukti efektif di negara asalnya tanpa kecuali
 - penghematan anggaran pasti
 - dukungan publik penuh
 E: Transfer kebijakan harus memperhatikan konteks sosial, ekonomi, dan kelembagaan.
@@ -461,14 +461,14 @@ E: Transfer kebijakan harus memperhatikan konteks sosial, ekonomi, dan kelembaga
 Q: Kriteria "responsivitas" dalam evaluasi alternatif kebijakan menilai ………
 + sejauh mana kebijakan memenuhi kebutuhan, preferensi, atau nilai kelompok sasaran
 - kecepatan anggaran dicairkan
-- jumlah aturan turunan
+- kecepatan pencairan anggaran program dan jumlah aturan turunan yang dapat diterbitkan oleh instansi pelaksana
 - kemampuan teknologi pemerintah
 E: Responsivitas mengukur kesesuaian kebijakan dengan kebutuhan sasaran.
 ## Policy brief & policy paper | sedang
 Q: Gaya bahasa yang tepat dalam policy brief adalah ………
 + lugas, jelas, berbasis bukti, dan mudah dipahami nonspesialis
 - penuh istilah teknis tanpa penjelasan
-- emosional dan provokatif
+- panjang dan bernada akademis dengan banyak kutipan teori agar sulit dibantah
 - berbelit-belit agar terlihat ilmiah
 E: Policy brief ditujukan bagi pengambil keputusan yang membutuhkan pesan jelas.
 ## Rekomendasi yang dapat dilaksanakan | sedang
@@ -483,13 +483,13 @@ Q: Matriks yang menampilkan alternatif pada baris dan kriteria pada kolom besert
 + membandingkan alternatif secara sistematis dan transparan
 - menyusun daftar hadir rapat
 - menghitung gaji pegawai
-- mencatat surat masuk
+- menghitung honor narasumber dan menyusun jadwal rapat koordinasi kegiatan
 E: Matriks evaluasi memudahkan perbandingan antaralternatif.
 ## Kriteria evaluasi alternatif | sedang
 Q: Kelayakan politik suatu alternatif kebijakan dinilai dari ………
 + tingkat dukungan atau penolakan aktor-aktor berpengaruh
 - jumlah halaman dokumen kebijakan
-- warna logo program
+- kecanggihan metode analisis dan jumlah halaman dokumen yang disusun tim kajian
 - banyaknya rapat internal
 E: Dukungan politik memengaruhi peluang adopsi kebijakan.
 #Implementasi & Evaluasi Kebijakan
@@ -533,7 +533,7 @@ Q: Perbedaan utama monitoring dan evaluasi adalah ………
 + monitoring memantau pelaksanaan secara berkelanjutan, sedangkan evaluasi menilai hasil dan dampak pada waktu tertentu
 - monitoring hanya dilakukan setelah program selesai
 - evaluasi tidak memerlukan data
-- keduanya identik
+- monitoring dilakukan oleh pihak eksternal pada akhir program, sedangkan evaluasi dilakukan oleh pelaksana setiap hari untuk mencatat kegiatan
 E: Monitoring bersifat rutin; evaluasi menilai capaian secara mendalam.
 ## Monitoring & evaluasi | sedang
 Q: Evaluasi yang dilakukan sebelum kebijakan dilaksanakan untuk menilai kelayakan alternatif disebut evaluasi ………
@@ -547,7 +547,7 @@ Q: Agar evaluasi dampak dapat menyimpulkan bahwa perubahan disebabkan oleh progr
 + membangun pembanding yang sahih (kontrafaktual) untuk mengetahui kondisi tanpa program
 - hanya membandingkan target dan realisasi kegiatan
 - mewawancarai pelaksana program saja
-- mengandalkan laporan keuangan
+- cukup membandingkan target dan realisasi kegiatan program serta mewawancarai pelaksana program di lapangan
 E: Kontrafaktual memisahkan pengaruh program dari faktor lain.
 ## Evaluasi dampak | sedang
 Q: Evaluasi yang dilakukan selama program berjalan untuk memperbaiki pelaksanaan disebut evaluasi ………
@@ -561,7 +561,7 @@ Q: Pendekatan implementasi bottom-up menekankan peran ………
 + pelaksana di tingkat bawah (street-level bureaucrats) dan kelompok sasaran
 - pembuat kebijakan pusat saja
 - lembaga legislatif saja
-- konsultan asing
+- pembuat kebijakan di tingkat pusat yang merumuskan seluruh rincian pelaksanaan secara seragam untuk semua daerah
 E: Bottom-up menyoroti dinamika pelaksana garis depan.
 ## Indikator kinerja | sedang
 Q: Indikator kinerja yang baik memenuhi kriteria SMART, yaitu ………
@@ -574,7 +574,7 @@ E: SMART memastikan indikator dapat diukur dan dipantau.
 Q: Hasil evaluasi menunjukkan program sudah mencapai seluruh target output, tetapi outcome tidak berubah. Rekomendasi yang paling tepat adalah ………
 + meninjau kembali teori perubahan program dan asumsi yang menghubungkan output dengan outcome
 - menambah target output tanpa analisis
-- menghentikan semua monitoring
+- menambah target output pada tahun berikutnya karena capaian output yang tinggi pasti akan menghasilkan outcome secara otomatis
 - menyatakan program berhasil sepenuhnya
 E: Ketidaksambungan output dan outcome menandakan kelemahan logika program.
 ## Monitoring & evaluasi | sedang
@@ -603,13 +603,13 @@ E: Evaluasi yang baik mencakup dampak yang diharapkan maupun tidak.
 Q: Advokasi kebijakan bertujuan untuk ………
 + memengaruhi pengambil keputusan agar mengadopsi atau mengubah kebijakan berdasarkan bukti
 - melaksanakan pengadaan barang
-- menyusun laporan keuangan
+- menggantikan proses formulasi kebijakan dengan kampanye publik agar masyarakat menetapkan sendiri kebijakan yang diinginkan
 - memberikan sanksi kepada pelanggar
 E: Advokasi menyampaikan bukti dan argumen kepada pengambil keputusan.
 ## Strategi advokasi | sedang
 Q: Langkah awal menyusun strategi advokasi kebijakan adalah ………
 + menentukan tujuan advokasi dan sasaran pengambil keputusan yang ingin dipengaruhi
-- mencetak spanduk sebanyak-banyaknya
+- mencetak spanduk dan menyelenggarakan konferensi pers sebanyak-banyaknya sebelum materi advokasi disiapkan
 - menyelenggarakan konferensi pers tanpa materi
 - menunggu kebijakan selesai dilaksanakan
 E: Tujuan dan sasaran yang jelas menentukan pesan dan saluran advokasi.
@@ -618,14 +618,14 @@ Q: Rekomendasi kebijakan sulit diterima karena pejabat kunci belum memahami urge
 + menyampaikan pesan ringkas berbasis data dan cerita dampak nyata melalui pertemuan langsung serta melibatkan pihak yang dipercaya pejabat tersebut
 - mengirim dokumen setebal ratusan halaman
 - mengkritik pejabat di media sosial
-- menghentikan upaya advokasi
+- mengirimkan seluruh dokumen kajian lengkap beserta lampiran data mentah kepada pejabat tersebut dan menunggu tanggapan tertulisnya tanpa tindak lanjut
 E: Pesan yang tepat sasaran dan pembawa pesan yang kredibel meningkatkan peluang penerimaan.
 ## Komunikasi kepada pemangku kepentingan | sedang
 Q: Prinsip komunikasi kebijakan kepada publik yang baik adalah ………
 + jelas, konsisten, tepat waktu, dan melalui saluran yang menjangkau sasaran
 - menggunakan istilah teknis sebanyak mungkin
 - disampaikan setelah kebijakan berlaku
-- berbeda-beda di setiap saluran
+- disampaikan berbeda di setiap saluran sesuai selera pengelola agar terlihat beragam
 E: Komunikasi efektif meningkatkan pemahaman dan kepatuhan.
 ## Komunikasi kepada pemangku kepentingan | sedang
 Q: Visualisasi data seperti infografis dalam komunikasi kebijakan bermanfaat untuk ………
@@ -638,20 +638,20 @@ E: Visualisasi membantu audiens menangkap pesan utama dengan cepat.
 Q: Konsultasi publik dalam proses perumusan kebijakan bertujuan untuk ………
 + menyerap masukan, meningkatkan legitimasi, dan mengantisipasi penolakan
 - memperlambat proses tanpa manfaat
-- menggantikan peran analis
+- memperlambat proses penetapan kebijakan agar pemerintah memiliki waktu tambahan untuk menyusun anggaran
 - mencari dukungan politik saja
 E: Partisipasi meningkatkan kualitas dan penerimaan kebijakan.
 ## Partisipasi publik | sedang
 Q: Tingkat partisipasi tertinggi menurut tangga partisipasi Arnstein adalah ………
 + kendali warga (citizen control)
-- informasi
+- kemitraan (partnership), yaitu warga berbagi sebagian kewenangan perencanaan dengan pemerintah
 - konsultasi
 - manipulasi
 E: Arnstein menempatkan kendali warga di anak tangga tertinggi.
 ## Partisipasi publik | sulit
 Q: Pemerintah daerah ingin merumuskan kebijakan penataan pedagang kaki lima. Bentuk partisipasi yang paling bermakna adalah ………
 + melibatkan perwakilan pedagang sejak perumusan masalah hingga perancangan solusi
-- mengumumkan kebijakan setelah ditetapkan
+- mengundang perwakilan pedagang hanya untuk sosialisasi setelah kebijakan selesai ditetapkan pemerintah
 - mengundang pedagang hanya untuk foto bersama
 - menyerahkan seluruh keputusan kepada pihak swasta
 E: Pelibatan sejak awal menghasilkan kebijakan yang lebih tepat dan diterima.
@@ -659,14 +659,14 @@ E: Pelibatan sejak awal menghasilkan kebijakan yang lebih tepat dan diterima.
 Q: Prinsip etika utama analis kebijakan adalah ………
 + objektivitas, integritas, dan transparansi dalam menyajikan analisis
 - mengikuti keinginan pihak yang membayar
-- menyembunyikan keterbatasan data
+- loyalitas penuh pada pemberi kerja dengan menyembunyikan keterbatasan data yang ada
 - mengutamakan kepentingan pribadi
 E: Analisis harus jujur dan dapat dipertanggungjawabkan.
 ## Etika analis kebijakan | sedang
 Q: Analis menemukan potensi konflik kepentingan karena salah satu alternatif kebijakan menguntungkan perusahaan milik kerabatnya. Sikap yang tepat adalah ………
 + mengungkapkan konflik kepentingan dan tidak terlibat dalam penilaian alternatif tersebut
 - tetap merekomendasikan alternatif tersebut
-- merahasiakan hubungan tersebut
+- tetap menilai seluruh alternatif secara objektif tanpa perlu memberitahukan hubungan tersebut kepada atasan
 - mengubah data agar alternatif lain kalah
 E: Pengungkapan konflik kepentingan menjaga integritas analisis.
 ## Strategi advokasi | sedang
@@ -674,12 +674,12 @@ Q: Membangun koalisi dengan kelompok yang memiliki kepentingan sama dalam advoka
 + memperkuat dukungan dan pengaruh terhadap pengambil keputusan
 - memecah belah pemangku kepentingan
 - menghindari dialog dengan pemerintah
-- menunda proses kebijakan
+- mempercepat pengesahan dengan membatasi akses kelompok lain kepada pengambil keputusan
 E: Koalisi memperbesar kapasitas dan legitimasi advokasi.
 ## Komunikasi kepada pemangku kepentingan | sedang
 Q: Penyampaian hasil analisis kepada pimpinan dalam waktu sangat terbatas sebaiknya menggunakan teknik ………
 + elevator pitch/ringkasan pesan kunci dalam beberapa kalimat
-- membacakan seluruh laporan
+- membacakan seluruh laporan secara berurutan agar tidak ada informasi yang terlewat
 - menampilkan semua tabel data mentah
 - menunda sampai ada waktu luang
 E: Pesan singkat dan tajam efektif untuk pengambil keputusan yang sibuk.
@@ -693,7 +693,7 @@ E: E-participation memperluas jangkauan partisipasi publik.
 ## Komunikasi kepada pemangku kepentingan | sulit
 Q: Terjadi penolakan publik terhadap kebijakan baru karena informasi yang beredar keliru. Respons komunikasi kebijakan yang paling tepat adalah ………
 + segera memberikan klarifikasi berbasis data melalui kanal resmi dan tokoh yang dipercaya masyarakat
-- mengabaikan penolakan
+- menunda seluruh penjelasan kepada publik sampai kebijakan berjalan beberapa bulan agar masyarakat menilai sendiri hasilnya
 - menghapus semua informasi kebijakan
 - menyalahkan masyarakat
 E: Klarifikasi cepat dan kredibel mencegah misinformasi meluas.

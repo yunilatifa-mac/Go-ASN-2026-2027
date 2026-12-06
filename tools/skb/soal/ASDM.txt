@@ -31,7 +31,7 @@ E: Jabatan nonmanajerial meliputi jabatan fungsional dan jabatan pelaksana.
 Q: Setelah berlakunya UU 20/2023, fungsi pengawasan penerapan sistem merit yang sebelumnya dijalankan Komisi ASN dialihkan kepada ………
 + kementerian yang menyelenggarakan urusan pendayagunaan aparatur negara dan BKN
 - Ombudsman Republik Indonesia
-- Badan Pemeriksa Keuangan
+- Lembaga Administrasi Negara bersama inspektorat di setiap kementerian dan pemerintah daerah
 - Lembaga Administrasi Negara saja
 E: UU 20/2023 membubarkan KASN; tugas dan fungsinya dialihkan ke KemenPANRB dan BKN.
 ## Nilai dasar & kode etik ASN | mudah
@@ -93,7 +93,7 @@ E: Menurut PP 94/2021, ketidakhadiran tanpa alasan sah kumulatif 28 hari kerja a
 ## Disiplin PNS | sedang
 Q: Pejabat yang wajib memeriksa PNS yang diduga melakukan pelanggaran disiplin sebelum hukuman dijatuhkan adalah ………
 + atasan langsung, atau tim pemeriksa untuk pelanggaran yang ancamannya sedang atau berat
-- rekan kerja satu unit
+- rekan kerja satu unit yang paling mengetahui perilaku pegawai sehari-hari, tanpa perlu melibatkan atasan
 - Badan Kepegawaian Negara untuk semua pelanggaran
 - inspektorat jenderal tanpa melibatkan atasan
 E: Pemeriksaan dilakukan atasan langsung; untuk ancaman hukuman sedang dan berat dapat dibentuk tim pemeriksa.
@@ -108,7 +108,7 @@ E: Sistem merit menempatkan ASN berdasarkan kualifikasi, kompetensi, dan kinerja
 Q: Penerapan sistem merit dalam pengisian jabatan pimpinan tinggi diwujudkan melalui ………
 + seleksi terbuka dan kompetitif dengan mempertimbangkan kompetensi dan rekam jejak
 - penunjukan langsung oleh kepala daerah tanpa seleksi
-- pemilihan berdasarkan masa kerja terlama saja
+- penunjukan oleh pejabat pembina kepegawaian berdasarkan senioritas dan pangkat paling tinggi
 - pengangkatan berdasarkan usulan partai politik
 E: Pengisian JPT dilakukan secara terbuka dan kompetitif sesuai sistem merit.
 ## Sistem merit | sulit
@@ -116,7 +116,7 @@ Q: Larangan bagi ASN yang paling erat kaitannya dengan prinsip sistem merit dala
 + ASN dilarang berpihak dan wajib menjaga netralitas dari pengaruh semua golongan dan partai politik
 - ASN dilarang menggunakan hak pilihnya
 - ASN dilarang hadir di tempat pemungutan suara
-- ASN dilarang membaca berita politik
+- ASN dilarang mengikuti kegiatan keagamaan dan sosial di lingkungan tempat tinggal selama masa kampanye berlangsung
 E: Netralitas ASN menjamin manajemen ASN bebas intervensi politik; ASN tetap boleh menggunakan hak pilih.
 ## Pejabat pembina kepegawaian | sedang
 Q: Pejabat yang berwenang menetapkan pengangkatan, pemindahan, dan pemberhentian pegawai ASN di instansi pemerintah daerah kabupaten adalah ………
@@ -135,7 +135,7 @@ E: Menteri adalah PPK di kementerian; sekretaris jenderal umumnya menjadi pejaba
 ## Hak dan kewajiban ASN | mudah
 Q: Berikut yang merupakan kewajiban pegawai ASN adalah ………
 + setia dan taat pada Pancasila, UUD 1945, NKRI, dan pemerintah yang sah
-- menjadi anggota partai politik
+- menyampaikan pendapat politik secara terbuka melalui akun media sosial resmi instansi
 - menerima pemberian yang berkaitan dengan jabatan
 - memilih tempat tugas sesuai keinginan
 E: Kesetiaan pada Pancasila, UUD 1945, NKRI, dan pemerintah yang sah adalah kewajiban ASN.
@@ -208,7 +208,7 @@ Q: Pelamar yang lulus seleksi CPNS tetapi mengundurkan diri setelah ditetapkan k
 + sanksi tidak boleh mendaftar pada penerimaan ASN periode berikutnya sesuai ketentuan
 - kewajiban membayar biaya seleksi seluruh pelamar
 - hukuman disiplin berat sebagai PNS
-- pencabutan ijazah
+- pembatalan kelulusan saja tanpa sanksi apa pun sehingga dapat langsung mendaftar pada seleksi berikutnya
 E: Ketentuan pengadaan ASN menetapkan sanksi tidak dapat mendaftar pada periode berikutnya bagi pelamar yang mengundurkan diri setelah lulus.
 ## Masa percobaan & orientasi | sedang
 Q: CPNS wajib menjalani masa percobaan selama ………
@@ -243,7 +243,7 @@ Q: Nilai ambang batas SKD CPNS ditetapkan oleh ………
 + menteri yang menyelenggarakan urusan pendayagunaan aparatur negara
 - masing-masing instansi pembina jabatan
 - panitia seleksi daerah
-- Badan Pusat Statistik
+- Badan Kepegawaian Negara secara terpisah untuk setiap formasi dan jabatan
 E: Nilai ambang batas SKD ditetapkan melalui keputusan Menteri PANRB, misalnya KepmenPANRB 674/2026.
 #Pengembangan Kompetensi & Karier
 ## Jenis kompetensi ASN | mudah
@@ -300,14 +300,14 @@ Q: Dalam pemetaan talenta menggunakan kotak sembilan (nine box), pegawai dengan 
 + 9 (bintang/high potential–high performer)
 - 1 (perlu perbaikan)
 - 5 (kandidat menengah)
-- 3 (pegawai inti)
+- 7 (kinerja tinggi, tetapi potensi masih rendah)
 E: Kotak 9 berisi pegawai dengan potensi dan kinerja tertinggi yang menjadi prioritas suksesi.
 ## Talent pool & manajemen talenta | sedang
 Q: Tujuan utama penerapan manajemen talenta ASN adalah ………
 + menjamin ketersediaan pegawai terbaik untuk mengisi jabatan target secara tepat waktu
 - menghapus kebutuhan seleksi terbuka sama sekali
 - memberikan kenaikan gaji otomatis setiap tahun
-- mengurangi jumlah pegawai di instansi
+- menetapkan pejabat berdasarkan kedekatan dengan pimpinan agar loyalitas dan stabilitas organisasi terjaga
 E: Manajemen talenta menyiapkan suksesor terbaik berdasarkan potensi dan kinerja.
 ## Pola karier | sedang
 Q: Pola dan urutan penempatan atau perpindahan pegawai dalam dan antarjabatan secara berkesinambungan disebut ………
@@ -321,13 +321,13 @@ Q: Perpindahan PNS dari jabatan administrasi ke jabatan fungsional dapat dilakuk
 + penyesuaian atau perpindahan jabatan dengan memenuhi syarat jabatan fungsional
 - penunjukan langsung oleh rekan kerja
 - pengunduran diri dan melamar ulang sebagai CPNS
-- persetujuan organisasi profesi saja
+- pengunduran diri dari jabatan administrasi lalu penunjukan langsung oleh atasan tanpa uji kompetensi
 E: Perpindahan ke JF dilakukan melalui mekanisme perpindahan jabatan dengan memenuhi persyaratan.
 ## Pola karier | sulit
 Q: Pegawai yang menduduki jabatan pelaksana dan memiliki kompetensi sesuai dapat dipromosikan ke jabatan pengawas apabila ………
 + memenuhi syarat kompetensi, kinerja, dan kualifikasi melalui mekanisme yang objektif
 - telah bekerja paling lama di unitnya
-- mendapat dukungan mayoritas pegawai
+- mendapat dukungan tertulis dari mayoritas pegawai di unit kerja dan masa kerja yang dianggap cukup
 - memiliki hubungan keluarga dengan pejabat
 E: Promosi didasarkan pada perbandingan objektif antara kompetensi, kualifikasi, dan persyaratan jabatan serta kinerja.
 ## Jenis kompetensi ASN | sedang
@@ -385,14 +385,14 @@ Q: Predikat kinerja organisasi memengaruhi distribusi predikat kinerja pegawai. 
 + penilaian pegawai selaras dengan capaian kinerja organisasi dan tidak semua pegawai dinilai sangat baik
 - semua pegawai otomatis mendapat predikat sama dengan pimpinan
 - penilaian pegawai tidak perlu dilakukan
-- atasan dapat menilai tanpa bukti
+- setiap pegawai berhak menentukan sendiri predikat kinerjanya berdasarkan penilaian diri tanpa kalibrasi
 E: Kurva distribusi predikat pegawai mengikuti predikat organisasi agar penilaian lebih objektif.
 ## Penilaian kinerja & predikat | sedang
 Q: Hasil penilaian kinerja PNS dimanfaatkan antara lain untuk ………
 + pengembangan karier, pengembangan kompetensi, dan pemberian tunjangan kinerja
 - menentukan agama dan suku pegawai
 - menetapkan jumlah cuti melahirkan
-- menentukan lokasi rumah dinas
+- menentukan besaran gaji pokok dan golongan ruang awal ketika pegawai diangkat
 E: Hasil penilaian kinerja menjadi dasar keputusan manajemen ASN seperti karier, kompetensi, penghargaan, dan sanksi.
 ## Penilaian kinerja & predikat | sedang
 Q: PNS yang memperoleh predikat kinerja di bawah ekspektasi selama periode tertentu terlebih dahulu harus ………
@@ -411,14 +411,14 @@ E: Dialog kinerja adalah interaksi atasan–pegawai untuk perencanaan, pemantaua
 ## Dialog kinerja & umpan balik | sedang
 Q: Umpan balik kinerja yang efektif sebaiknya ………
 + spesifik, berbasis bukti, tepat waktu, dan disertai saran perbaikan
-- disampaikan hanya pada akhir tahun
+- disampaikan secara lisan sekali setahun tanpa catatan agar suasana kerja tetap nyaman
 - bersifat umum agar tidak menyinggung
 - disampaikan di depan seluruh pegawai
 E: Umpan balik efektif bersifat spesifik, berdasarkan fakta, diberikan segera, dan konstruktif.
 ## Dialog kinerja & umpan balik | sulit
 Q: Seorang atasan mendapati capaian triwulan pegawainya jauh di bawah target karena kurang memahami aplikasi baru. Tindakan atasan yang paling tepat adalah ………
 + melakukan dialog kinerja, menyepakati rencana perbaikan, dan memberikan dukungan pelatihan
-- menunggu penilaian akhir tahun
+- menunggu penilaian akhir tahun lalu memberikan teguran tertulis atas capaian yang belum memenuhi target
 - langsung menurunkan predikat kinerjanya
 - mengalihkan seluruh tugasnya kepada pegawai lain
 E: Pemantauan berkala memungkinkan intervensi dini melalui dialog, rencana perbaikan, dan dukungan.
@@ -511,7 +511,7 @@ E: JF keterampilan berjenjang Pemula, Terampil, Mahir, dan Penyelia.
 Q: Kenaikan jenjang jabatan fungsional bagi pejabat fungsional terutama mensyaratkan ………
 + terpenuhinya angka kredit kumulatif dan hasil uji kompetensi sesuai ketentuan
 - masa kerja minimal 10 tahun di instansi
-- rekomendasi kepala daerah
+- masa kerja di jenjang sebelumnya dan persetujuan tertulis dari organisasi profesi
 - jumlah anak buah tertentu
 E: Kenaikan jenjang JF ditentukan antara lain oleh angka kredit kumulatif dan uji kompetensi.
 ## Mutasi & promosi | sedang
@@ -524,7 +524,7 @@ E: Mutasi PNS antarinstansi atau antardaerah memerlukan pertimbangan teknis Kepa
 ## Mutasi & promosi | sedang
 Q: Tujuan mutasi PNS antara lain ………
 + pemerataan pegawai, pengembangan karier, dan pemenuhan kebutuhan organisasi
-- menghukum pegawai tanpa pemeriksaan
+- memberikan sanksi kepada pegawai yang tidak disukai pimpinan tanpa pemeriksaan
 - mengurangi tunjangan kinerja pegawai
 - memenuhi permintaan keluarga pegawai
 E: Mutasi bertujuan memenuhi kebutuhan organisasi, pemerataan, dan pengembangan karier.
@@ -611,7 +611,7 @@ Q: Pemutakhiran data mandiri oleh ASN melalui aplikasi resmi bertujuan agar …�
 + data kepegawaian nasional akurat dan mutakhir sebagai dasar kebijakan manajemen ASN
 - pegawai dapat mengubah golongan sendiri
 - data pribadi pegawai dapat dibagikan ke publik
-- pegawai tidak perlu lagi mengisi SKP
+- pegawai dapat menyesuaikan golongan dan masa kerjanya sendiri tanpa verifikasi instansi
 E: Data yang akurat menjadi dasar perencanaan, pengembangan, dan layanan kepegawaian.
 ## SIASN & data ASN | sedang
 Q: Nomor identitas yang melekat pada setiap PNS dan berlaku seumur hidup sebagai PNS disebut ………
@@ -624,7 +624,7 @@ E: NIP adalah nomor identitas PNS yang ditetapkan BKN.
 Q: Ditemukan perbedaan data tanggal lahir seorang PNS antara SIASN dan dokumen kependudukan terbaru. Langkah yang paling tepat adalah ………
 + melakukan peremajaan data sesuai prosedur dengan dokumen pendukung yang sah
 - mengabaikan perbedaan karena tidak penting
-- mengubah data di SIASN tanpa dokumen
+- menyamakan data kependudukan pegawai dengan data lama SIASN melalui surat keterangan atasan
 - meminta pegawai membuat dokumen baru sesuai data SIASN
 E: Perbaikan data harus melalui prosedur peremajaan dengan bukti dokumen yang sah.
 ## Penghargaan & kesejahteraan | sedang
@@ -679,7 +679,7 @@ E: Cuti karena alasan penting paling lama 1 bulan.
 ## Arsip kepegawaian | sedang
 Q: Dokumen kepegawaian yang memuat seluruh riwayat dan data PNS sejak pengangkatan hingga pemberhentian dikelola dalam bentuk ………
 + arsip kepegawaian (tata naskah/berkas kepegawaian)
-- buku tamu kantor
+- catatan pribadi atasan langsung (buku saku pimpinan)
 - notulen rapat pimpinan
 - daftar inventaris barang
 E: Arsip kepegawaian memuat riwayat lengkap PNS dan menjadi bukti hak serta kewajibannya.
@@ -695,7 +695,7 @@ Q: Kenaikan gaji berkala PNS diberikan secara reguler apabila ………
 + telah mencapai masa kerja golongan yang ditentukan dan kinerjanya memenuhi syarat
 - pegawai mengajukan permohonan kepada presiden
 - pegawai sedang menjalani hukuman disiplin berat
-- pegawai berpindah instansi
+- pegawai mengajukan permohonan secara langsung kepada presiden melalui kementerian terkait
 E: Kenaikan gaji berkala diberikan setiap mencapai masa kerja golongan tertentu dengan syarat kinerja.
 ## SIASN & data ASN | sedang
 Q: Aplikasi mandiri yang dapat digunakan ASN untuk melihat dan memutakhirkan data kepegawaiannya adalah ………

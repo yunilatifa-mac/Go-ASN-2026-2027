@@ -10,7 +10,7 @@ E: Tahap operasional konkret ditandai kemampuan berpikir logis tentang hal-hal k
 Q: Implikasi tahap operasional konkret bagi guru SD adalah ………
 + menggunakan benda nyata, peraga, dan contoh konkret dalam pembelajaran
 - langsung mengajarkan konsep abstrak tanpa contoh
-- menghindari kegiatan praktik
+- memberikan latihan soal berbentuk simbol tanpa bantuan gambar atau benda di sekitar peserta didik
 - mengutamakan hafalan definisi
 E: Anak pada tahap ini belajar efektif melalui pengalaman dan benda konkret.
 ## Perkembangan peserta didik | sedang
@@ -38,7 +38,7 @@ E: Scaffolding adalah dukungan sementara yang dikurangi saat peserta didik makin
 Q: Guru memberi pujian setiap kali peserta didik menyelesaikan tugas tepat waktu agar perilaku itu berulang. Strategi ini didasarkan pada teori belajar ………
 + behavioristik (penguatan positif)
 - konstruktivistik
-- humanistik
+- sosial-kognitif (belajar melalui pengamatan model)
 - kognitif Gestalt
 E: Penguatan positif adalah konsep utama behaviorisme operan.
 ## Teori belajar | sulit
@@ -79,7 +79,7 @@ E: Pendidikan inklusif mengakomodasi keberagaman peserta didik di sekolah regule
 ## Kebutuhan khusus & inklusi | sulit
 Q: Seorang peserta didik dengan disleksia kesulitan membaca teks panjang. Akomodasi pembelajaran yang tepat adalah ………
 + menyediakan teks yang lebih ringkas, audio, waktu tambahan, dan penilaian alternatif
-- menurunkan nilainya agar termotivasi
+- memberinya tugas membaca tambahan dua kali lipat agar kemampuan membacanya cepat mengejar teman
 - memintanya membaca keras di depan kelas setiap hari
 - mengecualikannya dari semua kegiatan membaca
 E: Akomodasi membantu peserta didik mengakses pembelajaran sesuai kebutuhannya.
@@ -88,14 +88,14 @@ Q: Peserta didik yang sangat mudah teralihkan perhatiannya dan sulit duduk tenan
 + ADHD, sehingga perlu pengamatan lanjut dan dukungan pembelajaran yang sesuai
 - kecerdasan rendah yang tidak dapat diubah
 - kenakalan yang harus dihukum
-- keterbatasan fisik permanen
+- kemalasan yang disengaja sehingga perlu diberi sanksi tegas agar menjadi disiplin di kelas
 E: Ciri gangguan pemusatan perhatian perlu disikapi dengan pengamatan dan dukungan, bukan hukuman.
 ## Perkembangan peserta didik | sedang
 Q: Remaja SMP sering sensitif terhadap penilaian teman sebaya. Implikasinya, guru sebaiknya ………
 + memberikan umpan balik secara santun dan pribadi, serta membangun iklim kelas yang aman
 - mengumumkan nilai terendah di depan kelas
 - membandingkan peserta didik satu sama lain secara terbuka
-- menghindari kerja kelompok
+- memberikan teguran keras di hadapan teman sekelas agar peserta didik cepat memperbaiki diri
 E: Iklim kelas yang aman mendukung perkembangan sosial-emosional remaja.
 ## Teori belajar | sedang
 Q: Semboyan Ki Hajar Dewantara "tut wuri handayani" bermakna ………
@@ -107,7 +107,7 @@ E: Ing ngarsa sung tuladha, ing madya mangun karsa, tut wuri handayani.
 ## Teori belajar | sulit
 Q: Menurut Ki Hajar Dewantara, pendidikan bertujuan menuntun segala kodrat anak. Implikasinya bagi guru adalah ………
 + memfasilitasi tumbuhnya potensi anak sesuai kodrat alam dan kodrat zaman
-- menyeragamkan semua peserta didik
+- menanamkan pengetahuan sebanyak-banyaknya karena anak dianggap kertas kosong
 - menentukan cita-cita setiap peserta didik
 - mengutamakan hukuman agar disiplin
 E: Guru berperan sebagai penuntun yang menghargai potensi dan keunikan anak.
@@ -121,7 +121,7 @@ E: Kecerdasan intrapersonal berkaitan dengan pemahaman diri.
 ## Perkembangan peserta didik | sedang
 Q: Asesmen nonkognitif di awal tahun ajaran, misalnya tentang minat dan kondisi sosial-emosional peserta didik, bermanfaat untuk ………
 + merancang pembelajaran yang sesuai kebutuhan dan kesejahteraan peserta didik
-- menentukan peringkat kelas
+- mengelompokkan peserta didik secara permanen berdasarkan latar belakang ekonomi keluarganya
 - memilih peserta didik yang boleh naik kelas
 - menggantikan rapor akhir semester
 E: Informasi nonkognitif membantu guru menyesuaikan strategi dan dukungan.
@@ -172,7 +172,7 @@ E: ATP mengurutkan tujuan pembelajaran menuju CP.
 Q: Rumusan tujuan pembelajaran yang paling baik adalah ………
 + Peserta didik dapat membandingkan dua jenis teks berdasarkan struktur dan kebahasaannya melalui diskusi kelompok
 - Guru menjelaskan tentang teks
-- Peserta didik mengerti teks
+- Guru menyampaikan seluruh materi teks secara lengkap agar peserta didik memahami semua bagian bab dengan baik
 - Memahami materi dengan baik
 E: Tujuan yang baik memuat kompetensi terukur, konten, dan variasi proses.
 ## Modul ajar | sedang
@@ -187,34 +187,34 @@ Q: Kriteria yang digunakan untuk menentukan apakah peserta didik telah mencapai 
 + kriteria ketercapaian tujuan pembelajaran (KKTP)
 - kriteria ketuntasan minimal (KKM)
 - standar nasional pendidikan
-- indeks prestasi
+- indeks capaian kelas yang ditetapkan kepala sekolah (ICK)
 E: KKTP menggantikan KKM dan disusun berdasarkan tujuan pembelajaran.
 ## Modul ajar | sulit
 Q: Guru merancang modul ajar dengan membuka pembelajaran melalui pertanyaan pemantik yang terkait kehidupan peserta didik. Tujuan utama pertanyaan pemantik adalah ………
 + membangkitkan rasa ingin tahu dan menghubungkan materi dengan pengalaman peserta didik
 - menguji hafalan materi sebelumnya
 - menghabiskan waktu awal pembelajaran
-- menentukan nilai akhir
+- mengulang definisi materi minggu lalu agar peserta didik siap menghadapi penilaian sumatif bab tersebut
 E: Pertanyaan pemantik menumbuhkan minat dan berpikir kritis sejak awal.
 ## Projek penguatan profil pelajar | sedang
 Q: Profil Pelajar Pancasila menggambarkan ………
 + karakter dan kompetensi yang diharapkan dimiliki peserta didik Indonesia
 - daftar mata pelajaran wajib
 - standar sarana prasarana sekolah
-- jadwal ujian nasional
+- kumpulan aturan tata tertib dan seragam yang wajib ditaati seluruh warga sekolah
 E: Profil Pelajar Pancasila memuat dimensi karakter dan kompetensi lulusan.
 ## Projek penguatan profil pelajar | sedang
 Q: Pembelajaran berbasis projek lintas disiplin untuk menguatkan karakter dan kompetensi peserta didik dengan mengangkat isu nyata di lingkungan sekitar bertujuan agar peserta didik ………
 + belajar secara kontekstual dan berkontribusi pada lingkungannya
 - menghafal teori sebanyak-banyaknya
 - mengikuti lomba antar sekolah
-- menghindari kerja kelompok
+- mengikuti lomba antarsekolah untuk mengharumkan nama satuan pendidikan
 E: Projek kontekstual mengaitkan pembelajaran dengan isu nyata.
 ## Kurikulum Merdeka | sedang
 Q: Pendekatan pembelajaran mendalam (deep learning) yang didorong Kementerian Pendidikan Dasar dan Menengah menekankan pembelajaran yang ………
 + berkesadaran (mindful), bermakna (meaningful), dan menggembirakan (joyful)
 - cepat, padat, dan berbasis hafalan
-- berpusat pada guru dan ceramah
+- berpusat pada penuntasan buku teks melalui latihan soal berulang dan ulangan harian
 - hanya berbasis teknologi digital
 E: Pembelajaran mendalam menekankan pengalaman belajar yang berkesadaran, bermakna, dan menggembirakan.
 ## Kurikulum Merdeka | sedang
@@ -222,7 +222,7 @@ Q: Dalam struktur kurikulum, kegiatan intrakurikuler berbeda dengan kokurikuler 
 + dirancang untuk memperkuat dan memperdalam kompetensi serta karakter melalui kegiatan yang terkait pembelajaran
 - merupakan kegiatan bebas tanpa tujuan
 - hanya berupa ekstrakurikuler olahraga
-- menggantikan seluruh mata pelajaran
+- merupakan kegiatan pilihan di luar jam sekolah yang tidak berkaitan dengan capaian pembelajaran mata pelajaran mana pun
 E: Kegiatan kokurikuler mendukung penguatan kompetensi dan karakter di luar tatap muka mata pelajaran.
 ## Tujuan & alur tujuan pembelajaran | sedang
 Q: Menurut taksonomi Bloom revisi, kata kerja "merancang" dan "menyusun produk baru" termasuk level ………
@@ -248,7 +248,7 @@ E: Backward design (Understanding by Design) dimulai dari tujuan akhir.
 ## Kurikulum Merdeka | sulit
 Q: Seorang guru menemukan sebagian besar peserta didik belum menguasai materi prasyarat sebelum masuk CP fase berikutnya. Langkah yang paling tepat adalah ………
 + menyesuaikan ATP dan memberikan pembelajaran sesuai tingkat capaian sebelum melanjutkan
-- tetap melanjutkan materi sesuai jadwal buku
+- tetap melanjutkan materi sesuai urutan buku teks agar target kurikulum tahun ini tercapai
 - memberikan nilai rendah kepada semua peserta didik
 - meminta orang tua mengajarkan materi prasyarat
 E: Kurikulum Merdeka memberi keleluasaan guru menyesuaikan pembelajaran dengan tingkat capaian peserta didik.
@@ -264,7 +264,7 @@ Q: Prinsip kurikulum operasional satuan pendidikan adalah ………
 + disusun sekolah dengan memperhatikan karakteristik peserta didik, satuan pendidikan, dan lingkungan
 - sama persis untuk seluruh sekolah di Indonesia
 - disusun oleh pengawas tanpa melibatkan guru
-- hanya berisi jadwal pelajaran
+- disusun dinas pendidikan secara seragam lalu sekolah tinggal menyalinnya tanpa menyesuaikan kondisi setempat
 E: Kurikulum operasional dikembangkan sesuai konteks satuan pendidikan.
 ## Tujuan & alur tujuan pembelajaran | sedang
 Q: Pemetaan kebutuhan belajar peserta didik sebelum menyusun tujuan pembelajaran dilakukan melalui ………
@@ -300,7 +300,7 @@ Q: Hasil asesmen awal menunjukkan tiga kelompok kesiapan belajar yang berbeda. S
 + mengelompokkan peserta didik secara fleksibel dan memberikan tugas berjenjang sesuai kesiapannya
 - memberikan materi yang sama dengan kecepatan yang sama untuk semua
 - menempatkan kelompok rendah di kelas terpisah secara permanen
-- hanya mengajar kelompok tertinggi
+- menunda pembelajaran sampai seluruh peserta didik mencapai kesiapan yang sama melalui latihan mandiri di rumah
 E: Pengelompokan fleksibel dan tugas berjenjang melayani perbedaan kesiapan tanpa pelabelan permanen.
 ## Model PBL, PjBL, discovery, inkuiri | sedang
 Q: Model pembelajaran yang diawali dengan menyajikan masalah autentik sebagai titik awal belajar adalah ………
@@ -341,20 +341,20 @@ E: Think-pair-share melatih berpikir mandiri dan kolaborasi.
 Q: Dalam model jigsaw, setiap anggota kelompok asal ………
 + mempelajari bagian materi tertentu di kelompok ahli lalu mengajarkannya kembali ke kelompok asal
 - mengerjakan seluruh materi sendiri
-- hanya mendengarkan guru
+- mengerjakan seluruh materi secara mandiri lalu membandingkan nilai akhirnya dengan anggota kelompok lain
 - bersaing secara individu
 E: Jigsaw membangun saling ketergantungan positif antaranggota.
 ## Pengelolaan kelas | sedang
 Q: Cara yang paling efektif untuk mencegah gangguan perilaku di kelas adalah ………
 + menyepakati aturan kelas bersama peserta didik dan menerapkannya secara konsisten
 - memberi hukuman berat untuk setiap kesalahan kecil
-- membiarkan peserta didik bebas tanpa aturan
+- memasang kamera di kelas dan mencatat setiap pelanggaran tanpa membicarakannya dengan peserta didik
 - mengeluarkan peserta didik dari kelas setiap kali ramai
 E: Kesepakatan kelas meningkatkan rasa memiliki dan disiplin positif.
 ## Pengelolaan kelas | sulit
 Q: Seorang peserta didik sering mengganggu teman saat pelajaran. Tindakan guru yang paling sesuai prinsip disiplin positif adalah ………
 + berbicara secara pribadi untuk memahami penyebabnya, lalu menyepakati langkah perbaikan bersama
-- mempermalukannya di depan kelas
+- memindahkannya duduk di depan meja guru tanpa pembicaraan, lalu melaporkannya ke wali kelas bila diulangi
 - mengurangi nilai mata pelajarannya
 - mengabaikannya agar ia berhenti sendiri
 E: Disiplin positif berfokus pada pemahaman penyebab dan pembentukan perilaku, bukan hukuman yang mempermalukan.
@@ -362,7 +362,7 @@ E: Disiplin positif berfokus pada pemahaman penyebab dan pembentukan perilaku, b
 Q: Pengaturan tempat duduk berbentuk huruf U paling cocok untuk kegiatan ………
 + diskusi kelas dan presentasi yang memerlukan interaksi tatap muka
 - ujian individu dengan pengawasan ketat
-- menonton film tanpa interaksi
+- ujian individu tertulis yang memerlukan pengawasan ketat dari guru
 - kerja kelompok kecil berempat
 E: Formasi U memudahkan diskusi dan interaksi semua peserta.
 ## Pemanfaatan teknologi pembelajaran | sedang
@@ -375,7 +375,7 @@ E: Flipped classroom membalik kegiatan: materi di rumah, pendalaman di kelas.
 ## Pemanfaatan teknologi pembelajaran | sedang
 Q: Prinsip pemilihan media pembelajaran yang tepat adalah ………
 + sesuai tujuan pembelajaran, karakteristik peserta didik, dan ketersediaan sarana
-- memilih media paling mahal
+- memakai media yang sama setiap pertemuan agar peserta didik terbiasa dan tidak bingung
 - selalu menggunakan teknologi terbaru
 - mengikuti media yang dipakai guru lain
 E: Media dipilih berdasarkan kesesuaian dengan tujuan dan konteks.
@@ -383,7 +383,7 @@ E: Media dipilih berdasarkan kesesuaian dengan tujuan dan konteks.
 Q: Guru ingin memanfaatkan aplikasi kecerdasan artifisial dalam pembelajaran menulis. Penggunaan yang paling tepat adalah ………
 + sebagai alat bantu memberi umpan balik dan ide, sambil mengajarkan etika serta mewajibkan karya tetap hasil pemikiran peserta didik
 - membiarkan peserta didik menyalin seluruh jawaban dari aplikasi
-- melarang semua penggunaan teknologi tanpa penjelasan
+- menyerahkan penulisan karangan sepenuhnya kepada aplikasi agar peserta didik fokus menghafal teori kebahasaan dan tata bahasa
 - menggunakan aplikasi untuk menilai tanpa pemeriksaan guru
 E: Teknologi dimanfaatkan secara etis untuk mendukung, bukan menggantikan, proses berpikir peserta didik.
 ## Pembelajaran berdiferensiasi | sedang
@@ -404,7 +404,7 @@ E: Pembelajaran kontekstual membantu peserta didik melihat makna materi dalam ke
 Q: Waktu tunggu (wait time) setelah guru mengajukan pertanyaan bermanfaat untuk ………
 + memberi kesempatan peserta didik berpikir sehingga jawaban lebih berkualitas
 - menghabiskan waktu pelajaran
-- membuat peserta didik cemas
+- menghabiskan sisa waktu pelajaran sambil guru menyiapkan pertanyaan berikutnya
 - menunjuk peserta didik tercepat saja
 E: Memberi waktu berpikir meningkatkan partisipasi dan kualitas jawaban.
 ## Pemanfaatan teknologi pembelajaran | sedang
@@ -446,7 +446,7 @@ E: Penilaian diri melatih peserta didik merefleksikan proses belajarnya.
 ## Asesmen diagnostik, formatif, sumatif | sulit
 Q: Hasil kuis formatif menunjukkan banyak peserta didik keliru konsep yang sama. Tindak lanjut yang paling tepat adalah ………
 + mengajarkan ulang konsep tersebut dengan pendekatan berbeda sebelum melanjutkan materi
-- mencatat nilai kuis sebagai nilai rapor
+- mencatat nilai kuis tersebut sebagai nilai rapor lalu melanjutkan materi sesuai jadwal
 - melanjutkan materi berikutnya sesuai jadwal
 - memberi hukuman kepada peserta didik yang salah
 E: Asesmen formatif digunakan untuk memperbaiki pembelajaran.
@@ -460,7 +460,7 @@ E: Rubrik memperjelas kriteria penilaian dan tingkat capaian.
 ## Rubrik & umpan balik | sedang
 Q: Umpan balik yang paling efektif bagi peserta didik adalah ………
 + spesifik tentang apa yang sudah baik dan apa yang perlu diperbaiki, serta diberikan tepat waktu
-- hanya berupa angka nilai
+- diberikan dalam bentuk peringkat kelas agar peserta didik termotivasi bersaing mengalahkan temannya
 - komentar umum seperti "kurang bagus"
 - diberikan sebulan setelah tugas dikumpulkan
 E: Umpan balik spesifik dan tepat waktu membantu peserta didik memperbaiki belajarnya.
@@ -489,7 +489,7 @@ E: p = 32 : 40 = 0,80, termasuk kategori mudah.
 Q: Butir soal yang lebih banyak dijawab benar oleh kelompok bawah daripada kelompok atas memiliki daya pembeda ………
 + negatif, sehingga soal perlu ditelaah atau dibuang
 - sangat baik
-- cukup
+- positif tinggi, sehingga soal layak dipertahankan tanpa revisi
 - nol dan ideal
 E: Daya pembeda negatif menunjukkan soal bermasalah.
 ## Analisis butir soal | sedang
@@ -511,19 +511,19 @@ Q: Deskripsi capaian pada rapor Kurikulum Merdeka sebaiknya ………
 + menjelaskan capaian kompetensi yang sudah dikuasai dan yang perlu ditingkatkan
 - hanya berisi angka tanpa penjelasan
 - membandingkan peserta didik dengan teman sekelasnya
-- berisi komentar tentang orang tua
+- berisi peringkat peserta didik dan catatan tentang kedisiplinan orang tuanya di sekolah
 E: Deskripsi rapor memberi informasi kualitatif tentang capaian dan area pengembangan.
 ## Rapor & tindak lanjut | sulit
 Q: Peserta didik belum mencapai KKTP pada beberapa tujuan pembelajaran. Tindak lanjut yang paling tepat adalah ………
 + memberikan pendampingan atau pembelajaran remedial pada tujuan yang belum tercapai
-- langsung menaikkan nilainya
+- menganggap capaian tersebut cukup karena nilai rata-rata kelas sudah melampaui KKTP yang ditetapkan
 - mengulang seluruh materi semester untuk semua peserta didik
 - membiarkan karena sudah akhir semester
 E: Tindak lanjut difokuskan pada tujuan pembelajaran yang belum dicapai.
 ## Asesmen diagnostik, formatif, sumatif | sedang
 Q: Asesmen kinerja paling tepat digunakan untuk menilai ………
 + keterampilan peserta didik melakukan praktik atau menghasilkan produk
-- hafalan definisi
+- kemampuan peserta didik mengingat definisi dan rumus melalui soal pilihan ganda
 - kehadiran peserta didik
 - kerapian seragam
 E: Asesmen kinerja menilai kemampuan melakukan tugas nyata.
@@ -531,13 +531,13 @@ E: Asesmen kinerja menilai kemampuan melakukan tugas nyata.
 Q: Penilaian antarteman (peer assessment) bermanfaat untuk ………
 + melatih peserta didik memberi umpan balik dan memahami kriteria kualitas karya
 - menggantikan seluruh penilaian guru
-- menentukan kelulusan
+- memberikan nilai akhir yang langsung dimasukkan ke rapor tanpa diperiksa oleh guru
 - mempermalukan teman yang kurang
 E: Penilaian antarteman mengembangkan kemampuan reflektif dan kolaboratif.
 ## Analisis butir soal | sedang
 Q: Pengecoh (distraktor) pilihan ganda dianggap berfungsi baik apabila ………
 + dipilih oleh sebagian peserta didik, terutama dari kelompok bawah
-- tidak pernah dipilih siapa pun
+- tidak pernah dipilih oleh siapa pun karena jelas-jelas keliru bagi semua peserta
 - lebih banyak dipilih kelompok atas daripada kunci
 - sama persis dengan kunci jawaban
 E: Distraktor yang baik cukup menarik bagi peserta didik yang belum menguasai materi.
@@ -596,7 +596,7 @@ Q: Seorang guru menawarkan les berbayar kepada peserta didiknya sendiri dengan j
 + kode etik guru karena memanfaatkan kedudukan untuk keuntungan pribadi dan merugikan keadilan penilaian
 - kompetensi pedagogik saja
 - hak guru untuk berpenghasilan
-- kebebasan akademik
+- hak guru untuk memperoleh penghasilan tambahan di luar gaji selama les dilakukan setelah jam pelajaran sekolah
 E: Penilaian harus objektif dan guru tidak boleh memanfaatkan hubungan profesional untuk keuntungan pribadi.
 ## Refleksi & pengembangan diri | sedang
 Q: Kegiatan guru merenungkan pembelajaran yang telah dilaksanakan untuk menemukan kekuatan dan hal yang perlu diperbaiki disebut ………
@@ -622,7 +622,7 @@ E: Komunitas belajar mendukung pengembangan profesional berkelanjutan.
 ## Kolaborasi dengan orang tua | sedang
 Q: Peserta didik yang biasanya aktif menjadi murung dan nilainya menurun. Langkah guru yang paling tepat adalah ………
 + berbicara secara pribadi dengan peserta didik dan berkomunikasi dengan orang tua untuk mencari penyebabnya
-- langsung memberi nilai rendah
+- memberi tugas tambahan agar peserta didik lebih sibuk dan melupakan masalahnya, lalu menilai kembali bulan depan
 - membiarkan karena urusan pribadi
 - mengumumkan masalahnya di kelas
 E: Perubahan perilaku perlu disikapi dengan pendekatan pribadi dan kolaborasi dengan orang tua.
@@ -638,12 +638,12 @@ Q: Peraturan mengenai pencegahan dan penanganan kekerasan di lingkungan satuan p
 + Tim Pencegahan dan Penanganan Kekerasan (TPPK)
 - komite olahraga
 - koperasi sekolah
-- tim akreditasi
+- Tim Pengembang Kurikulum Satuan Pendidikan (TPK)
 E: Permendikbudristek 46/2023 mewajibkan pembentukan TPPK di satuan pendidikan.
 ## Pencegahan perundungan & kekerasan | sulit
 Q: Guru menerima laporan bahwa seorang peserta didik dirundung temannya di media sosial. Langkah awal yang paling tepat adalah ………
 + memastikan keamanan korban, mendengarkan keterangannya, mengamankan bukti, dan melaporkan ke TPPK/sekolah
-- meminta korban menghapus akun media sosialnya
+- menunggu hasil rapat dewan guru minggu depan sebelum menanggapi laporan, sambil meminta korban tidak menceritakannya
 - menghukum pelaku di depan kelas tanpa klarifikasi
 - mengabaikan karena terjadi di luar jam sekolah
 E: Penanganan perundungan berfokus pada perlindungan korban dan mekanisme resmi sekolah.
@@ -652,12 +652,12 @@ Q: Tindakan berikut yang termasuk kekerasan psikis di sekolah adalah ………
 + menghina, mengejek, dan mengucilkan peserta didik secara berulang
 - memberi tugas tambahan sesuai kesepakatan
 - menegur dengan santun saat terlambat
-- memberi umpan balik atas tugas
+- meminta peserta didik memperbaiki tugas yang belum lengkap sesuai kriteria yang telah disepakati
 E: Penghinaan dan pengucilan berulang merupakan kekerasan psikis.
 ## Kompetensi guru & kode etik | sedang
 Q: Beban kerja guru menurut UU Guru dan Dosen paling sedikit ………
 + 24 jam tatap muka dan paling banyak 40 jam tatap muka per minggu
-- 12 jam tatap muka per minggu
+- 18 jam pelajaran per minggu, sisanya dapat diganti tugas tambahan
 - 30 jam tatap muka per minggu tanpa batas atas
 - 40 jam kerja per minggu tanpa tatap muka
 E: UU 14/2005 menetapkan beban kerja 24–40 jam tatap muka per minggu.
@@ -665,7 +665,7 @@ E: UU 14/2005 menetapkan beban kerja 24–40 jam tatap muka per minggu.
 Q: Program pengembangan keprofesian berkelanjutan bagi guru bertujuan untuk ………
 + meningkatkan kompetensi guru secara terus-menerus sesuai kebutuhan
 - menggantikan kewajiban mengajar
-- menentukan gaji pokok guru
+- menentukan besaran gaji pokok dan tunjangan guru setiap tahun anggaran
 - memindahkan guru ke sekolah lain
 E: PKB menjaga dan meningkatkan kompetensi guru sepanjang karier.
 ## Kompetensi guru & kode etik | sedang
@@ -673,19 +673,19 @@ Q: Sikap guru yang mencerminkan kompetensi kepribadian adalah ………
 + bertindak sesuai norma, jujur, dan menjadi teladan bagi peserta didik
 - menguasai banyak metode mengajar
 - mampu menyusun soal HOTS
-- aktif di media sosial
+- terampil menggunakan aplikasi digital dan aktif membuat konten pembelajaran daring
 E: Kompetensi kepribadian mencakup kepribadian yang mantap, berakhlak mulia, dan menjadi teladan.
 ## Kolaborasi dengan orang tua | sulit
 Q: Orang tua memprotes nilai anaknya dan menuduh guru tidak adil. Sikap guru yang paling profesional adalah ………
 + menjelaskan kriteria dan bukti penilaian secara terbuka serta membuka ruang perbaikan bila ada kekeliruan
 - mengubah nilai agar orang tua tidak marah
-- menolak bertemu orang tua
+- mempertahankan nilai tanpa penjelasan karena penilaian merupakan hak penuh guru dan tidak perlu dipertanggungjawabkan
 - melaporkan orang tua ke polisi
 E: Transparansi kriteria dan bukti penilaian menjaga akuntabilitas dan kepercayaan.
 ## Pencegahan perundungan & kekerasan | sedang
 Q: Upaya pencegahan perundungan yang paling efektif di sekolah adalah ………
 + membangun budaya sekolah yang aman dan inklusif, edukasi rutin, dan mekanisme pelaporan yang jelas
-- menambah jumlah ujian
+- memasang kamera pengawas di setiap sudut sekolah dan memberikan sanksi berat tanpa kegiatan edukasi
 - melarang peserta didik berbicara saat istirahat
 - menghukum seluruh kelas setiap ada masalah
 E: Pencegahan efektif bersifat sistemik melalui budaya, edukasi, dan sistem pelaporan.

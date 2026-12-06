@@ -10,28 +10,28 @@ E: Perpres 16/2018 dan perubahannya menjadi dasar PBJ pemerintah.
 Q: Prinsip pengadaan barang/jasa pemerintah meliputi ………
 + efisien, efektif, transparan, terbuka, bersaing, adil, dan akuntabel
 - cepat, murah, mudah, dan tertutup
-- seragam, terpusat, dan rahasia
+- cepat, murah, mudah, seragam, terpusat, tertutup, dan rahasia sesuai kebijakan pimpinan
 - rahasia, selektif, dan berjenjang
 E: Ketujuh prinsip tersebut tercantum dalam Perpres PBJ.
 ## Prinsip & etika pengadaan | sedang
 Q: Prinsip "bersaing" dalam pengadaan berarti ………
 + pengadaan dilakukan melalui persaingan sehat di antara penyedia yang setara dan memenuhi syarat
 - penyedia saling menjatuhkan dengan cara apa pun
-- hanya penyedia terbesar yang boleh ikut
+- setiap penyedia boleh saling menjatuhkan dengan cara apa pun asalkan harga yang ditawarkan menjadi paling rendah
 - harga terendah selalu menang tanpa evaluasi teknis
 E: Persaingan sehat mendorong diperolehnya penawaran terbaik.
 ## Prinsip & etika pengadaan | sedang
 Q: Anggota Pokja Pemilihan yang memiliki hubungan keluarga dengan salah satu peserta tender wajib ………
 + menyatakan adanya konflik kepentingan dan tidak terlibat dalam pemilihan paket tersebut
 - tetap mengevaluasi karena sudah ditugaskan
-- membantu kerabatnya memenangkan tender
+- tetap mengevaluasi seluruh penawaran secara objektif karena sudah ditugaskan, asalkan hubungan keluarga dirahasiakan
 - merahasiakan hubungan keluarga tersebut
 E: Etika PBJ melarang konflik kepentingan dalam proses pemilihan.
 ## Prinsip & etika pengadaan | sulit
 Q: Seorang PPK menerima hadiah dari penyedia setelah kontrak ditandatangani dengan alasan "ucapan terima kasih". Perbuatan tersebut ………
 + melanggar etika pengadaan dan berpotensi gratifikasi yang wajib dilaporkan
 - diperbolehkan karena kontrak sudah ditandatangani
-- termasuk biaya administrasi resmi
+- termasuk biaya administrasi resmi yang boleh diterima PPK sepanjang nilainya tidak melebihi batas tertentu
 - wajib diterima untuk menjaga hubungan baik
 E: Pelaku pengadaan dilarang menerima pemberian yang berkaitan dengan pengadaan.
 ## Pelaku pengadaan | sedang
@@ -80,7 +80,7 @@ E: Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah merumuskan kebijakan PBJ.
 Q: Kementerian/lembaga/perangkat daerah dalam PBJ wajib ………
 + menggunakan produk dalam negeri dan memberikan peran kepada usaha mikro, kecil, dan koperasi sesuai ketentuan
 - mengutamakan produk impor agar berkualitas
-- hanya bekerja sama dengan usaha besar
+- mengutamakan produk impor yang berkualitas tinggi dan memberikan paket pekerjaan terutama kepada usaha besar yang berpengalaman
 - menghindari koperasi sebagai penyedia
 E: Perpres PBJ mendorong produk dalam negeri dan peran usaha kecil.
 ## Penggunaan produk dalam negeri & UMK | sedang
@@ -116,7 +116,7 @@ E: RUP diumumkan melalui aplikasi SIRUP.
 Q: Langkah awal perencanaan pengadaan adalah ………
 + mengidentifikasi kebutuhan barang/jasa yang diperlukan untuk mencapai sasaran program
 - menetapkan pemenang tender
-- membuat kontrak
+- menetapkan calon penyedia yang akan diajak bekerja sama, kemudian menyesuaikan kebutuhan dengan produk yang ia tawarkan
 - melakukan serah terima
 E: Identifikasi kebutuhan menjadi dasar penentuan jenis, jumlah, dan cara pengadaan.
 ## Identifikasi kebutuhan | sulit
@@ -124,7 +124,7 @@ Q: Sebelum memutuskan membeli kendaraan baru, PPK menganalisis apakah kebutuhan 
 + analisis kebutuhan dan cara pemenuhan (make or buy/sewa atau beli)
 - evaluasi kualifikasi penyedia
 - analisis sanggah
-- audit kontrak
+- audit kontrak dan reviu dokumen pemilihan oleh APIP sebelum tender dilaksanakan
 E: Perencanaan yang baik mempertimbangkan pemanfaatan aset yang ada dan alternatif pemenuhan.
 ## Identifikasi kebutuhan | sedang
 Q: Penentuan cara pengadaan melalui penyedia atau swakelola dilakukan pada tahap ………
@@ -145,13 +145,13 @@ Q: Penyusunan spesifikasi teknis barang sebaiknya ………
 + menggunakan spesifikasi fungsi dan kinerja yang dibutuhkan tanpa mengarah ke merek tertentu
 - menyebut merek tertentu agar jelas
 - menyalin brosur satu penyedia
-- dibuat oleh calon penyedia
+- menyalin brosur dan spesifikasi dari satu penyedia agar mudah dipenuhi serta menyebut merek tertentu supaya jelas
 E: Spesifikasi yang mengarah ke merek membatasi persaingan.
 ## Spesifikasi teknis/KAK | sulit
 Q: Penyebutan merek dalam spesifikasi teknis dapat dilakukan apabila ………
 + dalam kondisi tertentu sesuai ketentuan, misalnya untuk komponen suku cadang atau bagian dari satu sistem yang sudah ada
 - PPK lebih menyukai merek tersebut
-- penyedia meminta
+- PPK telah terbiasa menggunakan merek tersebut dan penyedia merek itu bersedia memberikan potongan harga khusus kepada instansi
 - nilai paket sangat kecil
 E: Penyebutan merek dibatasi pada kondisi tertentu yang diatur ketentuan.
 ## Harga Perkiraan Sendiri | sedang
@@ -166,13 +166,13 @@ Q: HPS digunakan antara lain sebagai ………
 + alat untuk menilai kewajaran harga penawaran dan dasar batas tertinggi penawaran yang sah
 - dasar menghitung kerugian negara
 - jumlah pasti yang harus dibayar kepada penyedia
-- pengganti kontrak
+- pengganti kontrak sehingga pembayaran kepada penyedia selalu sama dengan nilai HPS yang telah ditetapkan
 E: HPS menjadi batas tertinggi penawaran dan alat menilai kewajaran harga, bukan dasar perhitungan kerugian negara.
 ## Harga Perkiraan Sendiri | sedang
 Q: Penyusunan HPS didasarkan pada ………
 + harga pasar setempat yang diperoleh dari survei menjelang pelaksanaan pengadaan dan data lain yang dapat dipertanggungjawabkan
 - harga penawaran tertinggi tahun lalu
-- keinginan PPK
+- keinginan PPK dan pagu anggaran yang tersedia dalam DIPA tanpa perlu survei harga pasar menjelang pelaksanaan pengadaan maupun data pendukung lainnya
 - harga yang diusulkan satu penyedia saja
 E: HPS disusun dengan keahlian dan data yang dapat dipertanggungjawabkan.
 ## Harga Perkiraan Sendiri | sulit
@@ -180,7 +180,7 @@ Q: Komponen yang boleh diperhitungkan dalam HPS adalah ………
 + keuntungan dan biaya tidak langsung (overhead) yang dianggap wajar serta pajak yang berlaku
 - biaya lain-lain yang tidak jelas peruntukannya
 - PPh penyedia sebagai komponen terpisah
-- biaya perjalanan pribadi PPK
+- honor tim pengadaan dan biaya perjalanan PPK yang dianggap sebagai bagian dari keuntungan wajar penyedia
 E: HPS memperhitungkan keuntungan dan overhead wajar; PPh tidak dimasukkan sebagai komponen tersendiri.
 ## Rancangan kontrak | sedang
 Q: Rancangan kontrak disusun oleh ………
@@ -200,7 +200,7 @@ E: Jenis kontrak ditetapkan PPK saat menyusun rancangan kontrak.
 Q: Persiapan pemilihan oleh Pokja Pemilihan meliputi antara lain ………
 + penetapan metode pemilihan, persyaratan kualifikasi, dan penyusunan dokumen pemilihan
 - penandatanganan kontrak
-- pembayaran uang muka
+- pemberian jaminan pelaksanaan oleh penyedia dan pembayaran uang muka sebelum pengumuman tender dimulai
 - pemeriksaan hasil pekerjaan
 E: Pokja menyiapkan dokumen dan persyaratan pemilihan berdasarkan dokumen persiapan dari PPK.
 ## Harga Perkiraan Sendiri | sedang
@@ -228,7 +228,7 @@ E: Konsolidasi dapat menghemat biaya melalui skala ekonomi.
 Q: Penetapan paket pengadaan dalam perencanaan dilakukan dengan memperhatikan ………
 + efisiensi, ketersediaan pelaku usaha, dan larangan memecah paket untuk menghindari tender
 - keinginan penyedia tertentu
-- jumlah pegawai di unit
+- kemudahan memecah paket menjadi beberapa paket kecil agar dapat dilaksanakan melalui pengadaan langsung
 - kemudahan pembayaran tunai
 E: Paket disusun berorientasi pada keluaran, efisiensi, dan persaingan yang sehat.
 #Pemilihan Penyedia
@@ -257,7 +257,7 @@ E: E-purchasing dilakukan melalui katalog elektronik atau toko daring.
 Q: Tender cepat dapat digunakan apabila ………
 + spesifikasi dan volume pekerjaan sudah dapat ditentukan secara rinci dan pelaku usaha telah terkualifikasi dalam sistem informasi kinerja penyedia
 - spesifikasi belum jelas
-- penyedia hanya satu
+- spesifikasi dan volume pekerjaan belum dapat ditentukan secara rinci sehingga perlu negosiasi teknis dan harga dengan beberapa calon penyedia sebelum penetapan
 - keadaan darurat bencana
 E: Tender cepat memanfaatkan data kualifikasi penyedia yang sudah terverifikasi.
 ## Metode pemilihan | sulit
@@ -265,7 +265,7 @@ Q: Penunjukan langsung dapat dilakukan dalam keadaan tertentu, antara lain …�
 + barang/jasa yang hanya dapat disediakan oleh satu pelaku usaha yang mampu atau pemegang hak paten
 - PPK ingin pekerjaan cepat selesai
 - penyedia merupakan kenalan pimpinan
-- nilai pengadaan besar
+- jadwal pelaksanaan pekerjaan sangat mendesak sehingga tidak sempat dilakukan tender meskipun banyak penyedia yang mampu
 E: Penunjukan langsung dibatasi untuk kondisi tertentu yang diatur Perpres.
 ## Metode pemilihan | sulit
 Q: Memecah paket pengadaan bernilai besar menjadi beberapa paket kecil untuk menghindari tender merupakan ………
@@ -284,7 +284,7 @@ E: Kualifikasi memastikan penyedia memenuhi syarat sebelum ditetapkan pemenang.
 ## Kualifikasi penyedia | sedang
 Q: Prakualifikasi dilakukan ………
 + sebelum pemasukan penawaran untuk pengadaan yang kompleks atau jasa konsultansi
-- setelah kontrak ditandatangani
+- setelah kontrak ditandatangani untuk semua jenis pengadaan agar kualifikasi penyedia dapat diperiksa selama pelaksanaan
 - setelah serah terima pekerjaan
 - hanya untuk pengadaan langsung
 E: Prakualifikasi menyaring penyedia sebelum mereka mengajukan penawaran.
@@ -293,7 +293,7 @@ Q: Pascakualifikasi dilakukan ………
 + bersamaan dengan atau setelah evaluasi penawaran
 - sebelum pengumuman tender
 - setelah masa pemeliharaan
-- hanya oleh penyedia
+- oleh penyedia sendiri melalui pernyataan diri sebelum penandatanganan kontrak
 E: Pascakualifikasi umumnya untuk pengadaan yang tidak kompleks.
 ## Evaluasi penawaran | sedang
 Q: Metode evaluasi penawaran barang/jasa lainnya yang menetapkan pemenang berdasarkan harga terendah dari penawaran yang memenuhi persyaratan teknis disebut ………
@@ -321,13 +321,13 @@ Q: Dalam evaluasi tender, Pokja menemukan dua penawaran dengan harga di bawah 80
 + melakukan klarifikasi kewajaran harga dan, bila menang, penyedia menaikkan jaminan pelaksanaan sesuai ketentuan
 - langsung menggugurkan karena terlalu murah
 - langsung menetapkan pemenang tanpa klarifikasi
-- membatalkan tender
+- langsung menggugurkan kedua penawaran karena harga di bawah 80% HPS pasti tidak wajar, lalu memilih penawaran dengan harga tertinggi
 E: Penawaran di bawah 80% HPS diklarifikasi kewajarannya; jaminan pelaksanaannya dihitung 5% dari HPS.
 ## Evaluasi penawaran | sedang
 Q: Kesalahan aritmatika dalam penawaran harga satuan pada kontrak harga satuan dikoreksi dengan ketentuan ………
 + volume dan harga satuan yang ditawarkan tetap, total harga dikoreksi sesuai perkalian
 - harga total yang ditawarkan selalu dipertahankan
-- penawaran langsung digugurkan
+- penawaran langsung digugurkan dan peserta dikenai sanksi daftar hitam karena kesalahan
 - harga satuan diganti oleh Pokja sesuka hati
 E: Koreksi aritmatika berdasarkan perkalian volume dan harga satuan.
 ## Sanggah & tender gagal | sedang
@@ -348,14 +348,14 @@ E: Sanggah banding hanya untuk pekerjaan konstruksi dan disertai jaminan sanggah
 Q: Tender dinyatakan gagal apabila, antara lain, ………
 + tidak ada peserta yang lulus evaluasi penawaran atau ditemukan persekongkolan
 - terdapat lebih dari tiga peserta
-- harga penawaran di bawah HPS
+- harga penawaran seluruh peserta berada di bawah HPS sehingga dianggap tidak wajar oleh Pokja
 - jadwal tender diumumkan di SPSE
 E: Tender gagal dapat disebabkan antara lain tidak ada penawaran yang memenuhi syarat atau indikasi KKN/persekongkolan.
 ## Sanggah & tender gagal | sedang
 Q: Setelah tender dinyatakan gagal, Pokja Pemilihan ………
 + melakukan evaluasi penyebab kegagalan lalu melakukan tender ulang atau tindak lanjut lain sesuai ketentuan
 - langsung menunjuk salah satu peserta tanpa prosedur
-- membagi paket kepada semua peserta
+- langsung menunjuk peserta dengan harga terendah sebagai pemenang tanpa evaluasi ulang karena tender dianggap sudah cukup bersaing
 - menghentikan seluruh kegiatan instansi
 E: Penyebab kegagalan dievaluasi sebelum menentukan langkah berikutnya.
 ## Metode pemilihan | sedang
@@ -369,7 +369,7 @@ E: Pengadaan langsung digunakan untuk nilai paket kecil sesuai batasan Perpres.
 Q: Sayembara digunakan untuk pengadaan yang ………
 + memerlukan gagasan, kreativitas, inovasi, dan metode pelaksanaan tertentu
 - bernilai paling rendah
-- bersifat darurat
+- harus segera dilaksanakan dalam keadaan darurat tanpa perlu penilaian gagasan dari peserta
 - hanya dapat dilakukan satu penyedia
 E: Sayembara membuka kompetisi gagasan, misalnya desain.
 ## Kualifikasi penyedia | sedang
@@ -389,7 +389,7 @@ E: Klarifikasi hanya memperjelas, bukan mengubah substansi penawaran.
 ## Metode pemilihan | sedang
 Q: Penetapan pemenang tender untuk paket di atas nilai tertentu dilakukan oleh ………
 + Pokja Pemilihan, kemudian PPK menerbitkan surat penunjukan penyedia
-- penyedia sendiri
+- PA/KPA berdasarkan usulan penyedia yang paling dikenal oleh unit pengguna
 - auditor eksternal
 - Bendahara Pengeluaran
 E: Pokja menetapkan pemenang; PPK menerbitkan SPPBJ.
@@ -398,7 +398,7 @@ Q: Indikasi persekongkolan antarpeserta tender antara lain ………
 + kesamaan dokumen penawaran dan pola harga yang tidak wajar antarpeserta
 - peserta mengunggah penawaran tepat waktu
 - harga penawaran bervariasi wajar
-- jumlah peserta banyak
+- banyaknya peserta yang berasal dari berbagai daerah dengan pengalaman pekerjaan beragam
 E: Kesamaan dokumen dan pola harga merupakan red flag persekongkolan.
 ## Sanggah & tender gagal | sedang
 Q: Jawaban atas sanggah peserta disampaikan oleh ………
@@ -454,7 +454,7 @@ E: Perubahan kontrak dilakukan melalui adendum.
 Q: Perubahan kontrak yang menambah nilai kontrak akibat penambahan pekerjaan dibatasi paling tinggi ………
 + 10% dari harga yang tercantum dalam kontrak awal
 - 25% dari harga kontrak awal
-- 50% dari HPS
+- tidak dibatasi selama anggaran dalam DIPA masih tersedia
 - tidak dibatasi
 E: Penambahan nilai akibat perubahan kontrak dibatasi 10% dari nilai kontrak awal.
 ## Serah terima & denda | sedang
@@ -474,7 +474,7 @@ E: Selama masa pemeliharaan, penyedia wajib memperbaiki cacat mutu.
 ## Serah terima & denda | sulit
 Q: Penyedia terlambat menyelesaikan pekerjaan karena kelalaiannya. Tindakan PPK yang sesuai ketentuan adalah ………
 + mengenakan denda keterlambatan dan, bila diperkirakan dapat selesai, memberikan kesempatan sesuai ketentuan
-- membayar penuh tanpa denda
+- memberikan perpanjangan waktu tanpa batas dan tanpa denda karena keterlambatan dianggap wajar oleh PPK
 - langsung memutus kontrak tanpa evaluasi dalam semua kasus
 - menambah nilai kontrak sebagai kompensasi
 E: Keterlambatan karena kesalahan penyedia dikenai denda; pemberian kesempatan dapat dilakukan bila memenuhi syarat.
@@ -488,7 +488,7 @@ E: Kontrak tahun jamak memerlukan persetujuan sesuai ketentuan.
 ## Perubahan kontrak & addendum | sedang
 Q: Keadaan kahar (force majeure) dalam kontrak adalah ………
 + keadaan di luar kehendak para pihak yang tidak dapat diperkirakan sehingga kewajiban kontrak tidak dapat dipenuhi
-- kelalaian penyedia
+- keadaan ketika penyedia lalai atau kekurangan modal sehingga kewajiban kontrak tidak dapat dipenuhi tepat waktu dan dimintakan perpanjangan
 - kesalahan perhitungan HPS
 - keterlambatan pembayaran oleh penyedia
 E: Keadaan kahar membebaskan para pihak dari sanksi sepanjang memenuhi ketentuan.
@@ -498,21 +498,21 @@ Q: Aplikasi yang digunakan untuk melaksanakan tender/seleksi secara elektronik a
 + Sistem Pengadaan Secara Elektronik (SPSE)
 - SIRUP
 - SAKTI
-- SIPD
+- Sistem Informasi Pemerintahan Daerah (SIPD)
 E: Tender dan seleksi dilaksanakan melalui SPSE.
 ## SPSE | sedang
 Q: Manfaat utama pengadaan secara elektronik adalah ………
 + meningkatkan transparansi, efisiensi, dan akuntabilitas serta mengurangi tatap muka yang rawan KKN
 - menghilangkan kebutuhan evaluasi penawaran
 - membuat dokumen pengadaan rahasia
-- mengurangi jumlah penyedia
+- membatasi jumlah penyedia yang boleh ikut sehingga pemenang dapat ditentukan lebih cepat oleh sistem
 E: E-procurement memperkuat transparansi dan efisiensi pengadaan.
 ## SPSE | sulit
 Q: Server SPSE mengalami gangguan menjelang batas akhir pemasukan penawaran sehingga banyak peserta gagal mengunggah dokumen. Tindakan Pokja yang tepat adalah ………
 + melakukan perubahan jadwal sesuai ketentuan dan mengumumkannya kepada seluruh peserta
 - menutup tender dengan peserta yang berhasil saja
 - menerima penawaran melalui surel pribadi
-- menetapkan pemenang tanpa evaluasi
+- menutup tender dengan peserta yang berhasil mengunggah saja dan menetapkan pemenang tanpa perubahan jadwal
 E: Keadaan teknis yang menghambat proses diatasi dengan perubahan jadwal yang transparan.
 ## Katalog elektronik | sedang
 Q: Sistem informasi elektronik yang memuat daftar, jenis, spesifikasi teknis, TKDN, produk, dan harga barang/jasa dari berbagai penyedia disebut ………
@@ -532,13 +532,13 @@ E: Katalog dikelola LKPP (nasional), K/L (sektoral), dan pemerintah daerah (loka
 Q: Keunggulan pembelian melalui katalog elektronik dibandingkan tender untuk barang standar adalah ………
 + proses lebih cepat karena harga dan spesifikasi telah tersedia dan dapat dibandingkan
 - tidak perlu memeriksa barang saat diterima
-- tidak memerlukan anggaran
+- pembayaran dilakukan langsung oleh penyedia katalog sehingga tidak memerlukan anggaran dalam DIPA
 - penyedia bebas mengubah harga setelah pesanan
 E: E-purchasing mempersingkat proses untuk barang yang sudah tayang di katalog.
 ## Toko daring | sedang
 Q: Pengadaan barang/jasa bernilai kecil melalui toko daring (marketplace) yang terhubung dengan sistem pengadaan pemerintah bertujuan ………
 + mempermudah pembelian dan memberi akses pasar bagi usaha mikro dan kecil
-- menghindari pencatatan transaksi
+- pembelian tidak perlu dicatat dan dipertanggungjawabkan kepada APIP karena nilainya kecil
 - membeli barang mewah untuk pejabat
 - menggantikan tender untuk semua nilai
 E: Toko daring memudahkan belanja pemerintah bernilai kecil dan mendorong UMK.
@@ -546,20 +546,20 @@ E: Toko daring memudahkan belanja pemerintah bernilai kecil dan mendorong UMK.
 Q: Fungsi utama SIRUP adalah ………
 + mengumumkan rencana umum pengadaan agar diketahui publik dan pelaku usaha
 - melaksanakan tender
-- membayar penyedia
+- membayar penyedia secara elektronik setelah pekerjaan selesai diperiksa PPK
 - menyimpan arsip kontrak saja
 E: SIRUP membuka informasi rencana pengadaan sejak awal tahun.
 ## SIRUP | sedang
 Q: Pengumuman RUP sejak awal tahun anggaran bermanfaat bagi pelaku usaha untuk ………
 + mempersiapkan diri mengikuti pengadaan yang direncanakan
 - mengetahui pemenang tender
-- mengajukan sanggah
+- mengajukan sanggah atas rencana pengadaan sebelum pemilihan penyedia dimulai
 - menerima pembayaran
 E: Transparansi perencanaan meningkatkan partisipasi penyedia.
 ## SPSE | sedang
 Q: Sistem informasi yang memuat data kualifikasi dan kinerja pelaku usaha sehingga dapat dimanfaatkan dalam pemilihan penyedia adalah ………
 + Sistem Informasi Kinerja Penyedia (SIKaP)
-- SAKTI
+- Sistem Aplikasi Keuangan Tingkat Instansi (SAKTI)
 - SIASN
 - SRIKANDI
 E: SIKaP menyimpan data kualifikasi dan kinerja penyedia.
@@ -568,26 +568,26 @@ Q: Dokumen penawaran peserta tender yang diunggah ke SPSE dilindungi dengan …�
 + enkripsi sehingga hanya dapat dibuka pada jadwal pembukaan penawaran
 - kata sandi yang diumumkan ke publik
 - pencetakan oleh Pokja sebelum batas akhir
-- pengiriman surel ke pimpinan
+- kata sandi yang diumumkan kepada seluruh peserta agar dapat saling memeriksa penawaran
 E: Enkripsi mencegah dokumen dibuka sebelum waktunya.
 ## Katalog elektronik | sedang
 Q: Sebelum memesan melalui katalog elektronik, Pejabat Pengadaan/PPK sebaiknya ………
 + membandingkan spesifikasi, harga, dan ketentuan pengiriman dari beberapa produk yang sesuai kebutuhan
-- memilih produk termahal
+- memilih produk dengan harga termahal karena dianggap paling berkualitas tanpa perlu membandingkan dengan produk lain di katalog
 - memilih penyedia yang dikenal pribadi
 - tidak memeriksa spesifikasi
 E: Pembandingan memastikan nilai terbaik bagi uang negara.
 ## Toko daring | sedang
 Q: Barang yang dibeli melalui toko daring tetap harus ………
 + diperiksa kesesuaiannya saat diterima dan didokumentasikan pembayarannya
-- dibayar tanpa bukti
+- dibayar menggunakan rekening pribadi pegawai tanpa bukti agar proses pembelian lebih cepat dan sederhana
 - dibeli atas nama pribadi
 - disimpan tanpa pencatatan
 E: Prinsip akuntabilitas tetap berlaku pada pembelian daring.
 ## SPSE | sulit
 Q: Penyedia yang terbukti melakukan perbuatan curang dalam pengadaan dapat dikenai sanksi berupa ………
 + pencantuman dalam daftar hitam sehingga dilarang mengikuti pengadaan dalam jangka waktu tertentu
-- kenaikan nilai kontrak
+- pengurangan nilai kontrak yang sedang berjalan tanpa larangan mengikuti pengadaan berikutnya sepanjang penyedia mengembalikan kerugian
 - pemberian proyek tambahan
 - pembebasan dari kewajiban kontrak
 E: Sanksi daftar hitam melindungi pengadaan dari penyedia yang tidak berintegritas.
@@ -630,7 +630,7 @@ E: Swakelola tipe IV memberdayakan kelompok masyarakat penerima manfaat.
 ## Pengadaan darurat | sedang
 Q: Pengadaan barang/jasa dalam rangka penanganan keadaan darurat bencana dilaksanakan dengan ………
 + prosedur khusus yang cepat namun tetap akuntabel dan dapat diaudit
-- tanpa pencatatan sama sekali
+- pembelian langsung tanpa dokumentasi karena keselamatan masyarakat lebih penting daripada akuntabilitas
 - tender biasa dengan jadwal normal
 - menunggu tahun anggaran berikutnya
 E: Pengadaan darurat menyederhanakan proses tanpa menghilangkan akuntabilitas.
@@ -638,7 +638,7 @@ E: Pengadaan darurat menyederhanakan proses tanpa menghilangkan akuntabilitas.
 Q: Dalam pengadaan darurat, PPK dapat menunjuk penyedia terdekat yang sedang melaksanakan pekerjaan sejenis atau pelaku usaha lain yang mampu, kemudian ………
 + membuat kontrak dan melakukan pembayaran berdasarkan hasil pemeriksaan biaya yang wajar
 - membayar sesuai permintaan penyedia tanpa pemeriksaan
-- tidak perlu membuat dokumen apa pun
+- pembayaran ditetapkan berdasarkan harga yang diajukan penyedia tanpa perlu dokumen kontrak
 - menyerahkan seluruh tanggung jawab kepada penyedia
 E: Pembayaran pengadaan darurat didasarkan pada biaya riil yang diperiksa.
 ## Pengadaan dikecualikan | sedang
@@ -646,7 +646,7 @@ Q: Pengadaan yang dikecualikan dari ketentuan Perpres PBJ antara lain ………
 + pengadaan oleh Badan Layanan Umum yang memiliki pengaturan tersendiri sesuai ketentuan
 - pembelian ATK satuan kerja
 - pembangunan gedung kantor kementerian
-- pengadaan kendaraan dinas
+- pengadaan alat tulis kantor dan kendaraan dinas pada satuan kerja kementerian yang dibiayai APBN
 E: Beberapa pengadaan seperti pada BLU dapat diatur tersendiri sesuai ketentuan.
 ## Tipe swakelola | sedang
 Q: Dokumen yang menjadi dasar pelaksanaan swakelola tipe II sampai IV adalah ………
@@ -660,12 +660,12 @@ Q: Kriteria barang/jasa yang dapat diadakan melalui swakelola antara lain ……
 + yang tidak diminati pelaku usaha atau memerlukan partisipasi masyarakat
 - semua barang standar yang tersedia di katalog
 - pekerjaan konstruksi bernilai besar dan kompleks
-- kendaraan dinas pejabat
+- perlengkapan kantor yang banyak dijual oleh penyedia di pasar dan mudah dibandingkan harganya
 E: Swakelola dipilih bila lebih tepat dilaksanakan sendiri atau oleh pihak tertentu.
 ## Pengadaan darurat | sulit
 Q: Setelah pengadaan dalam keadaan darurat selesai, PPK wajib ………
 + melaporkan dan menyampaikan pertanggungjawaban serta pemeriksaan oleh APIP/BPKP sesuai ketentuan
 - memusnahkan dokumen pengadaan
 - menunjuk penyedia yang sama untuk semua paket tahun depan
-- menghapus data dari sistem
+- menghapus data transaksi dari sistem pengadaan dan memusnahkan dokumen agar tidak menjadi temuan pemeriksaan di kemudian hari
 E: Pengadaan darurat tetap diperiksa untuk memastikan kewajaran harga dan akuntabilitas.

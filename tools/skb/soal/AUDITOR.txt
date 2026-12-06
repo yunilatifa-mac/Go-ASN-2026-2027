@@ -10,7 +10,7 @@ E: Pengawasan intern dilakukan oleh APIP, yaitu BPKP, inspektorat jenderal, dan 
 Q: Kegiatan pengawasan intern menurut PP 60/2008 meliputi ………
 + audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya
 - perencanaan, penganggaran, dan pelaksanaan
-- penyidikan, penuntutan, dan peradilan
+- perencanaan, penganggaran, pelaksanaan, dan pertanggungjawaban keuangan
 - sosialisasi, pelatihan, dan sertifikasi saja
 E: PP 60/2008 Pasal 48 menyebut audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lain.
 ## Jenis pengawasan intern | sedang
@@ -46,7 +46,7 @@ Q: Kecermatan profesional (due professional care) berarti auditor ………
 + menggunakan kehati-hatian, keahlian, dan pertimbangan sebagaimana auditor yang berhati-hati dan kompeten
 - harus menemukan semua kesalahan tanpa kecuali
 - bekerja secepat mungkin tanpa dokumentasi
-- mengikuti keinginan pihak yang diaudit
+- harus menemukan seluruh kesalahan dan kecurangan tanpa kecuali sehingga memberikan jaminan mutlak kepada pengguna laporan
 E: Kecermatan profesional menuntut kehati-hatian yang wajar, bukan kesempurnaan mutlak.
 ## Independensi & objektivitas | sedang
 Q: Seorang auditor ditugaskan mengaudit unit tempat ia bekerja sebagai bendahara satu tahun lalu. Hal ini berpotensi mengganggu ………
@@ -60,7 +60,7 @@ Q: Jika auditor mengetahui adanya gangguan independensi sebelum penugasan dimula
 + mengungkapkan gangguan tersebut kepada pimpinan agar dapat diganti atau dicari solusi
 - tetap melaksanakan audit tanpa memberi tahu siapa pun
 - menyerahkan penugasan kepada auditee
-- membatalkan audit tanpa penjelasan
+- menyelesaikan penugasan terlebih dahulu lalu mengungkapkan gangguan tersebut dalam lampiran laporan
 E: Gangguan independensi wajib diungkapkan kepada pihak yang berwenang.
 ## Kode etik AAIPI | sedang
 Q: Prinsip kode etik auditor intern yang mengharuskan auditor tidak mengungkapkan informasi yang diperoleh selama audit tanpa kewenangan adalah ………
@@ -88,7 +88,7 @@ Q: Peran APIP sebagai konsultan (consulting activity) antara lain berupa ……�
 + memberikan saran perbaikan tata kelola dan pengendalian atas permintaan manajemen
 - mengambil alih keputusan manajemen
 - melaksanakan kegiatan operasional unit
-- menandatangani dokumen pembayaran
+- menjalankan fungsi pengadaan barang dan jasa sekaligus memeriksa hasil pekerjaannya sendiri di unit
 E: Dalam jasa konsultansi, APIP memberi saran tanpa mengambil alih tanggung jawab manajemen.
 ## Jenis pengawasan intern | sulit
 Q: Dalam model tiga lini (three lines model), fungsi audit intern berada pada ………
@@ -178,7 +178,7 @@ E: Pembatasan akses fisik melindungi aset dari kehilangan dan penyalahgunaan.
 ## Maturitas SPIP | sedang
 Q: Penilaian maturitas penyelenggaraan SPIP bertujuan untuk ………
 + mengukur tingkat kematangan penerapan SPIP dan menentukan area perbaikan
-- menghitung jumlah pegawai
+- menetapkan opini atas laporan keuangan dan besaran tunjangan kinerja pegawai
 - menetapkan opini laporan keuangan
 - menentukan besaran tunjangan
 E: Maturitas SPIP mengukur kematangan penerapan pengendalian intern.
@@ -230,7 +230,7 @@ Q: Opini BPK "Tidak Menyatakan Pendapat" (disclaimer) diberikan apabila ……�
 + pemeriksa tidak dapat memperoleh bukti yang cukup untuk menyatakan opini
 - laporan keuangan disajikan wajar seluruhnya
 - terdapat sedikit salah saji yang tidak material
-- entitas tidak memiliki anggaran
+- terdapat satu salah saji material yang dapat diisolasi dan tidak berdampak pervasif
 E: Disclaimer diberikan karena pembatasan lingkup yang sangat material.
 ## Laporan keuangan pemerintah | sedang
 Q: Salah saji dianggap material apabila ………
@@ -250,7 +250,7 @@ E: Rasio likuiditas, misalnya rasio lancar, mengukur kemampuan membayar kewajiba
 Q: Rasio lancar sebuah BUMD naik tajam, tetapi sebagian besar aset lancarnya berupa piutang yang sudah lama tidak tertagih. Simpulan auditor yang paling tepat adalah ………
 + likuiditas sebenarnya perlu diuji lebih lanjut karena kualitas piutang meragukan
 - likuiditas BUMD sangat baik tanpa perlu pengujian
-- BUMD pasti bangkrut tahun depan
+- aset lancar yang besar menunjukkan kemampuan BUMD membayar seluruh kewajibannya secara tepat waktu
 - rasio lancar tidak relevan dalam audit
 E: Rasio harus dibaca bersama kualitas komponennya; piutang macet menurunkan likuiditas riil.
 ## Penyusutan | sedang
@@ -273,7 +273,7 @@ Q: Bukti audit yang umumnya paling andal adalah ………
 + bukti yang diperoleh langsung dari pihak eksternal independen, misalnya konfirmasi bank
 - keterangan lisan pegawai yang diaudit
 - dokumen internal yang dibuat auditee tanpa pengendalian
-- fotokopi dokumen tanpa pembanding
+- salinan dokumen pendukung yang diserahkan auditee melalui surel tanpa dicocokkan dengan aslinya
 E: Bukti dari sumber independen di luar auditee lebih andal daripada bukti internal.
 ## Prosedur & teknik audit | sedang
 Q: Teknik audit untuk memastikan keberadaan aset tetap dengan melihat langsung fisiknya disebut ………
@@ -314,7 +314,7 @@ E: Sampling nonstatistik mengandalkan pertimbangan profesional auditor.
 Q: Risiko bahwa auditor menyimpulkan pengendalian efektif padahal sebenarnya tidak efektif disebut ………
 + risiko penilaian risiko pengendalian terlalu rendah (risiko sampling yang berbahaya bagi efektivitas audit)
 - risiko penolakan yang salah
-- risiko inheren
+- risiko deteksi atas saldo akun (detection risk), yaitu prosedur substantif gagal menemukan salah saji yang material
 - risiko bisnis entitas
 E: Risiko ini membuat auditor terlalu mengandalkan pengendalian sehingga pengujian substantif kurang memadai.
 ## Kertas kerja | sedang
@@ -322,12 +322,12 @@ Q: Kertas kerja audit yang baik harus memenuhi syarat ………
 + lengkap, akurat, jelas, dan dapat dipahami auditor lain yang tidak terlibat
 - hanya dipahami oleh auditor penyusunnya
 - berisi simpulan tanpa bukti pendukung
-- dibuat setelah laporan diterbitkan
+- berisi simpulan auditor tanpa bukti pendukung karena bukti cukup disimpan oleh auditee
 E: Kertas kerja harus memungkinkan auditor berpengalaman lain memahami prosedur, bukti, dan simpulannya.
 ## Bukti audit | sedang
 Q: Dua kriteria utama bukti audit yang memadai adalah ………
 + cukup (kuantitas) dan tepat (relevan dan andal)
-- murah dan cepat
+- tertulis dan ditandatangani oleh pimpinan entitas yang diaudit
 - tertulis dan berwarna
 - banyak dan rahasia
 E: Bukti harus cukup jumlahnya dan tepat kualitasnya.
@@ -377,7 +377,7 @@ E: Pencapaian output tidak menjamin outcome; efektivitas diukur dari hasil yang 
 ## Audit pengadaan barang/jasa | sedang
 Q: Indikasi persekongkolan tender antarpeserta dapat terlihat dari ………
 + dokumen penawaran yang memiliki kesamaan kesalahan ketik dan format serta harga yang berpola
-- jumlah peserta tender yang banyak
+- banyaknya peserta yang memasukkan penawaran secara tepat waktu dengan harga yang berbeda-beda
 - penawaran yang diunggah tepat waktu
 - harga penawaran yang bervariasi wajar
 E: Kesamaan dokumen dan pola harga merupakan indikator umum persekongkolan.
@@ -386,14 +386,14 @@ Q: Pekerjaan konstruksi dinyatakan selesai 100% dalam berita acara, tetapi pemer
 + kekurangan volume pekerjaan yang berindikasi kelebihan pembayaran
 - kelebihan volume pekerjaan
 - keterlambatan administrasi semata
-- penghematan anggaran
+- perubahan desain yang sah sehingga cukup dicatat dalam laporan tanpa perhitungan pembayaran
 E: Pembayaran 100% atas volume yang kurang berarti terjadi kelebihan pembayaran.
 ## Audit pengadaan barang/jasa | sulit
 Q: Pemecahan paket pengadaan bernilai besar menjadi beberapa paket kecil agar dapat dilakukan pengadaan langsung merupakan ………
 + pelanggaran yang bertujuan menghindari tender dan berisiko merugikan negara
 - strategi efisiensi yang dianjurkan
 - kebijakan wajib untuk mendukung UMK
-- prosedur normal dalam swakelola
+- praktik yang dibenarkan untuk mempercepat penyerapan anggaran dan memberi kesempatan kepada penyedia lokal
 E: Memecah paket untuk menghindari tender dilarang dalam ketentuan pengadaan barang/jasa.
 ## Indikasi fraud | sedang
 Q: Tiga faktor pendorong kecurangan dalam teori segitiga kecurangan (fraud triangle) adalah ………
@@ -412,7 +412,7 @@ E: Pengendalian intern yang baik mengurangi kesempatan untuk berbuat curang.
 ## Indikasi fraud | sulit
 Q: Gaya hidup pegawai bagian keuangan yang tidak sebanding dengan penghasilannya merupakan ………
 + red flag yang perlu didalami, bukan bukti kecurangan dengan sendirinya
-- bukti langsung terjadinya korupsi
+- bukti langsung terjadinya korupsi yang cukup untuk segera memberhentikan pegawai tersebut
 - hal yang tidak perlu diperhatikan auditor
 - dasar untuk langsung memberhentikan pegawai
 E: Red flag menjadi petunjuk awal yang harus didukung bukti lebih lanjut.
@@ -428,7 +428,7 @@ Q: Menurut UU Perbendaharaan Negara, kerugian negara adalah ………
 + kekurangan uang, surat berharga, dan barang yang nyata dan pasti jumlahnya akibat perbuatan melawan hukum baik sengaja maupun lalai
 - setiap selisih anggaran dan realisasi
 - potensi pendapatan yang belum tertagih
-- semua belanja yang tidak terserap
+- setiap selisih antara anggaran dan realisasi belanja yang terjadi pada akhir tahun anggaran, termasuk sisa dana yang tidak terserap oleh satuan kerja
 E: UU 1/2004 mendefinisikan kerugian negara sebagai kekurangan yang nyata dan pasti jumlahnya.
 ## Audit pengadaan barang/jasa | sedang
 Q: Dalam audit pengadaan, harga satuan barang yang jauh di atas harga katalog elektronik untuk spesifikasi sama mengindikasikan ………

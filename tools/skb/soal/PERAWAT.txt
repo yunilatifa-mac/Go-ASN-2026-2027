@@ -39,7 +39,7 @@ Q: Kriteria hasil keperawatan yang baik harus bersifat ………
 + spesifik, dapat diukur, dapat dicapai, realistis, dan memiliki batas waktu
 - umum agar mudah tercapai
 - berdasarkan diagnosis medis saja
-- tanpa batas waktu
+- bersifat umum dan tanpa batas waktu agar mudah dicapai oleh pasien maupun perawat
 E: Kriteria hasil disusun SMART agar dapat dievaluasi.
 ## Luaran (SLKI) & intervensi (SIKI) | sedang
 Q: Intervensi keperawatan dalam SIKI terdiri atas tindakan ………
@@ -100,7 +100,7 @@ E: Relaksasi dan distraksi adalah intervensi nonfarmakologis untuk mengurangi ny
 ## Dokumentasi asuhan | sedang
 Q: Prinsip dokumentasi keperawatan yang benar adalah ………
 + ditulis segera setelah tindakan, jelas, objektif, dan dibubuhi nama serta paraf perawat
-- ditulis di akhir sif berdasarkan ingatan
+- ditulis pada akhir sif berdasarkan ingatan perawat dan boleh dikoreksi dengan cairan penghapus
 - boleh dihapus dengan cairan koreksi bila salah
 - diisi oleh rekan yang tidak melakukan tindakan
 E: Dokumentasi harus akurat, tepat waktu, dan dapat dipertanggungjawabkan.
@@ -116,7 +116,7 @@ E: Hipertensi umumnya didefinisikan bila tekanan darah ≥ 140/90 mmHg.
 Q: Keluhan khas pasien infark miokard akut adalah ………
 + nyeri dada seperti ditekan yang menjalar ke lengan kiri, lebih dari 20 menit, disertai keringat dingin
 - nyeri dada tajam saat ditekan dinding dada
-- nyeri perut kanan bawah
+- nyeri dada tajam yang bertambah saat dinding dada ditekan dan berkurang dengan perubahan posisi, berlangsung beberapa detik saja
 - sakit kepala berdenyut sebelah
 E: Nyeri dada tipikal iskemia berlangsung lama, menjalar, dan disertai gejala otonom.
 ## Sistem kardiovaskular & respirasi | sedang
@@ -131,12 +131,12 @@ Q: Pasien PPOK dengan retensi CO₂ mendapat terapi oksigen. Hal yang perlu dipe
 + memberikan oksigen konsentrasi rendah sesuai instruksi dan memantau tingkat kesadaran serta pernapasan
 - memberikan oksigen 15 liter/menit tanpa pemantauan
 - menghentikan oksigen bila pasien tampak tenang
-- membaringkan pasien datar
+- memberikan oksigen aliran tinggi melalui masker nonrebreathing dan membaringkan pasien datar agar ventilasi lebih maksimal
 E: Pada PPOK, oksigen diberikan terkontrol untuk mencegah depresi napas akibat retensi CO₂.
 ## Sistem kardiovaskular & respirasi | sedang
 Q: Tindakan untuk membantu mengeluarkan sekret pada pasien dengan batuk tidak efektif adalah ………
 + fisioterapi dada, batuk efektif, dan pemberian cairan cukup
-- membatasi minum
+- pemberian obat penekan batuk dosis tinggi agar pasien dapat beristirahat
 - posisi telentang datar terus-menerus
 - melarang pasien batuk
 E: Fisioterapi dada dan batuk efektif membantu mobilisasi sekret.
@@ -152,27 +152,27 @@ Q: Tindakan pertama perawat pada pasien hipoglikemia yang masih sadar dan dapat 
 + memberikan karbohidrat sederhana per oral, misalnya air gula atau jus, lalu memeriksa ulang gula darah
 - memberikan insulin tambahan
 - membiarkan pasien tidur
-- menunda makan pasien
+- memberikan injeksi insulin kerja cepat sesuai dosis biasa lalu menganjurkan pasien beristirahat sambil menunggu gula darah stabil
 E: Pasien sadar diberi glukosa oral 15–20 gram lalu dievaluasi ulang.
 ## Sistem endokrin & perkemihan | sulit
 Q: Edukasi perawatan kaki bagi pasien diabetes melitus yang benar adalah ………
 + memeriksa kaki setiap hari, menjaga kebersihan, dan memakai alas kaki yang sesuai
 - berjalan tanpa alas kaki agar sirkulasi lancar
 - merendam kaki dengan air panas setiap malam
-- memotong kuku hingga ke pangkal
+- mengoleskan losion di sela-sela jari kaki dan memakai sepatu sempit agar kaki tidak mudah bergeser
 E: Neuropati diabetik membuat luka sering tidak dirasakan sehingga perawatan kaki harian penting.
 ## Sistem endokrin & perkemihan | sedang
 Q: Prinsip pemasangan kateter urine untuk mencegah infeksi saluran kemih adalah ………
 + teknik aseptik, sistem drainase tertutup, dan kantong urine di bawah ketinggian kandung kemih
 - kantong urine diletakkan di atas perut pasien
-- membuka sambungan kateter setiap jam
+- kateter dipasang dengan teknik bersih biasa dan sistem drainase dilepas setiap kali pasien ingin berjalan
 - kateter tidak perlu diganti selama berbulan-bulan tanpa evaluasi
 E: Teknik aseptik dan drainase tertutup mencegah infeksi terkait kateter.
 ## Perawatan luka & perioperatif | sedang
 Q: Tujuan mobilisasi dini pada pasien pascaoperasi adalah ………
 + mencegah komplikasi seperti trombosis vena, pneumonia, dan ileus
 - mempercepat pemberian anestesi
-- menambah rasa nyeri
+- memastikan pasien tetap berbaring hingga luka operasi kering sempurna agar jahitan tidak terbuka
 - mengurangi kebutuhan nutrisi
 E: Mobilisasi dini memperbaiki sirkulasi, ventilasi, dan peristaltik usus.
 ## Perawatan luka & perioperatif | sedang
@@ -222,7 +222,7 @@ Q: Obat dengan kewaspadaan tinggi (high alert), misalnya insulin dan kalium klor
 + disimpan terpisah, diberi label khusus, dan diverifikasi ganda sebelum diberikan
 - disimpan bersama obat lain agar mudah diambil
 - diberikan tanpa pengecekan ulang
-- dicampur tanpa pengenceran
+- disimpan bersama obat rutin di troli agar mudah diambil saat keadaan darurat tanpa pengecekan
 E: Pengelolaan obat high alert merupakan bagian dari sasaran keselamatan pasien.
 ## Sistem kardiovaskular & respirasi | sedang
 Q: Pasien gagal jantung disarankan membatasi asupan ………
@@ -242,7 +242,7 @@ E: KAD ditandai hiperglikemia, ketosis, asidosis dengan napas Kussmaul dan dehid
 Q: Edukasi utama bagi pasien hipertensi untuk mengendalikan tekanan darah adalah ………
 + minum obat teratur, diet rendah garam, aktivitas fisik, dan berhenti merokok
 - menghentikan obat bila sudah merasa sehat
-- memperbanyak makanan asin
+- mengganti obat dengan ramuan herbal begitu tekanan darah terasa normal tanpa berkonsultasi
 - beristirahat total tanpa aktivitas
 E: Pengendalian hipertensi memerlukan kepatuhan obat dan modifikasi gaya hidup.
 ## Perawatan luka & perioperatif | sulit
@@ -264,7 +264,7 @@ E: Rumus Naegele: tanggal + 7, bulan − 3, tahun + 1. Dari 10 Februari 2026 dip
 Q: Tanda pasti kehamilan adalah ………
 + terdengar denyut jantung janin dan gerakan janin teraba oleh pemeriksa
 - terlambat haid dan mual muntah
-- pembesaran perut ibu
+- terlambat haid, mual muntah, dan hasil tes kehamilan urine yang menunjukkan positif
 - hasil tes urine positif saja
 E: Tanda pasti kehamilan berasal dari keberadaan janin yang dapat diperiksa.
 ## Kehamilan, persalinan, nifas | sedang
@@ -277,7 +277,7 @@ E: Kala II berlangsung dari pembukaan lengkap (10 cm) hingga bayi lahir.
 ## Kehamilan, persalinan, nifas | sulit
 Q: Ibu nifas hari pertama mengalami perdarahan banyak dan uterus teraba lembek. Tindakan awal perawat yang paling tepat adalah ………
 + melakukan masase fundus uteri dan segera melapor untuk penanganan atonia uteri
-- menyarankan ibu tidur dan istirahat
+- memberikan minuman hangat, menyarankan ibu tidur, lalu menunggu perdarahan berhenti dengan sendirinya
 - memberikan minum hangat lalu menunggu
 - membatasi pemantauan agar ibu tenang
 E: Uterus lembek dengan perdarahan menunjukkan atonia; masase fundus merangsang kontraksi sambil mencari bantuan.
@@ -293,7 +293,7 @@ Q: Inisiasi Menyusu Dini (IMD) dianjurkan dilakukan segera setelah lahir selama 
 + 1 jam dengan kontak kulit ke kulit
 - 5 menit
 - 15 menit
-- 6 jam
+- 30 menit dengan bayi dibedong terlebih dahulu
 E: IMD dilakukan minimal satu jam melalui kontak kulit ibu dan bayi.
 ## Bayi baru lahir | sedang
 Q: Komponen penilaian skor APGAR pada bayi baru lahir adalah ………
@@ -328,7 +328,7 @@ Q: Seorang ibu khawatir anaknya demam ringan setelah imunisasi DPT. Edukasi pera
 + demam ringan merupakan reaksi yang umum; berikan ASI/cairan cukup, kompres hangat, dan segera ke fasilitas kesehatan bila demam tinggi atau kejang
 - hentikan seluruh imunisasi berikutnya
 - berikan antibiotik yang tersisa di rumah
-- mandikan anak dengan air es
+- demam setelah imunisasi menandakan vaksin gagal bekerja; berikan sisa antibiotik di rumah, selimuti anak dengan tebal, dan tunda imunisasi berikutnya sampai usia sekolah
 E: KIPI ringan umumnya sembuh sendiri; orang tua perlu tahu tanda bahaya yang memerlukan pertolongan.
 ## MTBS | sedang
 Q: Pendekatan terpadu untuk menangani balita sakit di fasilitas kesehatan dasar dikenal dengan ………
@@ -342,12 +342,12 @@ Q: Penanganan awal yang dianjurkan untuk balita diare dengan dehidrasi ringan–
 + pemberian oralit, zinc selama 10 hari, dan melanjutkan ASI/makan
 - menghentikan semua asupan cairan
 - memberikan obat antidiare tanpa indikasi
-- puasa selama dua hari
+- pemberian antibiotik dan menghentikan sementara ASI selama satu hari
 E: Tata laksana diare anak meliputi oralit, zinc, ASI/makan, dan edukasi tanda bahaya.
 ## Tumbuh kembang & imunisasi | sedang
 Q: Alat yang digunakan untuk memantau pertumbuhan berat badan balita secara berkala di posyandu adalah ………
 + Kartu Menuju Sehat (KMS) atau grafik pertumbuhan di Buku KIA
-- termometer
+- kartu identitas anak yang diperbarui setiap kali kunjungan ke dokter
 - tensimeter
 - buku register imunisasi saja
 E: KMS/Buku KIA digunakan untuk memantau pertumbuhan balita.
@@ -356,7 +356,7 @@ Q: Tanda bahaya kehamilan yang mengharuskan ibu segera ke fasilitas kesehatan ad
 + perdarahan dari jalan lahir, sakit kepala hebat, pandangan kabur, dan bengkak di wajah
 - mual ringan di pagi hari
 - sering buang air kecil pada trimester pertama
-- payudara terasa kencang
+- kaki sedikit bengkak pada sore hari yang hilang setelah beristirahat dengan kaki ditinggikan
 E: Perdarahan dan gejala preeklamsia merupakan tanda bahaya kehamilan.
 #Keperawatan Gawat Darurat & Kritis
 ## Triase | sedang
@@ -406,13 +406,13 @@ Q: Anda menemukan pria dewasa tergeletak tidak sadar di koridor rumah sakit. Set
 + memeriksa respons, memanggil bantuan/tim kode biru, lalu memeriksa napas dan nadi
 - langsung memberikan napas buatan 10 kali
 - memindahkan pasien ke ruangan tanpa pemeriksaan
-- memberikan minum agar pasien sadar
+- mengangkat kedua kaki pasien dan menepuk pipinya sambil menunggu dokter jaga datang ke lokasi
 E: Urutan BHD: aman, cek respons, panggil bantuan, cek napas/nadi, lalu kompresi bila tidak ada nadi.
 ## Syok & perdarahan | sedang
 Q: Tanda klinis syok hipovolemik adalah ………
 + nadi cepat dan lemah, akral dingin, tekanan darah turun, dan produksi urine menurun
 - nadi lambat, kulit hangat, dan urine meningkat
-- tekanan darah naik dan wajah kemerahan
+- nadi lambat dan kuat, kulit hangat kemerahan, tekanan darah naik, dan produksi urine meningkat
 - demam tinggi dengan kulit kering hangat
 E: Kehilangan volume menyebabkan kompensasi takikardia, vasokonstriksi, dan penurunan perfusi ginjal.
 ## Syok & perdarahan | sedang
@@ -439,14 +439,14 @@ E: Jaw thrust membuka jalan napas tanpa ekstensi leher.
 ## Penanganan trauma | sulit
 Q: Pasien cedera kepala mengalami penurunan GCS dari 14 menjadi 10 dalam satu jam disertai pupil anisokor. Kondisi ini menunjukkan ………
 + kemungkinan peningkatan tekanan intrakranial yang memerlukan penanganan segera
-- perbaikan kondisi neurologis
+- reaksi normal akibat kelelahan pasien sehingga cukup diobservasi setiap delapan jam
 - efek samping obat analgesik yang wajar
 - kondisi stabil yang cukup diobservasi tiap 8 jam
 E: Penurunan GCS dan pupil tidak sama besar merupakan tanda bahaya peningkatan TIK.
 ## Triase | sedang
 Q: Sistem triase berbasis lima tingkat yang banyak dipakai di instalasi gawat darurat rumah sakit, misalnya Emergency Severity Index, bertujuan ………
 + menentukan urutan penanganan berdasarkan tingkat kegawatan dan kebutuhan sumber daya
-- menentukan biaya perawatan pasien
+- memilih pasien yang paling lama menunggu untuk ditangani terlebih dahulu tanpa memandang kondisi
 - memilih dokter berdasarkan permintaan pasien
 - mengurutkan pasien berdasarkan waktu kedatangan saja
 E: Triase memprioritaskan pasien menurut kegawatan, bukan urutan kedatangan.
@@ -476,7 +476,7 @@ E: Komunikasi terapeutik berlangsung dalam empat fase tersebut.
 Q: Pasien mendengar suara-suara yang tidak didengar orang lain. Masalah keperawatan yang paling tepat adalah ………
 + gangguan persepsi sensori: halusinasi pendengaran
 - waham kebesaran
-- isolasi sosial
+- gangguan pola tidur akibat kecemasan menjelang pemulangan
 - harga diri rendah
 E: Persepsi tanpa stimulus nyata disebut halusinasi.
 ## Gangguan jiwa | sedang
@@ -484,13 +484,13 @@ Q: Sikap perawat yang tepat ketika pasien menyampaikan keyakinan wahamnya adalah
 + tidak membantah atau mendukung waham, dan mengalihkan pada realitas serta kebutuhan pasien
 - membantah keras agar pasien sadar
 - menyetujui waham agar pasien senang
-- menertawakan pernyataan pasien
+- menjelaskan secara rinci dan berulang bahwa keyakinan pasien keliru disertai bukti-bukti logis agar ia segera sadar
 E: Perawat tidak berdebat tentang waham, tetapi membina hubungan dan orientasi realitas.
 ## Gangguan jiwa | sulit
 Q: Pasien depresi mengatakan "Lebih baik saya tidak ada saja". Tindakan perawat yang paling prioritas adalah ………
 + mengkaji risiko bunuh diri dan memastikan keamanan pasien dengan pengawasan ketat
 - membiarkan pasien sendirian agar tenang
-- mengalihkan pembicaraan ke topik lain
+- memberi semangat agar pasien berpikir positif dan membiarkannya sendiri supaya merasa tenang
 - memberi tahu pasien untuk berpikir positif saja
 E: Pernyataan tersebut merupakan isyarat bunuh diri sehingga keselamatan pasien menjadi prioritas.
 ## Gangguan jiwa | sedang
@@ -505,7 +505,7 @@ Q: Tugas kesehatan keluarga menurut Friedman antara lain ………
 + mengenal masalah kesehatan, mengambil keputusan, merawat anggota keluarga, memodifikasi lingkungan, dan memanfaatkan fasilitas kesehatan
 - membiayai seluruh perawatan rumah sakit
 - menggantikan peran tenaga kesehatan
-- melarang anggota keluarga berobat
+- menyerahkan seluruh keputusan perawatan kepada petugas puskesmas, menanggung biaya rumah sakit, dan membatasi kunjungan anggota keluarga lain ke fasilitas kesehatan
 E: Lima tugas kesehatan keluarga menjadi dasar pengkajian keperawatan keluarga.
 ## Promosi kesehatan | sedang
 Q: Imunisasi dan penyuluhan gizi termasuk tingkat pencegahan ………
@@ -531,14 +531,14 @@ E: Pencegahan tersier mencegah kecacatan lebih lanjut dan memulihkan fungsi.
 ## Keperawatan gerontik | sedang
 Q: Upaya pencegahan jatuh pada lansia di rumah antara lain ………
 + penerangan cukup, lantai tidak licin, pegangan di kamar mandi, dan alas kaki antiselip
-- lantai dipel basah setiap saat
+- lantai dipel basah setiap saat dan penggunaan karpet tipis yang mudah bergeser di area kamar mandi
 - penggunaan karpet yang mudah tergelincir
 - mengurangi penerangan malam hari
 E: Modifikasi lingkungan mengurangi risiko jatuh pada lansia.
 ## Keperawatan gerontik | sulit
 Q: Lansia yang tinggal sendiri menunjukkan penurunan berat badan, kebersihan diri buruk, dan menarik diri. Pendekatan keperawatan komunitas yang paling tepat adalah ………
 + kunjungan rumah untuk pengkajian menyeluruh dan melibatkan keluarga, kader, serta layanan sosial
-- menunggu lansia datang ke puskesmas
+- menunggu lansia datang sendiri ke puskesmas dan memberikan vitamin penambah nafsu makan tanpa pengkajian lebih lanjut
 - langsung merujuk ke rumah sakit jiwa
 - memberikan vitamin tanpa pengkajian
 E: Masalah lansia bersifat multidimensi sehingga perlu pengkajian di rumah dan dukungan lintas sektor.
@@ -553,7 +553,7 @@ E: Restating menunjukkan perawat mendengarkan dan memastikan pemahaman.
 Q: Indikator Perilaku Hidup Bersih dan Sehat (PHBS) di rumah tangga antara lain ………
 + mencuci tangan dengan sabun, menggunakan jamban sehat, dan tidak merokok di dalam rumah
 - memiliki televisi dan kulkas
-- tinggal di perkotaan
+- memiliki televisi, kulkas, dan kendaraan pribadi serta tinggal di kawasan perkotaan dengan akses internet
 - memiliki kendaraan pribadi
 E: PHBS rumah tangga mencakup perilaku kebersihan dan kesehatan sehari-hari.
 ## Keperawatan keluarga | sedang
@@ -597,7 +597,7 @@ Q: Keluarga meminta perawat tidak memberi tahu pasien dewasa yang sadar penuh te
 + berdiskusi dengan tim dan keluarga, karena pasien berhak atas informasi kesehatannya sendiri
 - menuruti keluarga sepenuhnya tanpa diskusi
 - memberi tahu diagnosis kepada pengunjung lain
-- berbohong kepada pasien bahwa ia sehat
+- menuruti permintaan keluarga sepenuhnya dan mengatakan kepada pasien bahwa hasil pemeriksaannya normal
 E: Pasien yang kompeten berhak mengetahui kondisinya (autonomy dan veracity); penyampaian dilakukan dengan bijak bersama tim.
 ## Prinsip etik keperawatan | sedang
 Q: Persetujuan pasien atau keluarganya atas tindakan medis setelah mendapat penjelasan lengkap disebut ………
@@ -616,7 +616,7 @@ E: Identifikasi pasien dengan benar menjadi sasaran pertama keselamatan pasien.
 ## Sasaran keselamatan pasien | sedang
 Q: Identifikasi pasien sebelum memberikan obat dilakukan dengan minimal ………
 + dua identitas, misalnya nama lengkap dan tanggal lahir atau nomor rekam medis
-- nomor kamar pasien
+- nomor kamar dan nomor tempat tidur pasien yang dicocokkan dengan papan nama di atas ranjang
 - melihat wajah pasien saja
 - menanyakan diagnosis
 E: Identifikasi minimal dua penanda dan tidak menggunakan nomor kamar.
@@ -644,7 +644,7 @@ E: Jarum tidak ditutup kembali (no recapping) dan dibuang ke safety box untuk me
 ## Pencegahan infeksi | sulit
 Q: Alat pelindung diri yang tepat saat merawat pasien dengan infeksi yang menular melalui airborne, misalnya TB paru aktif, adalah ………
 + respirator N95 di ruang isolasi bertekanan negatif atau berventilasi baik
-- masker kain biasa
+- masker bedah biasa dan sarung tangan bersih yang cukup diganti satu kali setiap akhir sif jaga
 - sarung tangan saja
 - tidak memerlukan APD khusus
 E: Kewaspadaan airborne memerlukan respirator partikulat dan ruangan isolasi.
@@ -666,7 +666,7 @@ E: Praktik tenaga kesehatan mensyaratkan Surat Tanda Registrasi dan Surat Izin P
 Q: Upaya pengurangan risiko pasien jatuh di ruang rawat antara lain ………
 + pengkajian risiko jatuh, pemasangan pengaman tempat tidur, dan penanda risiko jatuh
 - membiarkan pasien berjalan sendiri pada malam hari
-- menurunkan penerangan ruangan
+- memasang restrain pada seluruh pasien lansia sepanjang malam tanpa pengkajian risiko individual
 - memberikan obat penenang kepada semua pasien
 E: Pengkajian risiko dan tindakan pencegahan mengurangi kejadian jatuh.
 ## Prinsip etik keperawatan | sedang

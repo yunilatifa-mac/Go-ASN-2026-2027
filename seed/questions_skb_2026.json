@@ -106,7 +106,7 @@
   "options": [
    {
     "label": "A",
-    "text": "memindahkan seluruh pegawai TI ke instansi pusat",
+    "text": "mengalihkan pengelolaan seluruh aplikasi daerah kepada pihak swasta agar instansi tidak lagi menanggung biaya",
     "weight": 0
    },
    {
@@ -436,7 +436,7 @@
    },
    {
     "label": "C",
-    "text": "menghentikan layanan aplikasi pada akhir bulan",
+    "text": "menambah kapasitas server setiap akhir bulan tanpa mencatat atau menganalisis insiden yang terjadi",
     "weight": 0
    },
    {
@@ -2617,7 +2617,7 @@
    },
    {
     "label": "D",
-    "text": "memperbesar kapasitas server",
+    "text": "mengenkripsi seluruh tampilan halaman dan mengganti nama tabel basis data secara berkala",
     "weight": 0
    }
   ],
@@ -2799,7 +2799,7 @@
    },
    {
     "label": "B",
-    "text": "menghapus semua log agar tidak menyebar",
+    "text": "menyalin seluruh data dari server terinfeksi ke komputer lain agar pekerjaan dapat dilanjutkan",
     "weight": 0
    },
    {
@@ -2964,7 +2964,7 @@
    },
    {
     "label": "C",
-    "text": "memformat ulang server",
+    "text": "melaporkan gangguan jaringan seluruh gedung kepada penyedia internet dan meminta penggantian perangkat",
     "weight": 0
    },
    {
@@ -3028,7 +3028,7 @@
    },
    {
     "label": "C",
-    "text": "menonaktifkan fitur kata sandi",
+    "text": "meminta pengguna mencatat kata sandi di kertas agar tidak lupa lagi",
     "weight": 0
    },
    {
@@ -3343,7 +3343,7 @@
    },
    {
     "label": "B",
-    "text": "Badan Pemeriksa Keuangan",
+    "text": "Lembaga Administrasi Negara bersama inspektorat di setiap kementerian dan pemerintah daerah",
     "weight": 0
    },
    {
@@ -3631,7 +3631,7 @@
    },
    {
     "label": "B",
-    "text": "rekan kerja satu unit",
+    "text": "rekan kerja satu unit yang paling mengetahui perilaku pegawai sehari-hari, tanpa perlu melibatkan atasan",
     "weight": 0
    },
    {
@@ -3690,7 +3690,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pemilihan berdasarkan masa kerja terlama saja",
+    "text": "penunjukan oleh pejabat pembina kepegawaian berdasarkan senioritas dan pangkat paling tinggi",
     "weight": 0
    },
    {
@@ -3737,7 +3737,7 @@
    },
    {
     "label": "D",
-    "text": "ASN dilarang membaca berita politik",
+    "text": "ASN dilarang mengikuti kegiatan keagamaan dan sosial di lingkungan tempat tinggal selama masa kampanye berlangsung",
     "weight": 0
    }
   ],
@@ -3828,7 +3828,7 @@
    },
    {
     "label": "C",
-    "text": "menjadi anggota partai politik",
+    "text": "menyampaikan pendapat politik secara terbuka melalui akun media sosial resmi instansi",
     "weight": 0
    },
    {
@@ -4143,7 +4143,7 @@
    },
    {
     "label": "B",
-    "text": "pencabutan ijazah",
+    "text": "pembatalan kelulusan saja tanpa sanksi apa pun sehingga dapat langsung mendaftar pada seleksi berikutnya",
     "weight": 0
    },
    {
@@ -4313,7 +4313,7 @@
    },
    {
     "label": "D",
-    "text": "Badan Pusat Statistik",
+    "text": "Badan Kepegawaian Negara secara terpisah untuk setiap formasi dan jabatan",
     "weight": 0
    }
   ],
@@ -4569,7 +4569,7 @@
    },
    {
     "label": "D",
-    "text": "3 (pegawai inti)",
+    "text": "7 (kinerja tinggi, tetapi potensi masih rendah)",
     "weight": 0
    }
   ],
@@ -4601,7 +4601,7 @@
    },
    {
     "label": "D",
-    "text": "mengurangi jumlah pegawai di instansi",
+    "text": "menetapkan pejabat berdasarkan kedekatan dengan pimpinan agar loyalitas dan stabilitas organisasi terjaga",
     "weight": 0
    }
   ],
@@ -4655,7 +4655,7 @@
    },
    {
     "label": "B",
-    "text": "persetujuan organisasi profesi saja",
+    "text": "pengunduran diri dari jabatan administrasi lalu penunjukan langsung oleh atasan tanpa uji kompetensi",
     "weight": 0
    },
    {
@@ -4687,7 +4687,7 @@
    },
    {
     "label": "B",
-    "text": "mendapat dukungan mayoritas pegawai",
+    "text": "mendapat dukungan tertulis dari mayoritas pegawai di unit kerja dan masa kerja yang dianggap cukup",
     "weight": 0
    },
    {
@@ -4948,7 +4948,7 @@
    },
    {
     "label": "C",
-    "text": "atasan dapat menilai tanpa bukti",
+    "text": "setiap pegawai berhak menentukan sendiri predikat kinerjanya berdasarkan penilaian diri tanpa kalibrasi",
     "weight": 0
    },
    {
@@ -4980,7 +4980,7 @@
    },
    {
     "label": "C",
-    "text": "menentukan lokasi rumah dinas",
+    "text": "menentukan besaran gaji pokok dan golongan ruang awal ketika pegawai diangkat",
     "weight": 0
    },
    {
@@ -5081,7 +5081,7 @@
    },
    {
     "label": "D",
-    "text": "disampaikan hanya pada akhir tahun",
+    "text": "disampaikan secara lisan sekali setahun tanpa catatan agar suasana kerja tetap nyaman",
     "weight": 0
    }
   ],
@@ -5103,7 +5103,7 @@
    },
    {
     "label": "B",
-    "text": "menunggu penilaian akhir tahun",
+    "text": "menunggu penilaian akhir tahun lalu memberikan teguran tertulis atas capaian yang belum memenuhi target",
     "weight": 0
    },
    {
@@ -5529,7 +5529,7 @@
    },
    {
     "label": "D",
-    "text": "rekomendasi kepala daerah",
+    "text": "masa kerja di jenjang sebelumnya dan persetujuan tertulis dari organisasi profesi",
     "weight": 0
    }
   ],
@@ -5588,7 +5588,7 @@
    },
    {
     "label": "C",
-    "text": "menghukum pegawai tanpa pemeriksaan",
+    "text": "memberikan sanksi kepada pegawai yang tidak disukai pimpinan tanpa pemeriksaan",
     "weight": 0
    },
    {
@@ -5972,7 +5972,7 @@
    },
    {
     "label": "C",
-    "text": "pegawai tidak perlu lagi mengisi SKP",
+    "text": "pegawai dapat menyesuaikan golongan dan masa kerjanya sendiri tanpa verifikasi instansi",
     "weight": 0
    },
    {
@@ -6041,7 +6041,7 @@
    },
    {
     "label": "D",
-    "text": "mengubah data di SIASN tanpa dokumen",
+    "text": "menyamakan data kependudukan pegawai dengan data lama SIASN melalui surat keterangan atasan",
     "weight": 0
    }
   ],
@@ -6297,7 +6297,7 @@
    },
    {
     "label": "D",
-    "text": "buku tamu kantor",
+    "text": "catatan pribadi atasan langsung (buku saku pimpinan)",
     "weight": 0
    }
   ],
@@ -6346,7 +6346,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pegawai berpindah instansi",
+    "text": "pegawai mengajukan permohonan secara langsung kepada presiden melalui kementerian terkait",
     "weight": 0
    },
    {
@@ -6474,7 +6474,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pelaksanaan, perencanaan, penetapan, pemeriksaan, pelaporan",
+    "text": "perencanaan, penetapan, penganggaran dan pelaksanaan, pemeriksaan, pelaporan dan pertanggungjawaban kepada DPR",
     "weight": 0
    },
    {
@@ -6740,7 +6740,7 @@
    },
    {
     "label": "C",
-    "text": "menggantikan fungsi DIPA",
+    "text": "menyederhanakan pencatatan sehingga satker tidak lagi wajib menyusun laporan realisasi",
     "weight": 0
    },
    {
@@ -6826,7 +6826,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tidak memerlukan dokumen apa pun",
+    "text": "cukup ditetapkan oleh bendahara pengeluaran dengan surat pernyataan tanggung jawab mutlak yang ditandatangani PPK satker",
     "weight": 0
    },
    {
@@ -7033,7 +7033,7 @@
    },
    {
     "label": "D",
-    "text": "meminjam uang pribadi pegawai",
+    "text": "meminjam dana dari rekening penerimaan negara bukan pajak yang belum disetor, lalu menggantinya setelah UP diisi kembali",
     "weight": 0
    }
   ],
@@ -7572,7 +7572,7 @@
    },
    {
     "label": "C",
-    "text": "Laporan Arus Kas, Neraca, dan Laporan Laba Rugi",
+    "text": "Laporan Laba Rugi, Laporan Arus Kas, Neraca, Laporan Perubahan Modal, serta laporan kinerja pegawai sebagai lampiran wajib",
     "weight": 0
    },
    {
@@ -7796,7 +7796,7 @@
    },
    {
     "label": "C",
-    "text": "mengurangi kas di neraca",
+    "text": "mengurangi kas dan menambah belanja barang di LRA sebesar nilai penyusutan pada tahun anggaran yang sama dengan pembeliannya",
     "weight": 0
    },
    {
@@ -7892,7 +7892,7 @@
    },
    {
     "label": "C",
-    "text": "pagu DIPA belum disahkan",
+    "text": "pagu DIPA satker belum disahkan sehingga realisasi belum dapat dicatat",
     "weight": 0
    },
    {
@@ -7946,7 +7946,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menggantikan neraca",
+    "text": "mencatat seluruh transaksi harian satker secara kronologis sebagai pengganti buku kas umum bendahara",
     "weight": 0
    },
    {
@@ -8697,7 +8697,7 @@
    },
    {
     "label": "D",
-    "text": "input, proses, output, outcome, dampak",
+    "text": "perencanaan strategis, pengorganisasian unit, pelaksanaan kegiatan, pengawasan melekat, dan evaluasi kinerja tahunan",
     "weight": 0
    }
   ],
@@ -8761,7 +8761,7 @@
    },
    {
     "label": "D",
-    "text": "menetapkan pagu anggaran",
+    "text": "menetapkan pagu anggaran tahun berikutnya berdasarkan saldo kas akhir",
     "weight": 0
    }
   ],
@@ -8889,7 +8889,7 @@
    },
    {
     "label": "D",
-    "text": "menunda seluruh pengadaan ke akhir tahun",
+    "text": "memindahkan sisa anggaran pengadaan ke belanja perjalanan dinas agar persentase serapan tetap tinggi",
     "weight": 0
    }
   ],
@@ -9135,7 +9135,7 @@
    },
    {
     "label": "B",
-    "text": "tanpa batas waktu",
+    "text": "bersifat umum dan tanpa batas waktu agar mudah dicapai oleh pasien maupun perawat",
     "weight": 0
    },
    {
@@ -9428,7 +9428,7 @@
    },
    {
     "label": "C",
-    "text": "ditulis di akhir sif berdasarkan ingatan",
+    "text": "ditulis pada akhir sif berdasarkan ingatan perawat dan boleh dikoreksi dengan cairan penghapus",
     "weight": 0
    },
    {
@@ -9482,7 +9482,7 @@
   "options": [
    {
     "label": "A",
-    "text": "nyeri perut kanan bawah",
+    "text": "nyeri dada tajam yang bertambah saat dinding dada ditekan dan berkurang dengan perubahan posisi, berlangsung beberapa detik saja",
     "weight": 0
    },
    {
@@ -9551,7 +9551,7 @@
    },
    {
     "label": "B",
-    "text": "membaringkan pasien datar",
+    "text": "memberikan oksigen aliran tinggi melalui masker nonrebreathing dan membaringkan pasien datar agar ventilasi lebih maksimal",
     "weight": 0
    },
    {
@@ -9593,7 +9593,7 @@
    },
    {
     "label": "D",
-    "text": "membatasi minum",
+    "text": "pemberian obat penekan batuk dosis tinggi agar pasien dapat beristirahat",
     "weight": 0
    }
   ],
@@ -9647,7 +9647,7 @@
    },
    {
     "label": "B",
-    "text": "menunda makan pasien",
+    "text": "memberikan injeksi insulin kerja cepat sesuai dosis biasa lalu menganjurkan pasien beristirahat sambil menunggu gula darah stabil",
     "weight": 0
    },
    {
@@ -9679,7 +9679,7 @@
    },
    {
     "label": "B",
-    "text": "memotong kuku hingga ke pangkal",
+    "text": "mengoleskan losion di sela-sela jari kaki dan memakai sepatu sempit agar kaki tidak mudah bergeser",
     "weight": 0
    },
    {
@@ -9721,7 +9721,7 @@
    },
    {
     "label": "D",
-    "text": "membuka sambungan kateter setiap jam",
+    "text": "kateter dipasang dengan teknik bersih biasa dan sistem drainase dilepas setiap kali pasien ingin berjalan",
     "weight": 0
    }
   ],
@@ -9748,7 +9748,7 @@
    },
    {
     "label": "C",
-    "text": "menambah rasa nyeri",
+    "text": "memastikan pasien tetap berbaring hingga luka operasi kering sempurna agar jahitan tidak terbuka",
     "weight": 0
    },
    {
@@ -9962,7 +9962,7 @@
   "options": [
    {
     "label": "A",
-    "text": "dicampur tanpa pengenceran",
+    "text": "disimpan bersama obat rutin di troli agar mudah diambil saat keadaan darurat tanpa pengecekan",
     "weight": 0
    },
    {
@@ -10058,7 +10058,7 @@
   "options": [
    {
     "label": "A",
-    "text": "memperbanyak makanan asin",
+    "text": "mengganti obat dengan ramuan herbal begitu tekanan darah terasa normal tanpa berkonsultasi",
     "weight": 0
    },
    {
@@ -10292,7 +10292,7 @@
    },
    {
     "label": "C",
-    "text": "pembesaran perut ibu",
+    "text": "terlambat haid, mual muntah, dan hasil tes kehamilan urine yang menunjukkan positif",
     "weight": 0
    },
    {
@@ -10346,7 +10346,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menyarankan ibu tidur dan istirahat",
+    "text": "memberikan minuman hangat, menyarankan ibu tidur, lalu menunggu perdarahan berhenti dengan sendirinya",
     "weight": 0
    },
    {
@@ -10420,7 +10420,7 @@
    },
    {
     "label": "C",
-    "text": "6 jam",
+    "text": "30 menit dengan bayi dibedong terlebih dahulu",
     "weight": 0
    },
    {
@@ -10575,7 +10575,7 @@
    },
    {
     "label": "B",
-    "text": "mandikan anak dengan air es",
+    "text": "demam setelah imunisasi menandakan vaksin gagal bekerja; berikan sisa antibiotik di rumah, selimuti anak dengan tebal, dan tunda imunisasi berikutnya sampai usia sekolah",
     "weight": 0
    },
    {
@@ -10639,7 +10639,7 @@
    },
    {
     "label": "B",
-    "text": "puasa selama dua hari",
+    "text": "pemberian antibiotik dan menghentikan sementara ASI selama satu hari",
     "weight": 0
    },
    {
@@ -10681,7 +10681,7 @@
    },
    {
     "label": "D",
-    "text": "termometer",
+    "text": "kartu identitas anak yang diperbarui setiap kali kunjungan ke dokter",
     "weight": 0
    }
   ],
@@ -10713,7 +10713,7 @@
    },
    {
     "label": "D",
-    "text": "payudara terasa kencang",
+    "text": "kaki sedikit bengkak pada sore hari yang hilang setelah beristirahat dengan kaki ditinggikan",
     "weight": 0
    }
   ],
@@ -10937,7 +10937,7 @@
    },
    {
     "label": "D",
-    "text": "memberikan minum agar pasien sadar",
+    "text": "mengangkat kedua kaki pasien dan menepuk pipinya sambil menunggu dokter jaga datang ke lokasi",
     "weight": 0
    }
   ],
@@ -10954,7 +10954,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tekanan darah naik dan wajah kemerahan",
+    "text": "nadi lambat dan kuat, kulit hangat kemerahan, tekanan darah naik, dan produksi urine meningkat",
     "weight": 0
    },
    {
@@ -11097,7 +11097,7 @@
    },
    {
     "label": "D",
-    "text": "perbaikan kondisi neurologis",
+    "text": "reaksi normal akibat kelelahan pasien sehingga cukup diobservasi setiap delapan jam",
     "weight": 0
    }
   ],
@@ -11114,7 +11114,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menentukan biaya perawatan pasien",
+    "text": "memilih pasien yang paling lama menunggu untuk ditangani terlebih dahulu tanpa memandang kondisi",
     "weight": 0
    },
    {
@@ -11242,7 +11242,7 @@
   "options": [
    {
     "label": "A",
-    "text": "isolasi sosial",
+    "text": "gangguan pola tidur akibat kecemasan menjelang pemulangan",
     "weight": 0
    },
    {
@@ -11289,7 +11289,7 @@
    },
    {
     "label": "D",
-    "text": "menertawakan pernyataan pasien",
+    "text": "menjelaskan secara rinci dan berulang bahwa keyakinan pasien keliru disertai bukti-bukti logis agar ia segera sadar",
     "weight": 0
    }
   ],
@@ -11306,7 +11306,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mengalihkan pembicaraan ke topik lain",
+    "text": "memberi semangat agar pasien berpikir positif dan membiarkannya sendiri supaya merasa tenang",
     "weight": 0
    },
    {
@@ -11370,7 +11370,7 @@
   "options": [
    {
     "label": "A",
-    "text": "melarang anggota keluarga berobat",
+    "text": "menyerahkan seluruh keputusan perawatan kepada petugas puskesmas, menanggung biaya rumah sakit, dan membatasi kunjungan anggota keluarga lain ke fasilitas kesehatan",
     "weight": 0
    },
    {
@@ -11498,7 +11498,7 @@
   "options": [
    {
     "label": "A",
-    "text": "lantai dipel basah setiap saat",
+    "text": "lantai dipel basah setiap saat dan penggunaan karpet tipis yang mudah bergeser di area kamar mandi",
     "weight": 0
    },
    {
@@ -11530,7 +11530,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menunggu lansia datang ke puskesmas",
+    "text": "menunggu lansia datang sendiri ke puskesmas dan memberikan vitamin penambah nafsu makan tanpa pengkajian lebih lanjut",
     "weight": 0
    },
    {
@@ -11599,7 +11599,7 @@
    },
    {
     "label": "B",
-    "text": "tinggal di perkotaan",
+    "text": "memiliki televisi, kulkas, dan kendaraan pribadi serta tinggal di kawasan perkotaan dengan akses internet",
     "weight": 0
    },
    {
@@ -11791,7 +11791,7 @@
    },
    {
     "label": "B",
-    "text": "berbohong kepada pasien bahwa ia sehat",
+    "text": "menuruti permintaan keluarga sepenuhnya dan mengatakan kepada pasien bahwa hasil pemeriksaannya normal",
     "weight": 0
    },
    {
@@ -11892,7 +11892,7 @@
    },
    {
     "label": "C",
-    "text": "nomor kamar pasien",
+    "text": "nomor kamar dan nomor tempat tidur pasien yang dicocokkan dengan papan nama di atas ranjang",
     "weight": 0
    },
    {
@@ -12015,7 +12015,7 @@
    },
    {
     "label": "B",
-    "text": "masker kain biasa",
+    "text": "masker bedah biasa dan sarung tangan bersih yang cukup diganti satu kali setiap akhir sif jaga",
     "weight": 0
    },
    {
@@ -12116,7 +12116,7 @@
    },
    {
     "label": "C",
-    "text": "menurunkan penerangan ruangan",
+    "text": "memasang restrain pada seluruh pasien lansia sepanjang malam tanpa pengkajian risiko individual",
     "weight": 0
    },
    {
@@ -12207,7 +12207,7 @@
    },
    {
     "label": "B",
-    "text": "menghindari kegiatan praktik",
+    "text": "memberikan latihan soal berbentuk simbol tanpa bantuan gambar atau benda di sekitar peserta didik",
     "weight": 0
    },
    {
@@ -12340,7 +12340,7 @@
    },
    {
     "label": "C",
-    "text": "humanistik",
+    "text": "sosial-kognitif (belajar melalui pengamatan model)",
     "weight": 0
    },
    {
@@ -12532,7 +12532,7 @@
    },
    {
     "label": "C",
-    "text": "menurunkan nilainya agar termotivasi",
+    "text": "memberinya tugas membaca tambahan dua kali lipat agar kemampuan membacanya cepat mengejar teman",
     "weight": 0
    },
    {
@@ -12564,7 +12564,7 @@
    },
    {
     "label": "C",
-    "text": "keterbatasan fisik permanen",
+    "text": "kemalasan yang disengaja sehingga perlu diberi sanksi tegas agar menjadi disiplin di kelas",
     "weight": 0
    },
    {
@@ -12596,7 +12596,7 @@
    },
    {
     "label": "C",
-    "text": "menghindari kerja kelompok",
+    "text": "memberikan teguran keras di hadapan teman sekelas agar peserta didik cepat memperbaiki diri",
     "weight": 0
    },
    {
@@ -12655,7 +12655,7 @@
    },
    {
     "label": "B",
-    "text": "menyeragamkan semua peserta didik",
+    "text": "menanamkan pengetahuan sebanyak-banyaknya karena anak dianggap kertas kosong",
     "weight": 0
    },
    {
@@ -12729,7 +12729,7 @@
    },
    {
     "label": "D",
-    "text": "menentukan peringkat kelas",
+    "text": "mengelompokkan peserta didik secara permanen berdasarkan latar belakang ekonomi keluarganya",
     "weight": 0
    }
   ],
@@ -12943,7 +12943,7 @@
    },
    {
     "label": "B",
-    "text": "Peserta didik mengerti teks",
+    "text": "Guru menyampaikan seluruh materi teks secara lengkap agar peserta didik memahami semua bagian bab dengan baik",
     "weight": 0
    },
    {
@@ -13002,7 +13002,7 @@
   "options": [
    {
     "label": "A",
-    "text": "indeks prestasi",
+    "text": "indeks capaian kelas yang ditetapkan kepala sekolah (ICK)",
     "weight": 0
    },
    {
@@ -13034,7 +13034,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menentukan nilai akhir",
+    "text": "mengulang definisi materi minggu lalu agar peserta didik siap menghadapi penilaian sumatif bab tersebut",
     "weight": 0
    },
    {
@@ -13071,7 +13071,7 @@
    },
    {
     "label": "B",
-    "text": "jadwal ujian nasional",
+    "text": "kumpulan aturan tata tertib dan seragam yang wajib ditaati seluruh warga sekolah",
     "weight": 0
    },
    {
@@ -13098,7 +13098,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menghindari kerja kelompok",
+    "text": "mengikuti lomba antarsekolah untuk mengharumkan nama satuan pendidikan",
     "weight": 0
    },
    {
@@ -13145,7 +13145,7 @@
    },
    {
     "label": "D",
-    "text": "berpusat pada guru dan ceramah",
+    "text": "berpusat pada penuntasan buku teks melalui latihan soal berulang dan ulangan harian",
     "weight": 0
    }
   ],
@@ -13177,7 +13177,7 @@
    },
    {
     "label": "D",
-    "text": "menggantikan seluruh mata pelajaran",
+    "text": "merupakan kegiatan pilihan di luar jam sekolah yang tidak berkaitan dengan capaian pembelajaran mata pelajaran mana pun",
     "weight": 0
    }
   ],
@@ -13300,7 +13300,7 @@
    },
    {
     "label": "C",
-    "text": "tetap melanjutkan materi sesuai jadwal buku",
+    "text": "tetap melanjutkan materi sesuai urutan buku teks agar target kurikulum tahun ini tercapai",
     "weight": 0
    },
    {
@@ -13364,7 +13364,7 @@
    },
    {
     "label": "C",
-    "text": "hanya berisi jadwal pelajaran",
+    "text": "disusun dinas pendidikan secara seragam lalu sekolah tinggal menyalinnya tanpa menyesuaikan kondisi setempat",
     "weight": 0
    },
    {
@@ -13524,7 +13524,7 @@
    },
    {
     "label": "C",
-    "text": "hanya mengajar kelompok tertinggi",
+    "text": "menunda pembelajaran sampai seluruh peserta didik mencapai kesiapan yang sama melalui latihan mandiri di rumah",
     "weight": 0
    },
    {
@@ -13706,7 +13706,7 @@
   "options": [
    {
     "label": "A",
-    "text": "hanya mendengarkan guru",
+    "text": "mengerjakan seluruh materi secara mandiri lalu membandingkan nilai akhirnya dengan anggota kelompok lain",
     "weight": 0
    },
    {
@@ -13738,7 +13738,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membiarkan peserta didik bebas tanpa aturan",
+    "text": "memasang kamera di kelas dan mencatat setiap pelanggaran tanpa membicarakannya dengan peserta didik",
     "weight": 0
    },
    {
@@ -13770,7 +13770,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mempermalukannya di depan kelas",
+    "text": "memindahkannya duduk di depan meja guru tanpa pembicaraan, lalu melaporkannya ke wali kelas bila diulangi",
     "weight": 0
    },
    {
@@ -13817,7 +13817,7 @@
    },
    {
     "label": "D",
-    "text": "menonton film tanpa interaksi",
+    "text": "ujian individu tertulis yang memerlukan pengawasan ketat dari guru",
     "weight": 0
    }
   ],
@@ -13871,7 +13871,7 @@
    },
    {
     "label": "B",
-    "text": "memilih media paling mahal",
+    "text": "memakai media yang sama setiap pertemuan agar peserta didik terbiasa dan tidak bingung",
     "weight": 0
    },
    {
@@ -13903,7 +13903,7 @@
    },
    {
     "label": "B",
-    "text": "melarang semua penggunaan teknologi tanpa penjelasan",
+    "text": "menyerahkan penulisan karangan sepenuhnya kepada aplikasi agar peserta didik fokus menghafal teori kebahasaan dan tata bahasa",
     "weight": 0
    },
    {
@@ -13994,7 +13994,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membuat peserta didik cemas",
+    "text": "menghabiskan sisa waktu pelajaran sambil guru menyiapkan pertanyaan berikutnya",
     "weight": 0
    },
    {
@@ -14196,7 +14196,7 @@
    },
    {
     "label": "C",
-    "text": "mencatat nilai kuis sebagai nilai rapor",
+    "text": "mencatat nilai kuis tersebut sebagai nilai rapor lalu melanjutkan materi sesuai jadwal",
     "weight": 0
    },
    {
@@ -14265,7 +14265,7 @@
    },
    {
     "label": "D",
-    "text": "hanya berupa angka nilai",
+    "text": "diberikan dalam bentuk peringkat kelas agar peserta didik termotivasi bersaing mengalahkan temannya",
     "weight": 0
    }
   ],
@@ -14388,7 +14388,7 @@
    },
    {
     "label": "C",
-    "text": "cukup",
+    "text": "positif tinggi, sehingga soal layak dipertahankan tanpa revisi",
     "weight": 0
    },
    {
@@ -14489,7 +14489,7 @@
    },
    {
     "label": "D",
-    "text": "berisi komentar tentang orang tua",
+    "text": "berisi peringkat peserta didik dan catatan tentang kedisiplinan orang tuanya di sekolah",
     "weight": 0
    }
   ],
@@ -14511,7 +14511,7 @@
    },
    {
     "label": "B",
-    "text": "langsung menaikkan nilainya",
+    "text": "menganggap capaian tersebut cukup karena nilai rata-rata kelas sudah melampaui KKTP yang ditetapkan",
     "weight": 0
    },
    {
@@ -14548,7 +14548,7 @@
    },
    {
     "label": "C",
-    "text": "hafalan definisi",
+    "text": "kemampuan peserta didik mengingat definisi dan rumus melalui soal pilihan ganda",
     "weight": 0
    },
    {
@@ -14575,7 +14575,7 @@
    },
    {
     "label": "B",
-    "text": "menentukan kelulusan",
+    "text": "memberikan nilai akhir yang langsung dimasukkan ke rapor tanpa diperiksa oleh guru",
     "weight": 0
    },
    {
@@ -14612,7 +14612,7 @@
    },
    {
     "label": "C",
-    "text": "tidak pernah dipilih siapa pun",
+    "text": "tidak pernah dipilih oleh siapa pun karena jelas-jelas keliru bagi semua peserta",
     "weight": 0
    },
    {
@@ -14858,7 +14858,7 @@
   "options": [
    {
     "label": "A",
-    "text": "kebebasan akademik",
+    "text": "hak guru untuk memperoleh penghasilan tambahan di luar gaji selama les dilakukan setelah jam pelajaran sekolah",
     "weight": 0
    },
    {
@@ -15001,7 +15001,7 @@
    },
    {
     "label": "D",
-    "text": "langsung memberi nilai rendah",
+    "text": "memberi tugas tambahan agar peserta didik lebih sibuk dan melupakan masalahnya, lalu menilai kembali bulan depan",
     "weight": 0
    }
   ],
@@ -15065,7 +15065,7 @@
    },
    {
     "label": "D",
-    "text": "tim akreditasi",
+    "text": "Tim Pengembang Kurikulum Satuan Pendidikan (TPK)",
     "weight": 0
    }
   ],
@@ -15092,7 +15092,7 @@
    },
    {
     "label": "C",
-    "text": "meminta korban menghapus akun media sosialnya",
+    "text": "menunggu hasil rapat dewan guru minggu depan sebelum menanggapi laporan, sambil meminta korban tidak menceritakannya",
     "weight": 0
    },
    {
@@ -15114,7 +15114,7 @@
   "options": [
    {
     "label": "A",
-    "text": "memberi umpan balik atas tugas",
+    "text": "meminta peserta didik memperbaiki tugas yang belum lengkap sesuai kriteria yang telah disepakati",
     "weight": 0
    },
    {
@@ -15156,7 +15156,7 @@
    },
    {
     "label": "C",
-    "text": "12 jam tatap muka per minggu",
+    "text": "18 jam pelajaran per minggu, sisanya dapat diganti tugas tambahan",
     "weight": 0
    },
    {
@@ -15178,7 +15178,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menentukan gaji pokok guru",
+    "text": "menentukan besaran gaji pokok dan tunjangan guru setiap tahun anggaran",
     "weight": 0
    },
    {
@@ -15220,7 +15220,7 @@
    },
    {
     "label": "C",
-    "text": "aktif di media sosial",
+    "text": "terampil menggunakan aplikasi digital dan aktif membuat konten pembelajaran daring",
     "weight": 0
    },
    {
@@ -15252,7 +15252,7 @@
    },
    {
     "label": "C",
-    "text": "menolak bertemu orang tua",
+    "text": "mempertahankan nilai tanpa penjelasan karena penilaian merupakan hak penuh guru dan tidak perlu dipertanggungjawabkan",
     "weight": 0
    },
    {
@@ -15279,7 +15279,7 @@
    },
    {
     "label": "B",
-    "text": "menambah jumlah ujian",
+    "text": "memasang kamera pengawas di setiap sudut sekolah dan memberikan sanksi berat tanpa kegiatan edukasi",
     "weight": 0
    },
    {
@@ -15417,7 +15417,7 @@
    },
    {
     "label": "D",
-    "text": "menjual hasil panen kepada pemerintah",
+    "text": "menerima paket teknologi dari pemerintah apa adanya sehingga seluruh keputusan usaha tani ditentukan oleh penyuluh dan dinas pertanian setempat",
     "weight": 0
    }
   ],
@@ -15466,7 +15466,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pameran",
+    "text": "temu karya (pertemuan kelompok besar)",
     "weight": 0
    },
    {
@@ -15508,7 +15508,7 @@
    },
    {
     "label": "C",
-    "text": "ceramah",
+    "text": "kursus tani (pelatihan di kelas)",
     "weight": 0
    },
    {
@@ -15540,7 +15540,7 @@
    },
    {
     "label": "C",
-    "text": "magang di lembaga penelitian",
+    "text": "kunjungan perorangan dari rumah ke rumah oleh penyuluh di setiap desa binaan",
     "weight": 0
    },
    {
@@ -15567,7 +15567,7 @@
    },
    {
     "label": "B",
-    "text": "ujian tertulis bagi petani",
+    "text": "pembagian paket sarana produksi gratis disertai kewajiban petani menghadiri seminar di kota",
     "weight": 0
    },
    {
@@ -15673,7 +15673,7 @@
    },
    {
     "label": "D",
-    "text": "kemudahan dicoba",
+    "text": "ketidakrumitan (complexity) teknologi baru bagi petani yang belum pernah mencobanya",
     "weight": 0
    }
   ],
@@ -15769,7 +15769,7 @@
    },
    {
     "label": "D",
-    "text": "memakai media paling mahal",
+    "text": "disesuaikan dengan selera penyuluh agar penyampaian materi terasa mudah baginya",
     "weight": 0
    }
   ],
@@ -15801,7 +15801,7 @@
    },
    {
     "label": "D",
-    "text": "pelatihan militer",
+    "text": "pendidikan formal di sekolah yang berbasis hafalan dan ujian tertulis",
     "weight": 0
    }
   ],
@@ -15828,7 +15828,7 @@
    },
    {
     "label": "C",
-    "text": "hanya membagikan brosur",
+    "text": "ceramah satu arah di balai desa tentang bahaya urea berlebih, lalu meminta kelompok menandatangani surat pernyataan",
     "weight": 0
    },
    {
@@ -15978,7 +15978,7 @@
   "options": [
    {
     "label": "A",
-    "text": "kampanye baliho",
+    "text": "penyuluhan massal melalui baliho dan spanduk di jalan desa",
     "weight": 0
    },
    {
@@ -16010,7 +16010,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mempersulit pemeliharaan",
+    "text": "mengurangi populasi tanaman agar kebutuhan pupuk per hektare lebih rendah",
     "weight": 0
    },
    {
@@ -16042,7 +16042,7 @@
   "options": [
    {
     "label": "A",
-    "text": "lebih dari 2 bulan",
+    "text": "bibit berumur lebih dari dua bulan agar akarnya sudah kuat",
     "weight": 0
    },
    {
@@ -16185,7 +16185,7 @@
    },
    {
     "label": "D",
-    "text": "tahan terhadap semua hama",
+    "text": "harganya lebih murah dan dapat ditanam ulang dari hasil panen sendiri selama beberapa musim tanpa penurunan mutu",
     "weight": 0
    }
   ],
@@ -16239,7 +16239,7 @@
    },
    {
     "label": "B",
-    "text": "mengganti kebutuhan pupuk",
+    "text": "menggantikan seluruh kebutuhan penyiraman dan pemupukan susulan selama musim tanam",
     "weight": 0
    },
    {
@@ -16313,7 +16313,7 @@
    },
    {
     "label": "D",
-    "text": "menghentikan penyiraman sama sekali",
+    "text": "menanam serentak pada puncak musim hujan agar kebutuhan air tercukupi tanpa perlu penyiraman maupun perbaikan saluran",
     "weight": 0
    }
   ],
@@ -16330,7 +16330,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menyiram sayuran dengan air kotor",
+    "text": "mencuci sayuran dengan air bekas lalu mengemasnya rapat ketika masih hangat dan lembap",
     "weight": 0
    },
    {
@@ -16362,7 +16362,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tanaman baru berbunga",
+    "text": "tanaman baru berbunga dan sebagian besar malai masih berwarna hijau",
     "weight": 0
    },
    {
@@ -16404,7 +16404,7 @@
    },
    {
     "label": "C",
-    "text": "menambah jumlah anakan padi",
+    "text": "meningkatkan populasi anakan dan mempercepat pengisian bulir padi",
     "weight": 0
    },
    {
@@ -16468,7 +16468,7 @@
    },
    {
     "label": "C",
-    "text": "menambah serangan hama",
+    "text": "meningkatkan populasi hama karena tersedia inang sepanjang tahun di lahan yang sama",
     "weight": 0
    },
    {
@@ -16490,7 +16490,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mematikan tanaman tua",
+    "text": "menghentikan seluruh pembentukan bunga baru agar energi tanaman terpusat pada pertumbuhan batang dan daun",
     "weight": 0
    },
    {
@@ -16522,7 +16522,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mengganti pemupukan",
+    "text": "mengganti kebutuhan pemupukan dasar sehingga tanaman tidak perlu dipupuk lagi",
     "weight": 0
    },
    {
@@ -16559,7 +16559,7 @@
    },
    {
     "label": "B",
-    "text": "penanaman tanpa pengairan sama sekali",
+    "text": "pemindahan bibit berumur tua secara berumpun, rapat, dan selalu digenangi air setinggi mungkin",
     "weight": 0
    },
    {
@@ -16633,7 +16633,7 @@
    },
    {
     "label": "D",
-    "text": "tanaman bebas penyakit",
+    "text": "tanaman lebih tahan rebah sehingga hasil per batang meningkat",
     "weight": 0
    }
   ],
@@ -16874,7 +16874,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membuat tanah menjadi padat",
+    "text": "meningkatkan keasaman tanah secara cepat sehingga mikroba patogen ikut mati di lahan",
     "weight": 0
    },
    {
@@ -17007,7 +17007,7 @@
    },
    {
     "label": "B",
-    "text": "membakar sisa tanaman setelah panen",
+    "text": "membuat saluran air tegak lurus kontur agar air hujan cepat mengalir ke bawah lereng",
     "weight": 0
    },
    {
@@ -17076,7 +17076,7 @@
    },
    {
     "label": "C",
-    "text": "jadwal panen nasional",
+    "text": "jadwal penyaluran benih unggul dari pusat beserta nama pedagang yang ditunjuk untuk menjualnya",
     "weight": 0
    },
    {
@@ -17108,7 +17108,7 @@
    },
    {
     "label": "C",
-    "text": "pestisida",
+    "text": "hormon sintetis dan zat perangsang buah yang disemprotkan ke daun tanaman",
     "weight": 0
    },
    {
@@ -17194,7 +17194,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pemusnahan semua serangga di lahan",
+    "text": "penanaman satu varietas secara terus-menerus dengan pemupukan nitrogen tinggi agar tanaman cepat tumbuh",
     "weight": 0
    },
    {
@@ -17236,7 +17236,7 @@
    },
    {
     "label": "C",
-    "text": "tanaman baru ditanam",
+    "text": "tanaman baru ditanam sebagai langkah pencegahan meskipun belum ada hama terlihat",
     "weight": 0
    },
    {
@@ -17290,7 +17290,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membakar tanaman",
+    "text": "menambah dosis pupuk nitrogen agar tanaman cepat tumbuh melampaui serangan",
     "weight": 0
    },
    {
@@ -17327,7 +17327,7 @@
    },
    {
     "label": "B",
-    "text": "genetik",
+    "text": "pengendalian hayati menggunakan agens patogen yang disebarkan oleh petugas",
     "weight": 0
    },
    {
@@ -17433,7 +17433,7 @@
    },
    {
     "label": "D",
-    "text": "topi saja",
+    "text": "topi lebar dan kacamata hitam saja karena penyemprotan dilakukan pagi hari",
     "weight": 0
    }
   ],
@@ -17482,7 +17482,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membakar lahan sebelum tanam",
+    "text": "mengganti seluruh tanaman pangan dengan tanaman tahunan yang membutuhkan pengairan rutin",
     "weight": 0
    },
    {
@@ -17514,7 +17514,7 @@
   "options": [
    {
     "label": "A",
-    "text": "jadwal posyandu",
+    "text": "daftar harga eceran tertinggi pupuk dan jadwal libur nasional",
     "weight": 0
    },
    {
@@ -17556,7 +17556,7 @@
    },
    {
     "label": "C",
-    "text": "menarik musuh alami",
+    "text": "menghasilkan zat pengatur tumbuh yang mempercepat pembungaan tanaman",
     "weight": 0
    },
    {
@@ -17647,7 +17647,7 @@
    },
    {
     "label": "B",
-    "text": "penyalur kredit bank",
+    "text": "lembaga pengatur harga gabah dan penyalur kredit bank kepada petani",
     "weight": 0
    },
    {
@@ -17689,7 +17689,7 @@
    },
    {
     "label": "D",
-    "text": "membubarkan kelompok tani",
+    "text": "melaporkan kelompok kepada dinas agar bantuan dihentikan sampai pengurus diganti seluruhnya",
     "weight": 0
    }
   ],
@@ -17935,7 +17935,7 @@
    },
    {
     "label": "B",
-    "text": "membatasi akses pasar",
+    "text": "menurunkan posisi tawar petani dan memperkecil skala usahanya",
     "weight": 0
    },
    {
@@ -17967,7 +17967,7 @@
    },
    {
     "label": "B",
-    "text": "membuang hasil panen",
+    "text": "menyimpan seluruh hasil panen di gudang terbuka sampai harga naik tanpa pengolahan",
     "weight": 0
    },
    {
@@ -18041,7 +18041,7 @@
    },
    {
     "label": "D",
-    "text": "menolak klaim petani",
+    "text": "menetapkan besaran premi dan memutuskan sendiri klaim petani yang layak dibayar tanpa verifikasi lapangan",
     "weight": 0
    }
   ],
@@ -18127,7 +18127,7 @@
    },
    {
     "label": "B",
-    "text": "menyalin programa tahun lalu",
+    "text": "meniru dokumen kabupaten lain agar cepat selesai tanpa musyawarah",
     "weight": 0
    },
    {
@@ -18154,7 +18154,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membagikan bantuan alat",
+    "text": "menetapkan besaran anggaran dan jenis bantuan alat terlebih dahulu tanpa memerlukan data wilayah",
     "weight": 0
    },
    {
@@ -18255,7 +18255,7 @@
    },
    {
     "label": "B",
-    "text": "menggantikan programa",
+    "text": "menentukan peringkat penyuluh terbaik untuk diberikan hadiah oleh kepala dinas",
     "weight": 0
    },
    {
@@ -18314,7 +18314,7 @@
   "options": [
    {
     "label": "A",
-    "text": "jumlah leaflet yang dicetak",
+    "text": "jumlah leaflet yang dicetak dan banyaknya undangan pertemuan yang dikirim kepada petani",
     "weight": 0
    },
    {
@@ -18351,7 +18351,7 @@
    },
    {
     "label": "B",
-    "text": "menentukan jumlah penduduk",
+    "text": "kepentingan pribadi penyuluh untuk dipublikasikan di media sosial",
     "weight": 0
    },
    {
@@ -18388,7 +18388,7 @@
    },
    {
     "label": "C",
-    "text": "melebih-lebihkan hasil",
+    "text": "disusun dari ingatan penyuluh di akhir tahun dengan hasil yang dilebih-lebihkan",
     "weight": 0
    },
    {
@@ -18489,7 +18489,7 @@
    },
    {
     "label": "D",
-    "text": "menagih utang petani",
+    "text": "memastikan petani hanya membeli sarana produksi dari kios milik kenalan penyuluh",
     "weight": 0
    }
   ],
@@ -18506,7 +18506,7 @@
   "options": [
    {
     "label": "A",
-    "text": "anggota TNI",
+    "text": "pegawai pemerintah daerah yang diangkat khusus dan digaji melalui anggaran dinas pertanian",
     "weight": 0
    },
    {
@@ -18553,7 +18553,7 @@
    },
    {
     "label": "D",
-    "text": "menunggu laporan bulanan berikutnya",
+    "text": "menunggu laporan bulanan berikutnya agar data serangan terkumpul lengkap sebelum dilaporkan ke dinas",
     "weight": 0
    }
   ],
@@ -21556,7 +21556,7 @@
    },
    {
     "label": "C",
-    "text": "petugas fotokopi",
+    "text": "setiap pegawai yang ditugaskan menyimpan dokumen di unit kerjanya tanpa perlu memiliki kompetensi khusus di bidang kearsipan",
     "weight": 0
    },
    {
@@ -21588,7 +21588,7 @@
    },
    {
     "label": "C",
-    "text": "daftar inventaris barang",
+    "text": "rencana strategis, laporan kinerja, dan daftar inventaris barang milik negara di lingkungan instansi",
     "weight": 0
    },
    {
@@ -21743,7 +21743,7 @@
    },
    {
     "label": "B",
-    "text": "menambah jumlah dokumen",
+    "text": "menggantikan fungsi klasifikasi arsip sehingga kode klasifikasi tidak perlu dicantumkan pada naskah",
     "weight": 0
    },
    {
@@ -21908,7 +21908,7 @@
    },
    {
     "label": "C",
-    "text": "memindahkan semua arsip ke gudang",
+    "text": "memindahkan semua arsip aktif ke gudang arsip inaktif agar meja kerja pegawai di unit pengolah menjadi rapi",
     "weight": 0
    },
    {
@@ -21972,7 +21972,7 @@
    },
    {
     "label": "C",
-    "text": "kantong plastik bekas",
+    "text": "kardus bekas yang ditumpuk langsung di lantai gudang agar mudah dipindahkan saat dibutuhkan",
     "weight": 0
    },
    {
@@ -21994,7 +21994,7 @@
   "options": [
    {
     "label": "A",
-    "text": "memusnahkan arsip lama",
+    "text": "memindahkan seluruh arsip penting ke gudang tertutup agar tidak pernah lagi digunakan dalam kegiatan operasional",
     "weight": 0
    },
    {
@@ -22041,7 +22041,7 @@
    },
    {
     "label": "D",
-    "text": "fumigasi",
+    "text": "deasidifikasi dan restorasi fisik arsip (conservation)",
     "weight": 0
    }
   ],
@@ -22063,7 +22063,7 @@
    },
    {
     "label": "B",
-    "text": "memusnahkan seluruh arsip basah",
+    "text": "langsung memusnahkan arsip yang basah lalu mencetak ulang dari salinan yang tersedia agar ruang arsip segera dapat dipakai kembali",
     "weight": 0
    },
    {
@@ -22100,7 +22100,7 @@
    },
    {
     "label": "C",
-    "text": "undangan rapat rutin",
+    "text": "notulen rapat koordinasi mingguan dan surat edaran jadwal piket pegawai di unit kerja",
     "weight": 0
    },
    {
@@ -22164,7 +22164,7 @@
    },
    {
     "label": "C",
-    "text": "mempercepat pemusnahan",
+    "text": "mengatur penomoran naskah agar naskah biasa dapat dimusnahkan lebih cepat",
     "weight": 0
    },
    {
@@ -22201,7 +22201,7 @@
    },
    {
     "label": "D",
-    "text": "penjualan arsip lama",
+    "text": "penulisan ulang naskah lama dan penjualan arsip yang tidak lagi digunakan",
     "weight": 0
    }
   ],
@@ -22255,7 +22255,7 @@
    },
    {
     "label": "B",
-    "text": "jumlah lemari arsip bertambah",
+    "text": "lemari dan rak arsip di setiap unit pengolah terus bertambah setiap tahun",
     "weight": 0
    },
    {
@@ -22388,7 +22388,7 @@
    },
    {
     "label": "C",
-    "text": "mempercepat pemusnahan",
+    "text": "menyesuaikan tampilan naskah dengan selera pimpinan dan penerima surat",
     "weight": 0
    },
    {
@@ -22447,7 +22447,7 @@
    },
    {
     "label": "B",
-    "text": "mengganti nomor surat",
+    "text": "mengganti nomor surat dan menentukan jumlah salinan yang dicetak",
     "weight": 0
    },
    {
@@ -22506,7 +22506,7 @@
   "options": [
    {
     "label": "A",
-    "text": "dinilai kembali setiap bulan",
+    "text": "disimpan di unit pengolah selamanya dan tidak boleh diserahkan kepada lembaga kearsipan",
     "weight": 0
    },
    {
@@ -22538,7 +22538,7 @@
   "options": [
    {
     "label": "A",
-    "text": "keinginan pimpinan unit",
+    "text": "ketersediaan ruang simpan dan anggaran pemeliharaan arsip yang dimiliki unit kearsipan setiap tahun",
     "weight": 0
    },
    {
@@ -22570,7 +22570,7 @@
   "options": [
    {
     "label": "A",
-    "text": "alih media, fumigasi, dan laminasi",
+    "text": "pengadaan, registrasi, dan distribusi arsip baru kepada seluruh unit pengolah di lingkungan pencipta arsip",
     "weight": 0
    },
    {
@@ -22698,7 +22698,7 @@
   "options": [
    {
     "label": "A",
-    "text": "undangan rapat",
+    "text": "undangan rapat panitia penilai dan foto kegiatan sebagai satu-satunya bukti",
     "weight": 0
    },
    {
@@ -22804,7 +22804,7 @@
    },
    {
     "label": "C",
-    "text": "dipisahkan halaman per halaman tanpa urutan",
+    "text": "dikirim apa adanya tanpa daftar arsip karena lembaga kearsipan yang akan menata dan memilahnya kemudian",
     "weight": 0
    },
    {
@@ -22873,7 +22873,7 @@
    },
    {
     "label": "D",
-    "text": "arsip langsung dimusnahkan",
+    "text": "arsip wajib dialihmediakan ke bentuk digital kemudian fisiknya dimusnahkan tanpa perlu penilaian ulang oleh panitia penilai",
     "weight": 0
    }
   ],
@@ -22905,7 +22905,7 @@
    },
    {
     "label": "D",
-    "text": "membuat naskah dinas baru",
+    "text": "menyusun naskah dinas baru sebagai pengganti arsip yang akan dimusnahkan",
     "weight": 0
    }
   ],
@@ -22927,7 +22927,7 @@
    },
    {
     "label": "B",
-    "text": "keinginan bendahara",
+    "text": "keinginan bendahara pengeluaran dan kepala satuan kerja yang menyimpannya",
     "weight": 0
    },
    {
@@ -22959,7 +22959,7 @@
    },
    {
     "label": "B",
-    "text": "tidak memerlukan kode",
+    "text": "harus diganti setiap kali nama unit berubah karena kode mengikuti struktur organisasi",
     "weight": 0
    },
    {
@@ -22991,7 +22991,7 @@
    },
    {
     "label": "B",
-    "text": "wartawan",
+    "text": "cukup satu orang pegawai dari unit kearsipan yang membuat dokumentasi foto tanpa perlu kehadiran pejabat lain",
     "weight": 0
    },
    {
@@ -23028,7 +23028,7 @@
    },
    {
     "label": "C",
-    "text": "kuitansi pembayaran",
+    "text": "kuitansi pembayaran atas jasa penyimpanan arsip oleh lembaga kearsipan",
     "weight": 0
    },
    {
@@ -23385,7 +23385,7 @@
    },
    {
     "label": "D",
-    "text": "dilakukan tanpa dokumentasi",
+    "text": "dilakukan tanpa dokumentasi lalu arsip asli dimusnahkan seluruhnya tanpa penilaian panitia",
     "weight": 0
    }
   ],
@@ -23449,7 +23449,7 @@
    },
    {
     "label": "D",
-    "text": "dijual kepada pihak swasta",
+    "text": "dijual kepada pihak swasta untuk menambah pendapatan negara bukan pajak",
     "weight": 0
    }
   ],
@@ -23481,7 +23481,7 @@
    },
    {
     "label": "D",
-    "text": "penyalinan tanpa izin",
+    "text": "penyitaan oleh lembaga kearsipan tanpa prosedur serah terima maupun hibah",
     "weight": 0
    }
   ],
@@ -23508,7 +23508,7 @@
    },
    {
     "label": "C",
-    "text": "berada di basement yang rawan banjir",
+    "text": "ditempatkan di ruang bawah tanah tanpa ventilasi agar suhu rendah dan arsip tidak mudah dijangkau orang lain",
     "weight": 0
    },
    {
@@ -23572,7 +23572,7 @@
    },
    {
     "label": "C",
-    "text": "menghapus kewajiban pengelolaan arsip",
+    "text": "menghapus kewajiban pengelolaan arsip sehingga instansi tidak lagi memerlukan arsiparis",
     "weight": 0
    },
    {
@@ -23594,7 +23594,7 @@
   "options": [
    {
     "label": "A",
-    "text": "cepat, murah, banyak, dan baru",
+    "text": "harga, merek, jenis, jumlah, dan ketebalan bahan yang digunakan arsip",
     "weight": 0
    },
    {
@@ -23641,7 +23641,7 @@
    },
    {
     "label": "D",
-    "text": "menggantikan nomor naskah",
+    "text": "menggantikan nomor naskah dan cap dinas sehingga keduanya tidak diperlukan",
     "weight": 0
    }
   ],
@@ -23801,7 +23801,7 @@
    },
    {
     "label": "D",
-    "text": "arsip lebih mudah diaudit",
+    "text": "arsip justru lebih aman karena layanan awan pribadi selalu terenkripsi sehingga tidak perlu dicatat dalam sistem instansi",
     "weight": 0
    }
   ],
@@ -23823,7 +23823,7 @@
    },
    {
     "label": "B",
-    "text": "menghapus surat masuk",
+    "text": "menghapus surat masuk setelah dibaca tanpa tindak lanjut yang tercatat",
     "weight": 0
    },
    {
@@ -23855,7 +23855,7 @@
    },
    {
     "label": "B",
-    "text": "merek komputer pegawai",
+    "text": "ukuran layar, merek komputer, dan versi sistem operasi yang digunakan pegawai pembuat arsip",
     "weight": 0
    },
    {
@@ -23897,7 +23897,7 @@
    },
    {
     "label": "D",
-    "text": "dicetak berwarna",
+    "text": "dicetak dan ditandatangani basah oleh pejabat karena arsip elektronik tidak dapat menjadi alat bukti yang sah",
     "weight": 0
    }
   ],
@@ -23924,7 +23924,7 @@
    },
    {
     "label": "C",
-    "text": "menghapus jejak audit",
+    "text": "memberi seluruh pegawai hak yang sama untuk mengubah dan menghapus arsip agar pekerjaan lebih cepat",
     "weight": 0
    },
    {
@@ -23951,7 +23951,7 @@
    },
    {
     "label": "B",
-    "text": "mengurangi ukuran berkas",
+    "text": "menghapus arsip secara otomatis dan mengurangi ukuran berkas di server",
     "weight": 0
    },
    {
@@ -23993,7 +23993,7 @@
    },
    {
     "label": "D",
-    "text": "dicetak lalu disimpan",
+    "text": "tetap disimpan di server tanpa batas waktu karena arsip elektronik tidak memakan ruang fisik",
     "weight": 0
    }
   ],
@@ -24042,7 +24042,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tertutup selamanya",
+    "text": "tertutup bagi masyarakat dan hanya dapat diakses oleh pejabat pencipta arsip yang bersangkutan",
     "weight": 0
    },
    {
@@ -24138,7 +24138,7 @@
   "options": [
    {
     "label": "A",
-    "text": "keinginan arsiparis",
+    "text": "keinginan arsiparis dan jabatan pemohon di instansi tempatnya bekerja",
     "weight": 0
    },
    {
@@ -24185,7 +24185,7 @@
    },
    {
     "label": "D",
-    "text": "menjual arsip asli",
+    "text": "mengalihkan kepemilikan arsip asli kepada pengunjung pameran sebagai bentuk penghargaan kepada masyarakat",
     "weight": 0
    }
   ],
@@ -24212,7 +24212,7 @@
    },
    {
     "label": "C",
-    "text": "menutup akses arsip",
+    "text": "menjual arsip asli ke luar negeri dan mengganti arsip dengan salinan",
     "weight": 0
    },
    {
@@ -24244,7 +24244,7 @@
    },
    {
     "label": "C",
-    "text": "menolak tanpa penjelasan",
+    "text": "langsung memberikan arsip asli karena penelitian selalu diizinkan mengakses arsip rahasia",
     "weight": 0
    },
    {
@@ -24266,7 +24266,7 @@
   "options": [
    {
     "label": "A",
-    "text": "ukuran berkas",
+    "text": "jumlah halaman arsip yang diminta pemohon dan lama waktu peminjaman",
     "weight": 0
    },
    {
@@ -24377,7 +24377,7 @@
    },
    {
     "label": "D",
-    "text": "penyidikan, penuntutan, dan peradilan",
+    "text": "perencanaan, penganggaran, pelaksanaan, dan pertanggungjawaban keuangan",
     "weight": 0
    }
   ],
@@ -24527,7 +24527,7 @@
    },
    {
     "label": "B",
-    "text": "mengikuti keinginan pihak yang diaudit",
+    "text": "harus menemukan seluruh kesalahan dan kecurangan tanpa kecuali sehingga memberikan jaminan mutlak kepada pengguna laporan",
     "weight": 0
    },
    {
@@ -24601,7 +24601,7 @@
    },
    {
     "label": "D",
-    "text": "membatalkan audit tanpa penjelasan",
+    "text": "menyelesaikan penugasan terlebih dahulu lalu mengungkapkan gangguan tersebut dalam lampiran laporan",
     "weight": 0
    }
   ],
@@ -24719,7 +24719,7 @@
    },
    {
     "label": "B",
-    "text": "menandatangani dokumen pembayaran",
+    "text": "menjalankan fungsi pengadaan barang dan jasa sekaligus memeriksa hasil pekerjaannya sendiri di unit",
     "weight": 0
    },
    {
@@ -25135,7 +25135,7 @@
    },
    {
     "label": "B",
-    "text": "menghitung jumlah pegawai",
+    "text": "menetapkan opini atas laporan keuangan dan besaran tunjangan kinerja pegawai",
     "weight": 0
    },
    {
@@ -25369,7 +25369,7 @@
    },
    {
     "label": "D",
-    "text": "entitas tidak memiliki anggaran",
+    "text": "terdapat satu salah saji material yang dapat diisolasi dan tidak berdampak pervasif",
     "weight": 0
    }
   ],
@@ -25465,7 +25465,7 @@
    },
    {
     "label": "D",
-    "text": "BUMD pasti bangkrut tahun depan",
+    "text": "aset lancar yang besar menunjukkan kemampuan BUMD membayar seluruh kewajibannya secara tepat waktu",
     "weight": 0
    }
   ],
@@ -25945,7 +25945,7 @@
    },
    {
     "label": "D",
-    "text": "fotokopi dokumen tanpa pembanding",
+    "text": "salinan dokumen pendukung yang diserahkan auditee melalui surel tanpa dicocokkan dengan aslinya",
     "weight": 0
    }
   ],
@@ -26122,7 +26122,7 @@
   "options": [
    {
     "label": "A",
-    "text": "risiko inheren",
+    "text": "risiko deteksi atas saldo akun (detection risk), yaitu prosedur substantif gagal menemukan salah saji yang material",
     "weight": 0
    },
    {
@@ -26159,7 +26159,7 @@
    },
    {
     "label": "B",
-    "text": "dibuat setelah laporan diterbitkan",
+    "text": "berisi simpulan auditor tanpa bukti pendukung karena bukti cukup disimpan oleh auditee",
     "weight": 0
    },
    {
@@ -26196,7 +26196,7 @@
    },
    {
     "label": "C",
-    "text": "murah dan cepat",
+    "text": "tertulis dan ditandatangani oleh pimpinan entitas yang diaudit",
     "weight": 0
    },
    {
@@ -26553,7 +26553,7 @@
    },
    {
     "label": "D",
-    "text": "jumlah peserta tender yang banyak",
+    "text": "banyaknya peserta yang memasukkan penawaran secara tepat waktu dengan harga yang berbeda-beda",
     "weight": 0
    }
   ],
@@ -26585,7 +26585,7 @@
    },
    {
     "label": "D",
-    "text": "penghematan anggaran",
+    "text": "perubahan desain yang sah sehingga cukup dicatat dalam laporan tanpa perhitungan pembayaran",
     "weight": 0
    }
   ],
@@ -26612,7 +26612,7 @@
    },
    {
     "label": "C",
-    "text": "prosedur normal dalam swakelola",
+    "text": "praktik yang dibenarkan untuk mempercepat penyerapan anggaran dan memberi kesempatan kepada penyedia lokal",
     "weight": 0
    },
    {
@@ -26713,7 +26713,7 @@
    },
    {
     "label": "D",
-    "text": "bukti langsung terjadinya korupsi",
+    "text": "bukti langsung terjadinya korupsi yang cukup untuk segera memberhentikan pegawai tersebut",
     "weight": 0
    }
   ],
@@ -26767,7 +26767,7 @@
    },
    {
     "label": "B",
-    "text": "semua belanja yang tidak terserap",
+    "text": "setiap selisih antara anggaran dan realisasi belanja yang terjadi pada akhir tahun anggaran, termasuk sisa dana yang tidak terserap oleh satuan kerja",
     "weight": 0
    },
    {
@@ -26927,7 +26927,7 @@
    },
    {
     "label": "B",
-    "text": "hanya berlaku sementara",
+    "text": "hanya keputusan yang dituangkan dalam peraturan tertulis yang dapat disebut kebijakan publik",
     "weight": 0
    },
    {
@@ -27082,7 +27082,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menetapkan undang-undang",
+    "text": "mengambil alih kewenangan pemerintah dalam menetapkan dan melaksanakan kebijakan publik apabila pemerintah dinilai lamban",
     "weight": 0
    },
    {
@@ -27161,7 +27161,7 @@
    },
    {
     "label": "D",
-    "text": "berita di media sosial",
+    "text": "pendapat para pejabat senior dan pengalaman pribadi pelaksana program yang telah bertugas lama di lapangan, karena mereka paling memahami kondisi",
     "weight": 0
    }
   ],
@@ -27215,7 +27215,7 @@
    },
    {
     "label": "B",
-    "text": "memutuskan secara acak",
+    "text": "cukup melakukan perubahan kecil dari kebijakan sebelumnya karena keterbatasan informasi, waktu, dan sumber daya",
     "weight": 0
    },
    {
@@ -27284,7 +27284,7 @@
    },
    {
     "label": "C",
-    "text": "pemilu baru selesai",
+    "text": "seluruh pemangku kepentingan menyetujui usulan dan anggaran tahun berjalan masih tersedia",
     "weight": 0
    },
    {
@@ -27402,7 +27402,7 @@
   "options": [
    {
     "label": "A",
-    "text": "melaksanakan pengadaan barang",
+    "text": "menetapkan peraturan dan menandatangani keputusan atas nama pimpinan instansi pemerintah",
     "weight": 0
    },
    {
@@ -27471,7 +27471,7 @@
    },
    {
     "label": "B",
-    "text": "menolak membuat analisis apa pun",
+    "text": "membuat rekomendasi sesuai keinginan pimpinan dan menghilangkan bagian data yang tidak mendukung usulan tersebut",
     "weight": 0
    },
    {
@@ -27535,7 +27535,7 @@
    },
    {
     "label": "B",
-    "text": "galat tipe I",
+    "text": "error of the first type (galat tipe I), yaitu menolak hipotesis yang sebenarnya benar",
     "weight": 0
    },
    {
@@ -27626,7 +27626,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menyusun anggaran",
+    "text": "menghitung nilai sekarang bersih setiap alternatif kebijakan dalam satuan rupiah",
     "weight": 0
    },
    {
@@ -27673,7 +27673,7 @@
    },
    {
     "label": "D",
-    "text": "jumlah guru terlalu banyak",
+    "text": "masyarakat di kabupaten tersebut kurang menghargai pendidikan sehingga perlu kampanye kesadaran tanpa memperhatikan faktor biaya",
     "weight": 0
    }
   ],
@@ -27695,7 +27695,7 @@
    },
    {
     "label": "B",
-    "text": "membuat lima indikator kinerja",
+    "text": "menentukan lima kriteria evaluasi alternatif dan bobot masing-masing secara bertahap",
     "weight": 0
    },
    {
@@ -27727,7 +27727,7 @@
    },
    {
     "label": "B",
-    "text": "tidak memiliki dampak nyata",
+    "text": "diusulkan oleh pejabat tanpa didukung data maupun dampak nyata bagi masyarakat",
     "weight": 0
    },
    {
@@ -27786,7 +27786,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mengesahkan anggaran program",
+    "text": "menggantikan peran lembaga legislatif dalam menetapkan prioritas kebijakan dan mengesahkan rancangan peraturan",
     "weight": 0
    },
    {
@@ -27818,7 +27818,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pendapat satu pejabat",
+    "text": "pendapat satu pejabat daerah yang menangani gizi serta laporan kegiatan sosialisasi",
     "weight": 0
    },
    {
@@ -27887,7 +27887,7 @@
    },
    {
     "label": "B",
-    "text": "mengandalkan asumsi pribadi",
+    "text": "cukup membaca laporan internal instansi dan mengandalkan asumsi pribadi agar analisis lebih cepat selesai",
     "weight": 0
    },
    {
@@ -27929,7 +27929,7 @@
    },
    {
     "label": "D",
-    "text": "menambah akibat baru",
+    "text": "menghapus seluruh penyebab yang sulit diselesaikan dan menambahkan akibat baru yang lebih mudah ditangani",
     "weight": 0
    }
   ],
@@ -27983,7 +27983,7 @@
    },
    {
     "label": "B",
-    "text": "bersifat umum dan emosional",
+    "text": "ditulis panjang dengan menonjolkan keberhasilan program yang telah dilaksanakan sebelumnya",
     "weight": 0
    },
    {
@@ -28025,7 +28025,7 @@
    },
    {
     "label": "D",
-    "text": "NPV negatif",
+    "text": "nilai sekarang bersih bernilai negatif tetapi total manfaatnya tetap lebih besar daripada total biaya nominal",
     "weight": 0
    }
   ],
@@ -28074,7 +28074,7 @@
   "options": [
    {
     "label": "A",
-    "text": "inflasi tidak pernah terjadi",
+    "text": "biaya program selalu lebih kecil daripada manfaat yang diterima masyarakat di masa depan",
     "weight": 0
    },
    {
@@ -28217,7 +28217,7 @@
    },
    {
     "label": "D",
-    "text": "diabaikan",
+    "text": "dijaga agar tetap puas tanpa perlu dilibatkan dalam pembahasan substansi (keep satisfied)",
     "weight": 0
    }
   ],
@@ -28244,7 +28244,7 @@
    },
    {
     "label": "C",
-    "text": "dilarang terlibat",
+    "text": "diberi kewenangan menetapkan keputusan akhir karena merekalah yang paling merasakan dampak kebijakan",
     "weight": 0
    },
    {
@@ -28281,7 +28281,7 @@
    },
    {
     "label": "D",
-    "text": "mengganti analisis masalah",
+    "text": "menentukan pihak mana yang harus disalahkan atas munculnya masalah kebijakan dan memberi sanksi kepada pihak tersebut",
     "weight": 0
    }
   ],
@@ -28313,7 +28313,7 @@
    },
    {
     "label": "D",
-    "text": "menghapus semua regulasi lama",
+    "text": "menghitung jumlah pasal dan bab dalam peraturan serta menyeragamkan format penulisan antarperaturan yang sudah berlaku",
     "weight": 0
    }
   ],
@@ -28330,7 +28330,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tidak ada biaya sama sekali",
+    "text": "alternatif tersebut wajib dipilih apabila anggaran tidak tersedia sehingga tidak perlu dibandingkan",
     "weight": 0
    },
    {
@@ -28628,7 +28628,7 @@
    },
    {
     "label": "C",
-    "text": "dukungan partai politik",
+    "text": "tingkat dukungan partai politik dan popularitas alternatif tersebut di media sosial",
     "weight": 0
    },
    {
@@ -28655,7 +28655,7 @@
    },
    {
     "label": "B",
-    "text": "semuanya identik",
+    "text": "hanya satu alternatif yang sudah dipilih pimpinan agar pembahasan tidak berlarut-larut dan membingungkan",
     "weight": 0
    },
    {
@@ -28682,7 +28682,7 @@
   "options": [
    {
     "label": "A",
-    "text": "kecepatan pelaksanaan",
+    "text": "kecepatan pelaksanaan kebijakan dan banyaknya instansi yang terlibat dalam implementasinya",
     "weight": 0
    },
    {
@@ -28778,7 +28778,7 @@
   "options": [
    {
     "label": "A",
-    "text": "policy paper tidak memuat rekomendasi",
+    "text": "policy paper hanya berisi rekomendasi singkat tanpa analisis, sedangkan policy brief memuat metodologi lengkap",
     "weight": 0
    },
    {
@@ -28825,7 +28825,7 @@
    },
    {
     "label": "D",
-    "text": "daftar pustaka",
+    "text": "daftar pustaka dan metodologi lengkap agar pembaca yakin pada kualitas kajian yang dilakukan",
     "weight": 0
    }
   ],
@@ -28857,7 +28857,7 @@
    },
    {
     "label": "D",
-    "text": "disusun tanpa memperhatikan anggaran",
+    "text": "umum dan normatif agar fleksibel dilaksanakan tanpa harus menyebut pelaksana dan anggaran",
     "weight": 0
    }
   ],
@@ -28884,7 +28884,7 @@
    },
    {
     "label": "C",
-    "text": "membatalkan seluruh analisis",
+    "text": "tetap merekomendasikan program tersebut sesuai rancangan awal karena efektivitas lebih penting daripada keterbatasan anggaran daerah",
     "weight": 0
    },
    {
@@ -28911,7 +28911,7 @@
    },
    {
     "label": "B",
-    "text": "satu berita viral",
+    "text": "keinginan pribadi analis dan preferensi pimpinan unit tanpa perlu dibandingkan dengan bukti atau praktik di tempat lain",
     "weight": 0
    },
    {
@@ -28938,7 +28938,7 @@
   "options": [
    {
     "label": "A",
-    "text": "keberhasilan otomatis",
+    "text": "keberhasilan yang otomatis karena kebijakan tersebut sudah terbukti efektif di negara asalnya tanpa kecuali",
     "weight": 0
    },
    {
@@ -28985,7 +28985,7 @@
    },
    {
     "label": "D",
-    "text": "jumlah aturan turunan",
+    "text": "kecepatan pencairan anggaran program dan jumlah aturan turunan yang dapat diterbitkan oleh instansi pelaksana",
     "weight": 0
    }
   ],
@@ -29002,7 +29002,7 @@
   "options": [
    {
     "label": "A",
-    "text": "emosional dan provokatif",
+    "text": "panjang dan bernada akademis dengan banyak kutipan teori agar sulit dibantah",
     "weight": 0
    },
    {
@@ -29071,7 +29071,7 @@
    },
    {
     "label": "B",
-    "text": "mencatat surat masuk",
+    "text": "menghitung honor narasumber dan menyusun jadwal rapat koordinasi kegiatan",
     "weight": 0
    },
    {
@@ -29113,7 +29113,7 @@
    },
    {
     "label": "D",
-    "text": "warna logo program",
+    "text": "kecanggihan metode analisis dan jumlah halaman dokumen yang disusun tim kajian",
     "weight": 0
    }
   ],
@@ -29300,7 +29300,7 @@
    },
    {
     "label": "C",
-    "text": "keduanya identik",
+    "text": "monitoring dilakukan oleh pihak eksternal pada akhir program, sedangkan evaluasi dilakukan oleh pelaksana setiap hari untuk mencatat kegiatan",
     "weight": 0
    },
    {
@@ -29354,7 +29354,7 @@
   "options": [
    {
     "label": "A",
-    "text": "mengandalkan laporan keuangan",
+    "text": "cukup membandingkan target dan realisasi kegiatan program serta mewawancarai pelaksana program di lapangan",
     "weight": 0
    },
    {
@@ -29423,7 +29423,7 @@
    },
    {
     "label": "B",
-    "text": "konsultan asing",
+    "text": "pembuat kebijakan di tingkat pusat yang merumuskan seluruh rincian pelaksanaan secara seragam untuk semua daerah",
     "weight": 0
    },
    {
@@ -29492,7 +29492,7 @@
    },
    {
     "label": "C",
-    "text": "menghentikan semua monitoring",
+    "text": "menambah target output pada tahun berikutnya karena capaian output yang tinggi pasti akan menghasilkan outcome secara otomatis",
     "weight": 0
    },
    {
@@ -29610,7 +29610,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menyusun laporan keuangan",
+    "text": "menggantikan proses formulasi kebijakan dengan kampanye publik agar masyarakat menetapkan sendiri kebijakan yang diinginkan",
     "weight": 0
    },
    {
@@ -29647,7 +29647,7 @@
    },
    {
     "label": "B",
-    "text": "mencetak spanduk sebanyak-banyaknya",
+    "text": "mencetak spanduk dan menyelenggarakan konferensi pers sebanyak-banyaknya sebelum materi advokasi disiapkan",
     "weight": 0
    },
    {
@@ -29679,7 +29679,7 @@
    },
    {
     "label": "B",
-    "text": "menghentikan upaya advokasi",
+    "text": "mengirimkan seluruh dokumen kajian lengkap beserta lampiran data mentah kepada pejabat tersebut dan menunggu tanggapan tertulisnya tanpa tindak lanjut",
     "weight": 0
    },
    {
@@ -29716,7 +29716,7 @@
    },
    {
     "label": "C",
-    "text": "berbeda-beda di setiap saluran",
+    "text": "disampaikan berbeda di setiap saluran sesuai selera pengelola agar terlihat beragam",
     "weight": 0
    },
    {
@@ -29770,7 +29770,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menggantikan peran analis",
+    "text": "memperlambat proses penetapan kebijakan agar pemerintah memiliki waktu tambahan untuk menyusun anggaran",
     "weight": 0
    },
    {
@@ -29817,7 +29817,7 @@
    },
    {
     "label": "D",
-    "text": "informasi",
+    "text": "kemitraan (partnership), yaitu warga berbagi sebagian kewenangan perencanaan dengan pemerintah",
     "weight": 0
    }
   ],
@@ -29839,7 +29839,7 @@
    },
    {
     "label": "B",
-    "text": "mengumumkan kebijakan setelah ditetapkan",
+    "text": "mengundang perwakilan pedagang hanya untuk sosialisasi setelah kebijakan selesai ditetapkan pemerintah",
     "weight": 0
    },
    {
@@ -29871,7 +29871,7 @@
    },
    {
     "label": "B",
-    "text": "menyembunyikan keterbatasan data",
+    "text": "loyalitas penuh pada pemberi kerja dengan menyembunyikan keterbatasan data yang ada",
     "weight": 0
    },
    {
@@ -29913,7 +29913,7 @@
    },
    {
     "label": "D",
-    "text": "merahasiakan hubungan tersebut",
+    "text": "tetap menilai seluruh alternatif secara objektif tanpa perlu memberitahukan hubungan tersebut kepada atasan",
     "weight": 0
    }
   ],
@@ -29930,7 +29930,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menunda proses kebijakan",
+    "text": "mempercepat pengesahan dengan membatasi akses kelompok lain kepada pengambil keputusan",
     "weight": 0
    },
    {
@@ -29967,7 +29967,7 @@
    },
    {
     "label": "B",
-    "text": "membacakan seluruh laporan",
+    "text": "membacakan seluruh laporan secara berurutan agar tidak ada informasi yang terlewat",
     "weight": 0
    },
    {
@@ -30036,7 +30036,7 @@
    },
    {
     "label": "C",
-    "text": "mengabaikan penolakan",
+    "text": "menunda seluruh penjelasan kepada publik sampai kebijakan berjalan beberapa bulan agar masyarakat menilai sendiri hasilnya",
     "weight": 0
    },
    {
@@ -30127,7 +30127,7 @@
    },
    {
     "label": "B",
-    "text": "seragam, terpusat, dan rahasia",
+    "text": "cepat, murah, mudah, seragam, terpusat, tertutup, dan rahasia sesuai kebijakan pimpinan",
     "weight": 0
    },
    {
@@ -30159,7 +30159,7 @@
    },
    {
     "label": "B",
-    "text": "hanya penyedia terbesar yang boleh ikut",
+    "text": "setiap penyedia boleh saling menjatuhkan dengan cara apa pun asalkan harga yang ditawarkan menjadi paling rendah",
     "weight": 0
    },
    {
@@ -30196,7 +30196,7 @@
    },
    {
     "label": "C",
-    "text": "membantu kerabatnya memenangkan tender",
+    "text": "tetap mengevaluasi seluruh penawaran secara objektif karena sudah ditugaskan, asalkan hubungan keluarga dirahasiakan",
     "weight": 0
    },
    {
@@ -30218,7 +30218,7 @@
   "options": [
    {
     "label": "A",
-    "text": "termasuk biaya administrasi resmi",
+    "text": "termasuk biaya administrasi resmi yang boleh diterima PPK sepanjang nilainya tidak melebihi batas tertentu",
     "weight": 0
    },
    {
@@ -30457,7 +30457,7 @@
    },
    {
     "label": "D",
-    "text": "hanya bekerja sama dengan usaha besar",
+    "text": "mengutamakan produk impor yang berkualitas tinggi dan memberikan paket pekerjaan terutama kepada usaha besar yang berpengalaman",
     "weight": 0
    }
   ],
@@ -30612,7 +30612,7 @@
    },
    {
     "label": "C",
-    "text": "membuat kontrak",
+    "text": "menetapkan calon penyedia yang akan diajak bekerja sama, kemudian menyesuaikan kebutuhan dengan produk yang ia tawarkan",
     "weight": 0
    },
    {
@@ -30649,7 +30649,7 @@
    },
    {
     "label": "D",
-    "text": "audit kontrak",
+    "text": "audit kontrak dan reviu dokumen pemilihan oleh APIP sebelum tender dilaksanakan",
     "weight": 0
    }
   ],
@@ -30730,7 +30730,7 @@
   "options": [
    {
     "label": "A",
-    "text": "dibuat oleh calon penyedia",
+    "text": "menyalin brosur dan spesifikasi dari satu penyedia agar mudah dipenuhi serta menyebut merek tertentu supaya jelas",
     "weight": 0
    },
    {
@@ -30777,7 +30777,7 @@
    },
    {
     "label": "D",
-    "text": "penyedia meminta",
+    "text": "PPK telah terbiasa menggunakan merek tersebut dan penyedia merek itu bersedia memberikan potongan harga khusus kepada instansi",
     "weight": 0
    }
   ],
@@ -30836,7 +30836,7 @@
    },
    {
     "label": "C",
-    "text": "pengganti kontrak",
+    "text": "pengganti kontrak sehingga pembayaran kepada penyedia selalu sama dengan nilai HPS yang telah ditetapkan",
     "weight": 0
    },
    {
@@ -30858,7 +30858,7 @@
   "options": [
    {
     "label": "A",
-    "text": "keinginan PPK",
+    "text": "keinginan PPK dan pagu anggaran yang tersedia dalam DIPA tanpa perlu survei harga pasar menjelang pelaksanaan pengadaan maupun data pendukung lainnya",
     "weight": 0
    },
    {
@@ -30905,7 +30905,7 @@
    },
    {
     "label": "D",
-    "text": "biaya perjalanan pribadi PPK",
+    "text": "honor tim pengadaan dan biaya perjalanan PPK yang dianggap sebagai bagian dari keuntungan wajar penyedia",
     "weight": 0
    }
   ],
@@ -30986,7 +30986,7 @@
   "options": [
    {
     "label": "A",
-    "text": "pembayaran uang muka",
+    "text": "pemberian jaminan pelaksanaan oleh penyedia dan pembayaran uang muka sebelum pengumuman tender dimulai",
     "weight": 0
    },
    {
@@ -31119,7 +31119,7 @@
    },
    {
     "label": "B",
-    "text": "jumlah pegawai di unit",
+    "text": "kemudahan memecah paket menjadi beberapa paket kecil agar dapat dilaksanakan melalui pengadaan langsung",
     "weight": 0
    },
    {
@@ -31306,7 +31306,7 @@
   "options": [
    {
     "label": "A",
-    "text": "penyedia hanya satu",
+    "text": "spesifikasi dan volume pekerjaan belum dapat ditentukan secara rinci sehingga perlu negosiasi teknis dan harga dengan beberapa calon penyedia sebelum penetapan",
     "weight": 0
    },
    {
@@ -31348,7 +31348,7 @@
    },
    {
     "label": "C",
-    "text": "nilai pengadaan besar",
+    "text": "jadwal pelaksanaan pekerjaan sangat mendesak sehingga tidak sempat dilakukan tender meskipun banyak penyedia yang mampu",
     "weight": 0
    },
    {
@@ -31449,7 +31449,7 @@
    },
    {
     "label": "D",
-    "text": "setelah kontrak ditandatangani",
+    "text": "setelah kontrak ditandatangani untuk semua jenis pengadaan agar kualifikasi penyedia dapat diperiksa selama pelaksanaan",
     "weight": 0
    }
   ],
@@ -31471,7 +31471,7 @@
    },
    {
     "label": "B",
-    "text": "hanya oleh penyedia",
+    "text": "oleh penyedia sendiri melalui pernyataan diri sebelum penandatanganan kontrak",
     "weight": 0
    },
    {
@@ -31594,7 +31594,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membatalkan tender",
+    "text": "langsung menggugurkan kedua penawaran karena harga di bawah 80% HPS pasti tidak wajar, lalu memilih penawaran dengan harga tertinggi",
     "weight": 0
    },
    {
@@ -31636,7 +31636,7 @@
    },
    {
     "label": "C",
-    "text": "penawaran langsung digugurkan",
+    "text": "penawaran langsung digugurkan dan peserta dikenai sanksi daftar hitam karena kesalahan",
     "weight": 0
    },
    {
@@ -31722,7 +31722,7 @@
   "options": [
    {
     "label": "A",
-    "text": "harga penawaran di bawah HPS",
+    "text": "harga penawaran seluruh peserta berada di bawah HPS sehingga dianggap tidak wajar oleh Pokja",
     "weight": 0
    },
    {
@@ -31769,7 +31769,7 @@
    },
    {
     "label": "D",
-    "text": "membagi paket kepada semua peserta",
+    "text": "langsung menunjuk peserta dengan harga terendah sebagai pemenang tanpa evaluasi ulang karena tender dianggap sudah cukup bersaing",
     "weight": 0
    }
   ],
@@ -31818,7 +31818,7 @@
   "options": [
    {
     "label": "A",
-    "text": "bersifat darurat",
+    "text": "harus segera dilaksanakan dalam keadaan darurat tanpa perlu penilaian gagasan dari peserta",
     "weight": 0
    },
    {
@@ -31924,7 +31924,7 @@
    },
    {
     "label": "C",
-    "text": "penyedia sendiri",
+    "text": "PA/KPA berdasarkan usulan penyedia yang paling dikenal oleh unit pengguna",
     "weight": 0
    },
    {
@@ -31946,7 +31946,7 @@
   "options": [
    {
     "label": "A",
-    "text": "jumlah peserta banyak",
+    "text": "banyaknya peserta yang berasal dari berbagai daerah dengan pengalaman pekerjaan beragam",
     "weight": 0
    },
    {
@@ -32202,7 +32202,7 @@
   "options": [
    {
     "label": "A",
-    "text": "50% dari HPS",
+    "text": "tidak dibatasi selama anggaran dalam DIPA masih tersedia",
     "weight": 0
    },
    {
@@ -32308,7 +32308,7 @@
    },
    {
     "label": "C",
-    "text": "membayar penuh tanpa denda",
+    "text": "memberikan perpanjangan waktu tanpa batas dan tanpa denda karena keterlambatan dianggap wajar oleh PPK",
     "weight": 0
    },
    {
@@ -32367,7 +32367,7 @@
    },
    {
     "label": "B",
-    "text": "kelalaian penyedia",
+    "text": "keadaan ketika penyedia lalai atau kekurangan modal sehingga kewajiban kontrak tidak dapat dipenuhi tepat waktu dan dimintakan perpanjangan",
     "weight": 0
    },
    {
@@ -32490,7 +32490,7 @@
   "options": [
    {
     "label": "A",
-    "text": "SIPD",
+    "text": "Sistem Informasi Pemerintahan Daerah (SIPD)",
     "weight": 0
    },
    {
@@ -32527,7 +32527,7 @@
    },
    {
     "label": "B",
-    "text": "mengurangi jumlah penyedia",
+    "text": "membatasi jumlah penyedia yang boleh ikut sehingga pemenang dapat ditentukan lebih cepat oleh sistem",
     "weight": 0
    },
    {
@@ -32564,7 +32564,7 @@
    },
    {
     "label": "C",
-    "text": "menetapkan pemenang tanpa evaluasi",
+    "text": "menutup tender dengan peserta yang berhasil mengunggah saja dan menetapkan pemenang tanpa perubahan jadwal",
     "weight": 0
    },
    {
@@ -32655,7 +32655,7 @@
    },
    {
     "label": "B",
-    "text": "tidak memerlukan anggaran",
+    "text": "pembayaran dilakukan langsung oleh penyedia katalog sehingga tidak memerlukan anggaran dalam DIPA",
     "weight": 0
    },
    {
@@ -32687,7 +32687,7 @@
    },
    {
     "label": "B",
-    "text": "menghindari pencatatan transaksi",
+    "text": "pembelian tidak perlu dicatat dan dipertanggungjawabkan kepada APIP karena nilainya kecil",
     "weight": 0
    },
    {
@@ -32724,7 +32724,7 @@
    },
    {
     "label": "C",
-    "text": "membayar penyedia",
+    "text": "membayar penyedia secara elektronik setelah pekerjaan selesai diperiksa PPK",
     "weight": 0
    },
    {
@@ -32756,7 +32756,7 @@
    },
    {
     "label": "C",
-    "text": "mengajukan sanggah",
+    "text": "mengajukan sanggah atas rencana pengadaan sebelum pemilihan penyedia dimulai",
     "weight": 0
    },
    {
@@ -32788,7 +32788,7 @@
    },
    {
     "label": "C",
-    "text": "SAKTI",
+    "text": "Sistem Aplikasi Keuangan Tingkat Instansi (SAKTI)",
     "weight": 0
    },
    {
@@ -32825,7 +32825,7 @@
    },
    {
     "label": "D",
-    "text": "pengiriman surel ke pimpinan",
+    "text": "kata sandi yang diumumkan kepada seluruh peserta agar dapat saling memeriksa penawaran",
     "weight": 0
    }
   ],
@@ -32847,7 +32847,7 @@
    },
    {
     "label": "B",
-    "text": "memilih produk termahal",
+    "text": "memilih produk dengan harga termahal karena dianggap paling berkualitas tanpa perlu membandingkan dengan produk lain di katalog",
     "weight": 0
    },
    {
@@ -32874,7 +32874,7 @@
   "options": [
    {
     "label": "A",
-    "text": "dibayar tanpa bukti",
+    "text": "dibayar menggunakan rekening pribadi pegawai tanpa bukti agar proses pembelian lebih cepat dan sederhana",
     "weight": 0
    },
    {
@@ -32906,7 +32906,7 @@
   "options": [
    {
     "label": "A",
-    "text": "kenaikan nilai kontrak",
+    "text": "pengurangan nilai kontrak yang sedang berjalan tanpa larangan mengikuti pengadaan berikutnya sepanjang penyedia mengembalikan kerugian",
     "weight": 0
    },
    {
@@ -33098,7 +33098,7 @@
   "options": [
    {
     "label": "A",
-    "text": "tanpa pencatatan sama sekali",
+    "text": "pembelian langsung tanpa dokumentasi karena keselamatan masyarakat lebih penting daripada akuntabilitas",
     "weight": 0
    },
    {
@@ -33140,7 +33140,7 @@
    },
    {
     "label": "C",
-    "text": "tidak perlu membuat dokumen apa pun",
+    "text": "pembayaran ditetapkan berdasarkan harga yang diajukan penyedia tanpa perlu dokumen kontrak",
     "weight": 0
    },
    {
@@ -33172,7 +33172,7 @@
    },
    {
     "label": "C",
-    "text": "pengadaan kendaraan dinas",
+    "text": "pengadaan alat tulis kantor dan kendaraan dinas pada satuan kerja kementerian yang dibiayai APBN",
     "weight": 0
    },
    {
@@ -33231,7 +33231,7 @@
    },
    {
     "label": "B",
-    "text": "kendaraan dinas pejabat",
+    "text": "perlengkapan kantor yang banyak dijual oleh penyedia di pasar dan mudah dibandingkan harganya",
     "weight": 0
    },
    {
@@ -33268,7 +33268,7 @@
    },
    {
     "label": "C",
-    "text": "menghapus data dari sistem",
+    "text": "menghapus data transaksi dari sistem pengadaan dan memusnahkan dokumen agar tidak menjadi temuan pemeriksaan di kemudian hari",
     "weight": 0
    },
    {
@@ -33337,7 +33337,7 @@
    },
    {
     "label": "D",
-    "text": "UUD 1945, UU, Ketetapan MPR, PP, Perpres, Perda",
+    "text": "UUD 1945, UU/Perppu, Ketetapan MPR, Perpres, PP, Perda Kabupaten/Kota, Perda Provinsi",
     "weight": 0
    }
   ],
@@ -33354,7 +33354,7 @@
   "options": [
    {
     "label": "A",
-    "text": "disetujui DPR",
+    "text": "ditetapkan bersama DPRD dan mendapat persetujuan gubernur sebagai wakil pemerintah pusat di daerah",
     "weight": 0
    },
    {
@@ -33450,7 +33450,7 @@
   "options": [
    {
     "label": "A",
-    "text": "surat edaran",
+    "text": "seluruh jenis peraturan perundang-undangan, termasuk surat edaran dan keputusan kepala dinas",
     "weight": 0
    },
    {
@@ -33487,7 +33487,7 @@
    },
    {
     "label": "B",
-    "text": "dibentuk dalam waktu singkat",
+    "text": "segera ditetapkan dalam waktu singkat agar kekosongan hukum di masyarakat cepat teratasi",
     "weight": 0
    },
    {
@@ -33561,7 +33561,7 @@
    },
    {
     "label": "D",
-    "text": "hak menunjuk pembentuk undang-undang",
+    "text": "hak masyarakat untuk menolak setiap rancangan undang-undang melalui pemungutan suara langsung sebelum pembahasan bersama DPR dan presiden",
     "weight": 0
    }
   ],
@@ -33620,7 +33620,7 @@
    },
    {
     "label": "C",
-    "text": "peraturan baru mengesampingkan peraturan lama",
+    "text": "peraturan yang bersifat khusus mengesampingkan peraturan yang bersifat umum",
     "weight": 0
    },
    {
@@ -33684,7 +33684,7 @@
    },
    {
     "label": "C",
-    "text": "peraturan lama selalu berlaku",
+    "text": "peraturan lama tetap berlaku meskipun sudah ada peraturan baru yang setingkat",
     "weight": 0
    },
    {
@@ -33721,7 +33721,7 @@
    },
    {
     "label": "D",
-    "text": "opini pejabat",
+    "text": "pendapat pribadi pejabat yang berwenang dan pemberitaan yang beredar luas di tengah masyarakat",
     "weight": 0
    }
   ],
@@ -33817,7 +33817,7 @@
    },
    {
     "label": "D",
-    "text": "agar peraturan dapat diperjualbelikan",
+    "text": "agar peraturan berlaku surut sejak rancangannya mulai dibahas oleh pemrakarsa",
     "weight": 0
    }
   ],
@@ -34105,7 +34105,7 @@
    },
    {
     "label": "D",
-    "text": "kebebasan pejabat bertindak tanpa batas",
+    "text": "kewenangan pejabat untuk mengesampingkan ketentuan peraturan yang berlaku apabila menurut penilaian pribadinya peraturan tersebut menghambat kepentingan instansi dan pelaksanaan program kerja",
     "weight": 0
    }
   ],
@@ -34169,7 +34169,7 @@
    },
    {
     "label": "D",
-    "text": "disetujui masyarakat",
+    "text": "ditandatangani pejabat mana pun yang hadir dan memperoleh persetujuan tertulis dari masyarakat",
     "weight": 0
    }
   ],
@@ -34196,7 +34196,7 @@
    },
    {
     "label": "C",
-    "text": "keuntungan pribadi dan popularitas",
+    "text": "kerahasiaan, kecepatan, kekeluargaan, senioritas, dan kedekatan dengan pejabat pengambil keputusan",
     "weight": 0
    },
    {
@@ -34250,7 +34250,7 @@
   "options": [
    {
     "label": "A",
-    "text": "laporan pidana",
+    "text": "laporan pidana ke kepolisian disertai permohonan mediasi kepada penyidik",
     "weight": 0
    },
    {
@@ -34329,7 +34329,7 @@
    },
    {
     "label": "D",
-    "text": "1 tahun",
+    "text": "60 hari sejak gugatan pertama kali disusun penggugat",
     "weight": 0
    }
   ],
@@ -34484,7 +34484,7 @@
    },
    {
     "label": "C",
-    "text": "pertanian dan perikanan",
+    "text": "pendidikan, kesehatan, pekerjaan umum, perumahan rakyat, ketenteraman, ketertiban umum, dan sosial",
     "weight": 0
    },
    {
@@ -34521,7 +34521,7 @@
    },
    {
     "label": "D",
-    "text": "menolak suap",
+    "text": "menjalankan tugas sesuai prosedur dan menolak setiap bentuk pemberian dari pihak lain",
     "weight": 0
    }
   ],
@@ -34570,7 +34570,7 @@
   "options": [
    {
     "label": "A",
-    "text": "hukum pidana berlaku surut",
+    "text": "perbuatan yang dianggap tercela oleh masyarakat dapat dipidana walaupun belum diatur dalam peraturan pidana",
     "weight": 0
    },
    {
@@ -34954,7 +34954,7 @@
   "options": [
    {
     "label": "A",
-    "text": "membuat perjanjian yang melanggar hukum",
+    "text": "mengubah atau membatalkan isi perjanjian secara sepihak kapan saja tanpa persetujuan pihak lain selama ada alasan yang dianggap wajar",
     "weight": 0
    },
    {
@@ -34986,7 +34986,7 @@
   "options": [
    {
     "label": "A",
-    "text": "opini masyarakat",
+    "text": "keterangan pelapor, berita di media daring, dan pendapat tokoh masyarakat setempat",
     "weight": 0
    },
    {
@@ -35055,7 +35055,7 @@
    },
    {
     "label": "B",
-    "text": "menambah jumlah peraturan",
+    "text": "menambah jumlah peraturan baru di setiap bidang agar seluruh persoalan masyarakat memiliki dasar hukum yang tertulis",
     "weight": 0
    },
    {
@@ -35097,7 +35097,7 @@
    },
    {
     "label": "D",
-    "text": "jumlah pasal pidana",
+    "text": "tingkat penerimaan dan kepuasan publik terhadap isi peraturan tersebut",
     "weight": 0
    }
   ],
@@ -35119,7 +35119,7 @@
    },
    {
     "label": "B",
-    "text": "tanggal pengundangan",
+    "text": "kesesuaian format penulisan peraturan dengan lampiran pedoman teknis penyusunan",
     "weight": 0
    },
    {
@@ -35161,7 +35161,7 @@
    },
    {
     "label": "D",
-    "text": "menghentikan layanan perizinan",
+    "text": "membiarkan kedua peraturan tetap berlaku dan menyerahkan penafsirannya kepada masing-masing petugas loket",
     "weight": 0
    }
   ],
@@ -35178,7 +35178,7 @@
   "options": [
    {
     "label": "A",
-    "text": "Mahkamah Agung",
+    "text": "Sekretariat Jenderal DPR melalui badan keahlian dewan dan komisi terkait",
     "weight": 0
    },
    {
@@ -35210,7 +35210,7 @@
   "options": [
    {
     "label": "A",
-    "text": "menambah sanksi pidana",
+    "text": "menyeragamkan format penulisan rancangan agar sama dengan peraturan daerah lain tanpa menelaah substansi dan kewenangannya",
     "weight": 0
    },
    {
@@ -35321,7 +35321,7 @@
    },
    {
     "label": "D",
-    "text": "regulasi selalu lebih buruk",
+    "text": "regulasi selalu menimbulkan biaya lebih besar dibandingkan manfaat yang diperoleh",
     "weight": 0
    }
   ],
@@ -35476,7 +35476,7 @@
    },
    {
     "label": "C",
-    "text": "peraturan tidak perlu dievaluasi",
+    "text": "peraturan sudah tepat sehingga masyarakat yang tidak membayar perlu dikenai sanksi pidana",
     "weight": 0
    },
    {
@@ -35577,7 +35577,7 @@
    },
    {
     "label": "D",
-    "text": "mempercepat pengundangan",
+    "text": "memperbanyak dasar hukum dalam konsiderans agar rancangan terlihat lengkap",
     "weight": 0
    }
   ],
@@ -35636,7 +35636,7 @@
    },
    {
     "label": "C",
-    "text": "menggugat ke PTUN",
+    "text": "mengajukan keberatan kepada Presiden dan DPR melalui Sekretariat Negara",
     "weight": 0
    },
    {
@@ -35663,7 +35663,7 @@
    },
    {
     "label": "B",
-    "text": "pengangkatan pejabat baru",
+    "text": "penggabungan seluruh peraturan menjadi satu kitab kodifikasi",
     "weight": 0
    },
    {
@@ -35796,7 +35796,7 @@
    },
    {
     "label": "C",
-    "text": "pasal-pasal saja",
+    "text": "kop naskah, konsiderans, isi pokok, daftar istilah, serta pengesahan dengan tanda tangan dan cap jabatan",
     "weight": 0
    },
    {
@@ -35855,7 +35855,7 @@
    },
    {
     "label": "B",
-    "text": "definisi istilah",
+    "text": "uraian latar belakang, tujuan pembentukan, serta pokok-pokok pikiran yang menjadi pertimbangan",
     "weight": 0
    },
    {
@@ -35897,7 +35897,7 @@
    },
    {
     "label": "D",
-    "text": "ketentuan penutup, ketentuan umum, materi pokok, ketentuan pidana",
+    "text": "materi pokok, ketentuan umum, ketentuan penutup, ketentuan pidana (jika ada), ketentuan peralihan (jika ada)",
     "weight": 0
    }
   ],
@@ -36138,7 +36138,7 @@
   "options": [
    {
     "label": "A",
-    "text": "rencana kerja pemerintah",
+    "text": "program legislasi daerah tahunan (Prolegda) yang ditetapkan gubernur",
     "weight": 0
    },
    {
@@ -36308,7 +36308,7 @@
    },
    {
     "label": "C",
-    "text": "mengabaikan gugatan",
+    "text": "menyarankan pimpinan segera mencabut keputusan tersebut agar gugatan gugur tanpa perlu menelaah dasar kewenangannya",
     "weight": 0
    },
    {
@@ -36377,7 +36377,7 @@
    },
    {
     "label": "D",
-    "text": "menunda semua kebijakan",
+    "text": "memprioritaskan kebijakan yang paling populer di kalangan aparatur tanpa perlu kajian dampak terhadap warga",
     "weight": 0
    }
   ],
@@ -36394,7 +36394,7 @@
   "options": [
    {
     "label": "A",
-    "text": "hakim pengadilan",
+    "text": "aparat penegak hukum seperti hakim, jaksa, dan penyidik yang ditugaskan negara mendampingi warga tidak mampu secara cuma-cuma",
     "weight": 0
    },
    {
@@ -36436,7 +36436,7 @@
    },
    {
     "label": "C",
-    "text": "mewakili salah satu pihak",
+    "text": "mewakili kepentingan pihak yang meminta jasanya hingga sengketa dimenangkan",
     "weight": 0
    },
    {

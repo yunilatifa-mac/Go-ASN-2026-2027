@@ -9,14 +9,14 @@ E: UU 12/2011 telah diubah dengan UU 15/2019 dan UU 13/2022.
 ## Jenis & hierarki peraturan | sedang
 Q: Urutan hierarki peraturan perundang-undangan menurut Pasal 7 UU 12/2011 adalah ………
 + UUD 1945, Ketetapan MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota
-- UUD 1945, UU, Ketetapan MPR, PP, Perpres, Perda
+- UUD 1945, UU/Perppu, Ketetapan MPR, Perpres, PP, Perda Kabupaten/Kota, Perda Provinsi
 - UUD 1945, Perpres, UU, PP, Perda, Ketetapan MPR
 - Ketetapan MPR, UUD 1945, UU, Perda, PP, Perpres
 E: Pasal 7 ayat (1) UU 12/2011 menetapkan hierarki tersebut.
 ## Jenis & hierarki peraturan | sedang
 Q: Peraturan menteri tidak tercantum dalam hierarki Pasal 7 UU 12/2011, tetapi diakui keberadaannya dan mempunyai kekuatan hukum mengikat apabila ………
 + diperintahkan oleh peraturan yang lebih tinggi atau dibentuk berdasarkan kewenangan
-- disetujui DPR
+- ditetapkan bersama DPRD dan mendapat persetujuan gubernur sebagai wakil pemerintah pusat di daerah
 - diundangkan dalam Lembaran Daerah
 - ditandatangani presiden
 E: Pasal 8 UU 12/2011 mengakui peraturan lain yang diperintahkan peraturan lebih tinggi atau dibentuk berdasarkan kewenangan.
@@ -39,13 +39,13 @@ Q: Materi muatan berupa ketentuan pidana hanya dapat dimuat dalam ………
 + undang-undang, peraturan daerah provinsi, dan peraturan daerah kabupaten/kota
 - peraturan menteri
 - peraturan presiden
-- surat edaran
+- seluruh jenis peraturan perundang-undangan, termasuk surat edaran dan keputusan kepala dinas
 E: Pasal 15 UU 12/2011 membatasi ketentuan pidana pada UU dan Perda.
 ## Asas pembentukan peraturan | sedang
 Q: Asas "dapat dilaksanakan" dalam pembentukan peraturan berarti peraturan harus ………
 + memperhitungkan efektivitasnya di masyarakat secara filosofis, sosiologis, dan yuridis
 - dapat dicetak dalam jumlah banyak
-- dibentuk dalam waktu singkat
+- segera ditetapkan dalam waktu singkat agar kekosongan hukum di masyarakat cepat teratasi
 - disetujui seluruh masyarakat
 E: Peraturan harus memperhitungkan kemampuan dilaksanakan dan diterima masyarakat.
 ## Asas pembentukan peraturan | sedang
@@ -60,7 +60,7 @@ Q: Perubahan UU 12/2011 melalui UU 13/2022 menegaskan partisipasi masyarakat yan
 + hak untuk didengar, hak untuk dipertimbangkan pendapatnya, dan hak mendapatkan penjelasan atas pendapat yang diberikan
 - hak untuk membatalkan undang-undang secara langsung
 - kewajiban seluruh warga menghadiri rapat DPR
-- hak menunjuk pembentuk undang-undang
+- hak masyarakat untuk menolak setiap rancangan undang-undang melalui pemungutan suara langsung sebelum pembahasan bersama DPR dan presiden
 E: Partisipasi bermakna mencakup ketiga hak tersebut.
 ## Asas pembentukan peraturan | sedang
 Q: Metode penyusunan peraturan yang memuat materi baru, mengubah, atau mencabut beberapa peraturan sekaligus dalam satu peraturan disebut ………
@@ -73,7 +73,7 @@ E: UU 13/2022 mengakomodasi metode omnibus.
 Q: Asas lex superior derogat legi inferiori berarti ………
 + peraturan yang lebih tinggi mengesampingkan peraturan yang lebih rendah
 - peraturan khusus mengesampingkan peraturan umum
-- peraturan baru mengesampingkan peraturan lama
+- peraturan yang bersifat khusus mengesampingkan peraturan yang bersifat umum
 - peraturan daerah mengesampingkan undang-undang
 E: Asas hierarki menempatkan peraturan lebih tinggi di atas yang lebih rendah.
 ## Sumber & asas hukum | sedang
@@ -86,7 +86,7 @@ E: Lex specialis digunakan bila dua aturan sederajat mengatur hal yang sama.
 ## Sumber & asas hukum | sedang
 Q: Asas lex posterior derogat legi priori berarti ………
 + peraturan yang baru mengesampingkan peraturan yang lama yang setingkat
-- peraturan lama selalu berlaku
+- peraturan lama tetap berlaku meskipun sudah ada peraturan baru yang setingkat
 - peraturan daerah lebih kuat dari undang-undang
 - peraturan menteri menggantikan undang-undang
 E: Lex posterior berlaku bagi peraturan sederajat yang mengatur hal sama.
@@ -95,7 +95,7 @@ Q: Sumber hukum formal meliputi ………
 + peraturan perundang-undangan, kebiasaan, yurisprudensi, traktat, dan doktrin
 - perasaan hukum masyarakat saja
 - berita di media massa
-- opini pejabat
+- pendapat pribadi pejabat yang berwenang dan pemberitaan yang beredar luas di tengah masyarakat
 E: Sumber hukum formal adalah tempat hukum dapat ditemukan dalam bentuk tertentu.
 ## Pengundangan | sedang
 Q: Undang-undang diundangkan dalam ………
@@ -114,7 +114,7 @@ E: Peraturan menteri dan lembaga diundangkan dalam Berita Negara.
 ## Pengundangan | sulit
 Q: Tujuan pengundangan peraturan perundang-undangan adalah ………
 + agar setiap orang mengetahuinya dan peraturan memiliki kekuatan mengikat
-- agar peraturan dapat diperjualbelikan
+- agar peraturan berlaku surut sejak rancangannya mulai dibahas oleh pemrakarsa
 - agar peraturan hanya diketahui pejabat
 - agar peraturan dapat diubah sewaktu-waktu
 E: Dengan pengundangan, setiap orang dianggap mengetahui peraturan tersebut.
@@ -178,7 +178,7 @@ E: Pada mandat, tanggung jawab dan tanggung gugat tetap pada pemberi mandat.
 ## Kewenangan & diskresi | sedang
 Q: Menurut UU 30/2014, diskresi adalah ………
 + keputusan dan/atau tindakan pejabat untuk mengatasi persoalan konkret dalam hal peraturan memberikan pilihan, tidak mengatur, tidak lengkap/tidak jelas, atau terjadi stagnasi pemerintahan
-- kebebasan pejabat bertindak tanpa batas
+- kewenangan pejabat untuk mengesampingkan ketentuan peraturan yang berlaku apabila menurut penilaian pribadinya peraturan tersebut menghambat kepentingan instansi dan pelaksanaan program kerja
 - kewenangan untuk mengubah undang-undang
 - keputusan yang boleh bertentangan dengan peraturan
 E: Diskresi memiliki batasan dan syarat yang diatur UU Administrasi Pemerintahan.
@@ -194,14 +194,14 @@ Q: Syarat sahnya keputusan administrasi pemerintahan meliputi ………
 + ditetapkan pejabat berwenang, dibuat sesuai prosedur, dan substansinya sesuai objek keputusan
 - ditandatangani dengan tinta biru
 - diumumkan di media massa
-- disetujui masyarakat
+- ditandatangani pejabat mana pun yang hadir dan memperoleh persetujuan tertulis dari masyarakat
 E: UU 30/2014 menetapkan syarat kewenangan, prosedur, dan substansi.
 ## Keputusan tata usaha negara | sedang
 Q: Asas-asas umum pemerintahan yang baik (AUPB) menurut UU 30/2014 antara lain ………
 + kepastian hukum, kemanfaatan, ketidakberpihakan, kecermatan, dan tidak menyalahgunakan kewenangan
 - kerahasiaan, kecepatan, dan kemewahan
 - senioritas, kekeluargaan, dan kedekatan
-- keuntungan pribadi dan popularitas
+- kerahasiaan, kecepatan, kekeluargaan, senioritas, dan kedekatan dengan pejabat pengambil keputusan
 E: AUPB menjadi pedoman pejabat dalam menetapkan keputusan.
 ## Keputusan tata usaha negara | sedang
 Q: Asas AUPB yang mewajibkan keputusan didasarkan pada informasi dan dokumen yang lengkap sebelum ditetapkan adalah asas ………
@@ -213,7 +213,7 @@ E: Asas kecermatan menuntut ketelitian dan kelengkapan dasar keputusan.
 ## Keputusan tata usaha negara | sulit
 Q: Warga yang dirugikan oleh keputusan pejabat sebelum menggugat ke pengadilan tata usaha negara terlebih dahulu dapat menempuh ………
 + upaya administratif berupa keberatan dan banding administratif
-- laporan pidana
+- laporan pidana ke kepolisian disertai permohonan mediasi kepada penyidik
 - gugatan perdata wanprestasi
 - mediasi di kepolisian
 E: UU 30/2014 mengatur upaya administratif sebelum gugatan ke PTUN.
@@ -228,7 +228,7 @@ E: Sengketa TUN diperiksa PTUN.
 Q: Tenggang waktu mengajukan gugatan ke PTUN menurut UU Peradilan TUN adalah ………
 + 90 hari sejak keputusan diterima atau diumumkan
 - 30 hari kerja
-- 1 tahun
+- 60 hari sejak gugatan pertama kali disusun penggugat
 - 14 hari kalender
 E: Pasal 55 UU 5/1986 menetapkan 90 hari.
 ## Pelayanan publik | sedang
@@ -264,13 +264,13 @@ Q: Urusan pemerintahan absolut yang sepenuhnya menjadi kewenangan pemerintah pus
 + politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama
 - pendidikan dasar dan kesehatan
 - pekerjaan umum dan pariwisata
-- pertanian dan perikanan
+- pendidikan, kesehatan, pekerjaan umum, perumahan rakyat, ketenteraman, ketertiban umum, dan sosial
 E: UU 23/2014 menetapkan enam urusan absolut.
 ## Kewenangan & diskresi | sedang
 Q: Penyalahgunaan wewenang menurut UU 30/2014 meliputi ………
 + melampaui wewenang, mencampuradukkan wewenang, dan bertindak sewenang-wenang
 - menggunakan wewenang sesuai tujuan
-- menolak suap
+- menjalankan tugas sesuai prosedur dan menolak setiap bentuk pemberian dari pihak lain
 - mendelegasikan tugas secara sah
 E: Ketiga bentuk tersebut merupakan larangan penyalahgunaan wewenang.
 ## Keputusan tata usaha negara | sedang
@@ -286,7 +286,7 @@ Q: Asas legalitas dalam hukum pidana berarti ………
 + tidak ada perbuatan yang dapat dipidana kecuali berdasarkan peraturan pidana yang telah ada sebelumnya
 - semua perbuatan dapat dipidana
 - hakim bebas menciptakan tindak pidana baru
-- hukum pidana berlaku surut
+- perbuatan yang dianggap tercela oleh masyarakat dapat dipidana walaupun belum diatur dalam peraturan pidana
 E: Asas legalitas (nullum delictum) melarang pemidanaan tanpa dasar hukum sebelumnya.
 ## Unsur tindak pidana | sedang
 Q: Unsur kesalahan dalam hukum pidana terdiri atas ………
@@ -368,7 +368,7 @@ E: Kelalaian penguasa yang merugikan warga dapat digugat sebagai perbuatan melaw
 ## Perikatan & perjanjian | sedang
 Q: Asas kebebasan berkontrak berarti para pihak bebas ………
 + menentukan isi dan bentuk perjanjian sepanjang tidak bertentangan dengan undang-undang, ketertiban umum, dan kesusilaan
-- membuat perjanjian yang melanggar hukum
+- mengubah atau membatalkan isi perjanjian secara sepihak kapan saja tanpa persetujuan pihak lain selama ada alasan yang dianggap wajar
 - mengabaikan perjanjian yang sudah disepakati
 - memaksa pihak lain menandatangani perjanjian
 E: Kebebasan berkontrak dibatasi oleh hukum dan kesusilaan.
@@ -377,7 +377,7 @@ Q: Alat bukti yang sah dalam hukum acara pidana menurut KUHAP meliputi ………
 + keterangan saksi, keterangan ahli, surat, petunjuk, dan keterangan terdakwa
 - foto media sosial saja
 - pengakuan di media massa
-- opini masyarakat
+- keterangan pelapor, berita di media daring, dan pendapat tokoh masyarakat setempat
 E: Pasal 184 KUHAP menyebut lima alat bukti tersebut.
 ## Asas legalitas | sedang
 Q: Larangan menerapkan ketentuan pidana secara analogi merupakan konsekuensi dari ………
@@ -390,7 +390,7 @@ E: Asas legalitas melarang analogi dalam penerapan hukum pidana materiil.
 ## Analisis dan evaluasi peraturan | sedang
 Q: Tujuan analisis dan evaluasi hukum terhadap peraturan yang berlaku adalah ………
 + menilai kualitas dan efektivitas peraturan sebagai dasar rekomendasi untuk dipertahankan, diubah, atau dicabut
-- menambah jumlah peraturan
+- menambah jumlah peraturan baru di setiap bidang agar seluruh persoalan masyarakat memiliki dasar hukum yang tertulis
 - menghukum pembentuk peraturan
 - membuat terjemahan peraturan
 E: Evaluasi hukum menghasilkan rekomendasi perbaikan regulasi.
@@ -399,26 +399,26 @@ Q: Salah satu dimensi dalam pedoman analisis dan evaluasi hukum adalah potensi d
 + ada tidaknya pertentangan atau tumpang tindih antarperaturan
 - jumlah halaman peraturan
 - popularitas peraturan di media
-- jumlah pasal pidana
+- tingkat penerimaan dan kepuasan publik terhadap isi peraturan tersebut
 E: Disharmoni menunjukkan ketidaksesuaian antarperaturan yang dapat menimbulkan ketidakpastian hukum.
 ## Analisis dan evaluasi peraturan | sedang
 Q: Dimensi efektivitas implementasi peraturan dinilai dari ………
 + sejauh mana peraturan dilaksanakan dan mencapai tujuan pembentukannya
 - tingkat kesulitan bahasa peraturan
 - jumlah pejabat yang menandatangani
-- tanggal pengundangan
+- kesesuaian format penulisan peraturan dengan lampiran pedoman teknis penyusunan
 E: Peraturan efektif bila dijalankan dan mencapai tujuannya.
 ## Analisis dan evaluasi peraturan | sulit
 Q: Ditemukan dua peraturan menteri yang mengatur perizinan yang sama dengan syarat berbeda sehingga membingungkan pemohon. Rekomendasi analis hukum yang paling tepat adalah ………
 + melakukan harmonisasi dengan mengubah atau mencabut salah satu peraturan agar ada satu pengaturan yang jelas
 - membiarkan pemohon memilih peraturan yang disukai
 - menambah peraturan ketiga tanpa mencabut yang lama
-- menghentikan layanan perizinan
+- membiarkan kedua peraturan tetap berlaku dan menyerahkan penafsirannya kepada masing-masing petugas loket
 E: Disharmoni diatasi melalui harmonisasi agar tercipta kepastian hukum.
 ## Harmonisasi | sedang
 Q: Pengharmonisasian, pembulatan, dan pemantapan konsepsi rancangan undang-undang dari pemerintah dikoordinasikan oleh ………
 + menteri yang menyelenggarakan urusan pemerintahan di bidang hukum
-- Mahkamah Agung
+- Sekretariat Jenderal DPR melalui badan keahlian dewan dan komisi terkait
 - Badan Pemeriksa Keuangan
 - Mahkamah Konstitusi
 E: Harmonisasi rancangan peraturan pemerintah dikoordinasikan kementerian hukum.
@@ -426,7 +426,7 @@ E: Harmonisasi rancangan peraturan pemerintah dikoordinasikan kementerian hukum.
 Q: Tujuan harmonisasi rancangan peraturan adalah ………
 + memastikan rancangan selaras secara vertikal dengan peraturan lebih tinggi dan horizontal dengan peraturan setingkat
 - mempercepat penandatanganan tanpa pemeriksaan
-- menambah sanksi pidana
+- menyeragamkan format penulisan rancangan agar sama dengan peraturan daerah lain tanpa menelaah substansi dan kewenangannya
 - mengganti istilah dengan bahasa asing
 E: Harmonisasi mencegah konflik norma.
 ## Harmonisasi | sulit
@@ -446,7 +446,7 @@ E: RIA membantu memastikan regulasi diperlukan dan efisien.
 ## Analisis dampak regulasi | sedang
 Q: Dalam analisis dampak regulasi, alternatif nonregulasi seperti edukasi publik perlu dipertimbangkan karena ………
 + tidak semua masalah harus diselesaikan dengan membuat peraturan baru
-- regulasi selalu lebih buruk
+- regulasi selalu menimbulkan biaya lebih besar dibandingkan manfaat yang diperoleh
 - peraturan tidak memiliki kekuatan mengikat
 - edukasi tidak memerlukan biaya
 E: Prinsip regulasi yang baik mempertimbangkan opsi nonregulasi.
@@ -483,7 +483,7 @@ Q: Data menunjukkan peraturan retribusi daerah tidak dapat dilaksanakan karena t
 + peraturan kurang efektif dan perlu dievaluasi substansinya, termasuk penyesuaian tarif
 - peraturan sudah sempurna dan masyarakat harus dipaksa
 - peraturan harus ditambah sanksi pidana berat
-- peraturan tidak perlu dievaluasi
+- peraturan sudah tepat sehingga masyarakat yang tidak membayar perlu dikenai sanksi pidana
 E: Analisis efektivitas mempertimbangkan kemampuan masyarakat dan tujuan pengaturan.
 ## Pengujian peraturan | sedang
 Q: Putusan Mahkamah Konstitusi bersifat ………
@@ -504,7 +504,7 @@ Q: Penelusuran seluruh peraturan terkait sebelum menyusun rancangan peraturan be
 + menghindari tumpang tindih dan pertentangan dengan peraturan yang ada
 - memperbanyak dasar hukum agar terlihat lengkap
 - menyalin pasal dari peraturan lain
-- mempercepat pengundangan
+- memperbanyak dasar hukum dalam konsiderans agar rancangan terlihat lengkap
 E: Inventarisasi peraturan terkait mencegah disharmoni.
 ## Analisis dampak regulasi | sedang
 Q: Konsultasi dengan pemangku kepentingan dalam penyusunan regulasi bermanfaat untuk ………
@@ -516,7 +516,7 @@ E: Konsultasi publik memperkaya analisis dan legitimasi.
 ## Pengujian peraturan | sulit
 Q: Seorang warga merasa hak konstitusionalnya dirugikan oleh berlakunya suatu undang-undang. Upaya hukum yang tepat adalah ………
 + mengajukan permohonan pengujian undang-undang ke Mahkamah Konstitusi
-- menggugat ke PTUN
+- mengajukan keberatan kepada Presiden dan DPR melalui Sekretariat Negara
 - melapor ke kepolisian
 - mengajukan uji materiil ke Mahkamah Agung
 E: Pengujian UU terhadap UUD diajukan ke MK oleh pihak yang memiliki kedudukan hukum.
@@ -524,7 +524,7 @@ E: Pengujian UU terhadap UUD diajukan ke MK oleh pihak yang memiliki kedudukan h
 Q: Hasil analisis dan evaluasi hukum umumnya dituangkan dalam rekomendasi berupa ………
 + peraturan tetap dipertahankan, diubah, atau dicabut
 - penambahan anggaran instansi
-- pengangkatan pejabat baru
+- penggabungan seluruh peraturan menjadi satu kitab kodifikasi
 - pembubaran lembaga legislatif
 E: Rekomendasi evaluasi hukum mengarah pada status peraturan yang dievaluasi.
 #Teknik Penyusunan Peraturan
@@ -554,7 +554,7 @@ Q: Kerangka peraturan perundang-undangan menurut Lampiran II UU 12/2011 terdiri 
 + judul, pembukaan, batang tubuh, penutup, penjelasan (jika diperlukan), dan lampiran (jika diperlukan)
 - latar belakang, tujuan, metode, dan kesimpulan
 - kop surat, isi, dan tanda tangan
-- pasal-pasal saja
+- kop naskah, konsiderans, isi pokok, daftar istilah, serta pengesahan dengan tanda tangan dan cap jabatan
 E: Sistematika peraturan diatur dalam Lampiran II UU 12/2011.
 ## Kerangka peraturan | sedang
 Q: Bagian pembukaan peraturan yang memuat uraian singkat pokok pikiran yang menjadi pertimbangan dan alasan pembentukan diawali dengan kata ………
@@ -566,14 +566,14 @@ E: Konsiderans diawali kata "Menimbang"; dasar hukum diawali "Mengingat".
 ## Kerangka peraturan | sedang
 Q: Bagian "Mengingat" dalam pembukaan peraturan memuat ………
 + dasar hukum kewenangan pembentukan dan peraturan yang memerintahkan pembentukannya
-- definisi istilah
+- uraian latar belakang, tujuan pembentukan, serta pokok-pokok pikiran yang menjadi pertimbangan
 - ketentuan pidana
 - uraian pelaksanaan
 E: Dasar hukum memuat landasan kewenangan dan perintah pembentukan.
 ## Kerangka peraturan | sulit
 Q: Urutan materi dalam batang tubuh peraturan yang benar adalah ………
 + ketentuan umum, materi pokok, ketentuan pidana (jika ada), ketentuan peralihan (jika ada), ketentuan penutup
-- ketentuan penutup, ketentuan umum, materi pokok, ketentuan pidana
+- materi pokok, ketentuan umum, ketentuan penutup, ketentuan pidana (jika ada), ketentuan peralihan (jika ada)
 - ketentuan pidana, ketentuan umum, ketentuan peralihan, materi pokok
 - materi pokok, ketentuan penutup, ketentuan umum, ketentuan peralihan
 E: Lampiran II UU 12/2011 mengatur urutan tersebut.
@@ -630,7 +630,7 @@ E: Bahasa peraturan menuntut kejelasan dan kepastian makna.
 Q: Daftar rancangan peraturan daerah yang direncanakan dibentuk dalam satu tahun disebut ………
 + program pembentukan peraturan daerah (Propemperda)
 - program legislasi nasional
-- rencana kerja pemerintah
+- program legislasi daerah tahunan (Prolegda) yang ditetapkan gubernur
 - daftar inventarisasi masalah
 E: Perencanaan Perda dituangkan dalam Propemperda.
 #Bantuan Hukum & Penyelesaian Sengketa
@@ -666,7 +666,7 @@ E: Arbitrase diatur UU 30/1999 dan putusannya final serta mengikat.
 Q: Instansi digugat di PTUN atas keputusan pencabutan izin. Tugas analis hukum yang paling tepat adalah ………
 + menganalisis dasar kewenangan, prosedur, dan substansi keputusan serta menyiapkan bahan jawaban bersama kuasa hukum
 - membuat keputusan baru tanpa analisis
-- mengabaikan gugatan
+- menyarankan pimpinan segera mencabut keputusan tersebut agar gugatan gugur tanpa perlu menelaah dasar kewenangannya
 - memusnahkan dokumen keputusan
 E: Analisis keabsahan keputusan menjadi dasar pembelaan instansi.
 ## HAM dalam kebijakan | sedang
@@ -681,20 +681,20 @@ Q: Pengarusutamaan HAM dalam penyusunan kebijakan berarti ………
 + mempertimbangkan dampak kebijakan terhadap pemenuhan dan perlindungan HAM sejak perencanaan
 - menambahkan kata HAM dalam judul peraturan
 - menyerahkan kebijakan kepada lembaga HAM
-- menunda semua kebijakan
+- memprioritaskan kebijakan yang paling populer di kalangan aparatur tanpa perlu kajian dampak terhadap warga
 E: Perspektif HAM diintegrasikan dalam seluruh siklus kebijakan.
 ## Litigasi & nonlitigasi | sedang
 Q: Pemberi bantuan hukum menurut UU 16/2011 adalah ………
 + lembaga bantuan hukum atau organisasi kemasyarakatan yang memberi layanan bantuan hukum dan memenuhi syarat
 - setiap pegawai negeri
-- hakim pengadilan
+- aparat penegak hukum seperti hakim, jaksa, dan penyidik yang ditugaskan negara mendampingi warga tidak mampu secara cuma-cuma
 - jaksa penuntut umum
 E: Pemberi bantuan hukum harus memenuhi syarat termasuk akreditasi.
 ## Mediasi | sedang
 Q: Peran mediator dalam penyelesaian sengketa adalah ………
 + membantu para pihak berunding mencari penyelesaian tanpa memutus sengketa
 - menjatuhkan putusan yang mengikat
-- mewakili salah satu pihak
+- mewakili kepentingan pihak yang meminta jasanya hingga sengketa dimenangkan
 - menghukum pihak yang salah
 E: Mediator bersifat netral dan tidak memiliki kewenangan memutus.
 ## Litigasi & nonlitigasi | sedang
